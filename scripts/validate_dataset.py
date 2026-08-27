@@ -28,7 +28,7 @@ REQUIRED_FIELDS = {
 errors = []
 examples = []
 
-with DATASET.open("r", encoding="utf-8") as f:
+with DATASET.open("r", encoding="utf-8-sig") as f:
     for line_number, line in enumerate(f, start=1):
 
         if not line.strip():
