@@ -1,0 +1,74 @@
+{
+  "gender": [
+    "male",
+    "female",
+    "other"
+  ],
+
+  "location_type": [
+    "rural",
+    "urban"
+  ],
+
+  "social_category": [
+    "SC",
+    "ST",
+    "OBC",
+    "GENERAL"
+  ],
+
+  "minority_status": [
+    "minority",
+    "non_minority"
+  ],
+
+  "employment_status": [
+    "employed",
+    "self_employed",
+    "unemployed",
+    "student"
+  ],
+
+  "business_stage": [
+    "new",
+    "existing",
+    "expansion"
+  ],
+
+  "business_type": [
+    "agriculture",
+    "dairy",
+    "poultry",
+    "fisheries",
+    "food_processing",
+    "handicraft",
+    "tailoring",
+    "clothing",
+    "garment_manufacturing",
+    "manufacturing",
+    "bakery",
+    "restaurant",
+    "grocery",
+    "beauty_parlour",
+    "mobile_repair",
+    "computer_repair",
+    "printing",
+    "retail",
+    "wholesale",
+    "transport",
+    "construction",
+    "service",
+    "other"
+  ],
+
+  "education": [
+    "none",
+    "primary",
+    "secondary",
+    "higher_secondary",
+    "diploma",
+    "undergraduate",
+    "postgraduate",
+    "other"
+  ]
+}
