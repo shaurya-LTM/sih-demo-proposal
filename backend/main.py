@@ -12,43 +12,33 @@ app = FastAPI(
     description="AI-powered decision support with financial, geospatial, and scheme intelligence",
     version="1.0.0",
     docs_url="/api/docs",
-    redoc_url="/api/redoc",
+    redoc_url="/api/redoc"
 )
 
-# ==========================================
-# CORS CONFIGURATION
-# ==========================================
-
+# CORS Configuration
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "http://localhost:3000",
         "http://localhost:3001",
-
-        # Vercel deployments
-        "https://sih-demo-proposal.vercel.app",
         "https://sih-demo-proposal-bemsygeal-shaurya-ltm.vercel.app",
+        "https://sih-demo-proposal-517ppx0c0-shaurya-ltm.vercel.app",
     ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
 )
 
-# ==========================================
-# ROUTES
-# ==========================================
-
+# API Routes
 app.include_router(api_router, prefix="/api/v1")
-
 
 @app.get("/")
 async def root():
     return {
         "service": "SIH26092 Decision Support Platform",
         "version": "1.0.0",
-        "status": "operational",
+        "status": "operational"
     }
-
 
 @app.get("/api/v1/health")
 async def health_check():
@@ -59,20 +49,15 @@ async def health_check():
             "financial_engine": "operational",
             "geo_engine": "operational",
             "scheme_engine": "operational",
-            "recommendation_engine": "operational",
-        },
+            "recommendation_engine": "operational"
+        }
     }
 
-
 if __name__ == "__main__":
-    import os
     import uvicorn
-
-    port = int(os.getenv("PORT", 8000))
-
     uvicorn.run(
         "main:app",
         host="0.0.0.0",
-        port=port,
-        reload=False,
+        port=8000,
+        reload=True
     )
