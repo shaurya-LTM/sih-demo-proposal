@@ -1,0 +1,1554 @@
+{
+  "schemes": [
+    {
+      "id": "SCH0001",
+      "name": "National PM-KISAN Subsidized Micro-Irrigation Scheme",
+      "category": "Agriculture",
+      "state": "Central",
+      "description": "All-India central government program. Modern drip and sprinkler irrigation installations.",
+      "benefits": "Financial subsidy of 55% for small farmers and 45% for other farmers.",
+      "investment_min": 50000.0,
+      "investment_max": 1000000.0
+    },
+    {
+      "id": "SCH0002",
+      "name": "Dadra and Nagar Haveli State PM-KISAN Subsidized Micro-Irrigation  Initiative",
+      "category": "Agriculture",
+      "state": "Dadra and Nagar Haveli",
+      "description": "State-funded program specific to Dadra and Nagar Haveli. Modern drip and sprinkler irrigation installations.",
+      "benefits": "Dadra and Nagar Haveli State supplement: Financial subsidy of 55% for small farmers and 45% for other farmers.",
+      "investment_min": 40000.0,
+      "investment_max": 900000.0
+    },
+    {
+      "id": "SCH0003",
+      "name": "Assam State PM-KISAN Subsidized Micro-Irrigation  Initiative",
+      "category": "Agriculture",
+      "state": "Assam",
+      "description": "State-funded program specific to Assam. Modern drip and sprinkler irrigation installations.",
+      "benefits": "Assam State supplement: Financial subsidy of 55% for small farmers and 45% for other farmers.",
+      "investment_min": 50000.0,
+      "investment_max": 1000000.0
+    },
+    {
+      "id": "SCH0004",
+      "name": "National Rashtriya Krishi Vikas Yojana (RKVY)",
+      "category": "Agriculture",
+      "state": "Central",
+      "description": "All-India central government program. Holistic development of agriculture and allied sectors.",
+      "benefits": "Subsidies for seed procurement, storage, and modern agri-equipment.",
+      "investment_min": 200000.0,
+      "investment_max": 5000000.0
+    },
+    {
+      "id": "SCH0005",
+      "name": "Mizoram State Rashtriya Krishi Vikas Yojana (RKVY) Initiative",
+      "category": "Agriculture",
+      "state": "Mizoram",
+      "description": "State-funded program specific to Mizoram. Holistic development of agriculture and allied sectors.",
+      "benefits": "Mizoram State supplement: Subsidies for seed procurement, storage, and modern agri-equipment.",
+      "investment_min": 210000.0,
+      "investment_max": 5200000.0
+    },
+    {
+      "id": "SCH0006",
+      "name": "Uttar Pradesh State Rashtriya Krishi Vikas Yojana (RKVY) Initiative",
+      "category": "Agriculture",
+      "state": "Uttar Pradesh",
+      "description": "State-funded program specific to Uttar Pradesh. Holistic development of agriculture and allied sectors.",
+      "benefits": "Uttar Pradesh State supplement: Subsidies for seed procurement, storage, and modern agri-equipment.",
+      "investment_min": 210000.0,
+      "investment_max": 5100000.0
+    },
+    {
+      "id": "SCH0007",
+      "name": "National Sub-Mission on Agricultural Mechanization (SMAM)",
+      "category": "Agriculture",
+      "state": "Central",
+      "description": "All-India central government program. Promotes land preparation, sowing, and harvesting equipment.",
+      "benefits": "40% to 50% subsidy on purchase of custom hiring equipment.",
+      "investment_min": 100000.0,
+      "investment_max": 2500000.0
+    },
+    {
+      "id": "SCH0008",
+      "name": "Meghalaya State Sub-Mission on Agricultural Mechanization (SMAM) Initiative",
+      "category": "Agriculture",
+      "state": "Meghalaya",
+      "description": "State-funded program specific to Meghalaya. Promotes land preparation, sowing, and harvesting equipment.",
+      "benefits": "Meghalaya State supplement: 40% to 50% subsidy on purchase of custom hiring equipment.",
+      "investment_min": 90000.0,
+      "investment_max": 2200000.0
+    },
+    {
+      "id": "SCH0009",
+      "name": "Odisha State Sub-Mission on Agricultural Mechanization (SMAM) Initiative",
+      "category": "Agriculture",
+      "state": "Odisha",
+      "description": "State-funded program specific to Odisha. Promotes land preparation, sowing, and harvesting equipment.",
+      "benefits": "Odisha State supplement: 40% to 50% subsidy on purchase of custom hiring equipment.",
+      "investment_min": 100000.0,
+      "investment_max": 2500000.0
+    },
+    {
+      "id": "SCH0010",
+      "name": "National Paramparagat Krishi Vikas Yojana (PKVY)",
+      "category": "Agriculture",
+      "state": "Central",
+      "description": "All-India central government program. Support for organic farming groups and soil health management.",
+      "benefits": "Financial assistance of \u20b950,000 per hectare for cluster conversion.",
+      "investment_min": 150000.0,
+      "investment_max": 1500000.0
+    },
+    {
+      "id": "SCH0011",
+      "name": "Rajasthan State Paramparagat Krishi Vikas Yojana (PKVY) Initiative",
+      "category": "Agriculture",
+      "state": "Rajasthan",
+      "description": "State-funded program specific to Rajasthan. Support for organic farming groups and soil health management.",
+      "benefits": "Rajasthan State supplement: Financial assistance of \u20b950,000 per hectare for cluster conversion.",
+      "investment_min": 160000.0,
+      "investment_max": 1600000.0
+    },
+    {
+      "id": "SCH0012",
+      "name": "Maharashtra State Paramparagat Krishi Vikas Yojana (PKVY) Initiative",
+      "category": "Agriculture",
+      "state": "Maharashtra",
+      "description": "State-funded program specific to Maharashtra. Support for organic farming groups and soil health management.",
+      "benefits": "Maharashtra State supplement: Financial assistance of \u20b950,000 per hectare for cluster conversion.",
+      "investment_min": 150000.0,
+      "investment_max": 1500000.0
+    },
+    {
+      "id": "SCH0013",
+      "name": "National Agri-Clinics and Agri-Business Centres (ACABC)",
+      "category": "Agriculture",
+      "state": "Central",
+      "description": "All-India central government program. Establishment of agricultural services and clinics by graduates.",
+      "benefits": "36% composite subsidy for general category, 44% for SC/ST and women.",
+      "investment_min": 500000.0,
+      "investment_max": 10000000.0
+    },
+    {
+      "id": "SCH0014",
+      "name": "Rajasthan State Agri-Clinics and Agri-Business Centres (ACABC) Initiative",
+      "category": "Agriculture",
+      "state": "Rajasthan",
+      "description": "State-funded program specific to Rajasthan. Establishment of agricultural services and clinics by graduates.",
+      "benefits": "Rajasthan State supplement: 36% composite subsidy for general category, 44% for SC/ST and women.",
+      "investment_min": 580000.0,
+      "investment_max": 11600000.0
+    },
+    {
+      "id": "SCH0015",
+      "name": "Telangana State Agri-Clinics and Agri-Business Centres (ACABC) Initiative",
+      "category": "Agriculture",
+      "state": "Telangana",
+      "description": "State-funded program specific to Telangana. Establishment of agricultural services and clinics by graduates.",
+      "benefits": "Telangana State supplement: 36% composite subsidy for general category, 44% for SC/ST and women.",
+      "investment_min": 510000.0,
+      "investment_max": 10100000.0
+    },
+    {
+      "id": "SCH0016",
+      "name": "National Soil Health Card Scheme Assisted Farming",
+      "category": "Agriculture",
+      "state": "Central",
+      "description": "All-India central government program. Farming based on systematic soil nutritive analysis.",
+      "benefits": "Subsidy for nutrient application and localized fertilizers.",
+      "investment_min": 25000.0,
+      "investment_max": 500000.0
+    },
+    {
+      "id": "SCH0017",
+      "name": "Puducherry State Soil Health Card  Assisted Farming Initiative",
+      "category": "Agriculture",
+      "state": "Puducherry",
+      "description": "State-funded program specific to Puducherry. Farming based on systematic soil nutritive analysis.",
+      "benefits": "Puducherry State supplement: Subsidy for nutrient application and localized fertilizers.",
+      "investment_min": 20000.0,
+      "investment_max": 500000.0
+    },
+    {
+      "id": "SCH0018",
+      "name": "Karnataka State Soil Health Card  Assisted Farming Initiative",
+      "category": "Agriculture",
+      "state": "Karnataka",
+      "description": "State-funded program specific to Karnataka. Farming based on systematic soil nutritive analysis.",
+      "benefits": "Karnataka State supplement: Subsidy for nutrient application and localized fertilizers.",
+      "investment_min": 20000.0,
+      "investment_max": 500000.0
+    },
+    {
+      "id": "SCH0019",
+      "name": "National National Horticulture Mission (NHM)",
+      "category": "Agriculture",
+      "state": "Central",
+      "description": "All-India central government program. Promoting high-value horticulture crop cultivation.",
+      "benefits": "Up to 50% subsidy for setting up orchards, nurseries, and greenhouses.",
+      "investment_min": 300000.0,
+      "investment_max": 15000000.0
+    },
+    {
+      "id": "SCH0020",
+      "name": "Goa State National Horticulture Mission (NHM) Initiative",
+      "category": "Agriculture",
+      "state": "Goa",
+      "description": "State-funded program specific to Goa. Promoting high-value horticulture crop cultivation.",
+      "benefits": "Goa State supplement: Up to 50% subsidy for setting up orchards, nurseries, and greenhouses.",
+      "investment_min": 330000.0,
+      "investment_max": 16500000.0
+    },
+    {
+      "id": "SCH0021",
+      "name": "Meghalaya State National Horticulture Mission (NHM) Initiative",
+      "category": "Agriculture",
+      "state": "Meghalaya",
+      "description": "State-funded program specific to Meghalaya. Promoting high-value horticulture crop cultivation.",
+      "benefits": "Meghalaya State supplement: Up to 50% subsidy for setting up orchards, nurseries, and greenhouses.",
+      "investment_min": 260000.0,
+      "investment_max": 13000000.0
+    },
+    {
+      "id": "SCH0022",
+      "name": "National Integrated Scheme for Agricultural Marketing (ISAM)",
+      "category": "Agriculture",
+      "state": "Central",
+      "description": "All-India central government program. Creating infrastructure for agricultural marketing and storage.",
+      "benefits": "Credit-linked back-ended subsidy of 25% to 33.33% on capital cost.",
+      "investment_min": 1000000.0,
+      "investment_max": 50000000.0
+    },
+    {
+      "id": "SCH0023",
+      "name": "Goa State Integrated  for Agricultural Marketing (ISAM) Initiative",
+      "category": "Agriculture",
+      "state": "Goa",
+      "description": "State-funded program specific to Goa. Creating infrastructure for agricultural marketing and storage.",
+      "benefits": "Goa State supplement: Credit-linked back-ended subsidy of 25% to 33.33% on capital cost.",
+      "investment_min": 1100000.0,
+      "investment_max": 55100000.0
+    },
+    {
+      "id": "SCH0024",
+      "name": "Daman and Diu State Integrated  for Agricultural Marketing (ISAM) Initiative",
+      "category": "Agriculture",
+      "state": "Daman and Diu",
+      "description": "State-funded program specific to Daman and Diu. Creating infrastructure for agricultural marketing and storage.",
+      "benefits": "Daman and Diu State supplement: Credit-linked back-ended subsidy of 25% to 33.33% on capital cost.",
+      "investment_min": 1020000.0,
+      "investment_max": 51200000.0
+    },
+    {
+      "id": "SCH0025",
+      "name": "National PMEGP Manufacturing Sector Scheme",
+      "category": "Manufacturing",
+      "state": "Central",
+      "description": "All-India central government program. Credit-linked subsidy program for setting up new micro-enterprises.",
+      "benefits": "15% to 35% subsidy on project costs (up to \u20b950 Lakhs limit).",
+      "investment_min": 100000.0,
+      "investment_max": 5000000.0
+    },
+    {
+      "id": "SCH0026",
+      "name": "Maharashtra State PMEGP Manufacturing Sector  Initiative",
+      "category": "Manufacturing",
+      "state": "Maharashtra",
+      "description": "State-funded program specific to Maharashtra. Credit-linked subsidy program for setting up new micro-enterprises.",
+      "benefits": "Maharashtra State supplement: 15% to 35% subsidy on project costs (up to \u20b950 Lakhs limit).",
+      "investment_min": 100000.0,
+      "investment_max": 5200000.0
+    },
+    {
+      "id": "SCH0027",
+      "name": "Karnataka State PMEGP Manufacturing Sector  Initiative",
+      "category": "Manufacturing",
+      "state": "Karnataka",
+      "description": "State-funded program specific to Karnataka. Credit-linked subsidy program for setting up new micro-enterprises.",
+      "benefits": "Karnataka State supplement: 15% to 35% subsidy on project costs (up to \u20b950 Lakhs limit).",
+      "investment_min": 110000.0,
+      "investment_max": 5300000.0
+    },
+    {
+      "id": "SCH0028",
+      "name": "National SIDBI Make in India Loan for Enterprises (SMILE)",
+      "category": "Manufacturing",
+      "state": "Central",
+      "description": "All-India central government program. Soft loan in the nature of quasi-equity and term loans.",
+      "benefits": "Competitive interest rates with repayment holidays up to 36 months.",
+      "investment_min": 1000000.0,
+      "investment_max": 25000000.0
+    },
+    {
+      "id": "SCH0029",
+      "name": "Manipur State SIDBI Make in India Loan for Enterprises (SMILE) Initiative",
+      "category": "Manufacturing",
+      "state": "Manipur",
+      "description": "State-funded program specific to Manipur. Soft loan in the nature of quasi-equity and term loans.",
+      "benefits": "Manipur State supplement: Competitive interest rates with repayment holidays up to 36 months.",
+      "investment_min": 950000.0,
+      "investment_max": 23700000.0
+    },
+    {
+      "id": "SCH0030",
+      "name": "Jammu and Kashmir State SIDBI Make in India Loan for Enterprises (SMILE) Initiative",
+      "category": "Manufacturing",
+      "state": "Jammu and Kashmir",
+      "description": "State-funded program specific to Jammu and Kashmir. Soft loan in the nature of quasi-equity and term loans.",
+      "benefits": "Jammu and Kashmir State supplement: Competitive interest rates with repayment holidays up to 36 months.",
+      "investment_min": 1140000.0,
+      "investment_max": 28500000.0
+    },
+    {
+      "id": "SCH0031",
+      "name": "National CLCSS for Technology Upgradation",
+      "category": "Manufacturing",
+      "state": "Central",
+      "description": "All-India central government program. Credit Linked Capital Subsidy Scheme for technological upgrade.",
+      "benefits": "15% capital subsidy for induction of well-established technologies.",
+      "investment_min": 500000.0,
+      "investment_max": 10000000.0
+    },
+    {
+      "id": "SCH0032",
+      "name": "Goa State CLCSS for Technology Upgradation Initiative",
+      "category": "Manufacturing",
+      "state": "Goa",
+      "description": "State-funded program specific to Goa. Credit Linked Capital Subsidy Scheme for technological upgrade.",
+      "benefits": "Goa State supplement: 15% capital subsidy for induction of well-established technologies.",
+      "investment_min": 590000.0,
+      "investment_max": 11800000.0
+    },
+    {
+      "id": "SCH0033",
+      "name": "Delhi State CLCSS for Technology Upgradation Initiative",
+      "category": "Manufacturing",
+      "state": "Delhi",
+      "description": "State-funded program specific to Delhi. Credit Linked Capital Subsidy Scheme for technological upgrade.",
+      "benefits": "Delhi State supplement: 15% capital subsidy for induction of well-established technologies.",
+      "investment_min": 530000.0,
+      "investment_max": 10500000.0
+    },
+    {
+      "id": "SCH0034",
+      "name": "National MSME Cluster Development Programme (MSE-CDP)",
+      "category": "Manufacturing",
+      "state": "Central",
+      "description": "All-India central government program. Improving capacity and technology in enterprise clusters.",
+      "benefits": "Grant assistance for common facility centers up to 70% to 90%.",
+      "investment_min": 2000000.0,
+      "investment_max": 200000000.0
+    },
+    {
+      "id": "SCH0035",
+      "name": "Andhra Pradesh State MSME Cluster Development Programme (MSE-CDP) Initiative",
+      "category": "Manufacturing",
+      "state": "Andhra Pradesh",
+      "description": "State-funded program specific to Andhra Pradesh. Improving capacity and technology in enterprise clusters.",
+      "benefits": "Andhra Pradesh State supplement: Grant assistance for common facility centers up to 70% to 90%.",
+      "investment_min": 2070000.0,
+      "investment_max": 206900000.0
+    },
+    {
+      "id": "SCH0036",
+      "name": "Ladakh State MSME Cluster Development Programme (MSE-CDP) Initiative",
+      "category": "Manufacturing",
+      "state": "Ladakh",
+      "description": "State-funded program specific to Ladakh. Improving capacity and technology in enterprise clusters.",
+      "benefits": "Ladakh State supplement: Grant assistance for common facility centers up to 70% to 90%.",
+      "investment_min": 1970000.0,
+      "investment_max": 196500000.0
+    },
+    {
+      "id": "SCH0037",
+      "name": "National Production Linked Incentive (PLI) for Micro Electronics",
+      "category": "Manufacturing",
+      "state": "Central",
+      "description": "All-India central government program. Boosting domestic manufacturing of electronic components.",
+      "benefits": "Incentive of 4% to 6% on incremental sales over the base year.",
+      "investment_min": 5000000.0,
+      "investment_max": 50000000.0
+    },
+    {
+      "id": "SCH0038",
+      "name": "Odisha State Production Linked Incentive (PLI) for Micro Electronics Initiative",
+      "category": "Manufacturing",
+      "state": "Odisha",
+      "description": "State-funded program specific to Odisha. Boosting domestic manufacturing of electronic components.",
+      "benefits": "Odisha State supplement: Incentive of 4% to 6% on incremental sales over the base year.",
+      "investment_min": 5240000.0,
+      "investment_max": 52400000.0
+    },
+    {
+      "id": "SCH0039",
+      "name": "Goa State Production Linked Incentive (PLI) for Micro Electronics Initiative",
+      "category": "Manufacturing",
+      "state": "Goa",
+      "description": "State-funded program specific to Goa. Boosting domestic manufacturing of electronic components.",
+      "benefits": "Goa State supplement: Incentive of 4% to 6% on incremental sales over the base year.",
+      "investment_min": 5970000.0,
+      "investment_max": 59700000.0
+    },
+    {
+      "id": "SCH0040",
+      "name": "National Special Credit Linked Capital Subsidy for SC/ST",
+      "category": "Manufacturing",
+      "state": "Central",
+      "description": "All-India central government program. Technology upgrade funding for SC/ST-owned manufacturing units.",
+      "benefits": "25% capital subsidy on institutional loans for machinery purchase.",
+      "investment_min": 200000.0,
+      "investment_max": 10000000.0
+    },
+    {
+      "id": "SCH0041",
+      "name": "Karnataka State Special Credit Linked Capital Subsidy for SC/ST Initiative",
+      "category": "Manufacturing",
+      "state": "Karnataka",
+      "description": "State-funded program specific to Karnataka. Technology upgrade funding for SC/ST-owned manufacturing units.",
+      "benefits": "Karnataka State supplement: 25% capital subsidy on institutional loans for machinery purchase.",
+      "investment_min": 210000.0,
+      "investment_max": 10700000.0
+    },
+    {
+      "id": "SCH0042",
+      "name": "Dadra and Nagar Haveli State Special Credit Linked Capital Subsidy for SC/ST Initiative",
+      "category": "Manufacturing",
+      "state": "Dadra and Nagar Haveli",
+      "description": "State-funded program specific to Dadra and Nagar Haveli. Technology upgrade funding for SC/ST-owned manufacturing units.",
+      "benefits": "Dadra and Nagar Haveli State supplement: 25% capital subsidy on institutional loans for machinery purchase.",
+      "investment_min": 190000.0,
+      "investment_max": 9500000.0
+    },
+    {
+      "id": "SCH0043",
+      "name": "National Scheme for Promotion of MSME in Northeast",
+      "category": "Manufacturing",
+      "state": "Central",
+      "description": "All-India central government program. Enhanced support to industrial setups in mountain/NE areas.",
+      "benefits": "90% capital grant for setting up infrastructure and tools.",
+      "investment_min": 500000.0,
+      "investment_max": 50000000.0
+    },
+    {
+      "id": "SCH0044",
+      "name": "Andhra Pradesh State  for Promotion of MSME in Northeast Initiative",
+      "category": "Manufacturing",
+      "state": "Andhra Pradesh",
+      "description": "State-funded program specific to Andhra Pradesh. Enhanced support to industrial setups in mountain/NE areas.",
+      "benefits": "Andhra Pradesh State supplement: 90% capital grant for setting up infrastructure and tools.",
+      "investment_min": 530000.0,
+      "investment_max": 53300000.0
+    },
+    {
+      "id": "SCH0045",
+      "name": "Karnataka State  for Promotion of MSME in Northeast Initiative",
+      "category": "Manufacturing",
+      "state": "Karnataka",
+      "description": "State-funded program specific to Karnataka. Enhanced support to industrial setups in mountain/NE areas.",
+      "benefits": "Karnataka State supplement: 90% capital grant for setting up infrastructure and tools.",
+      "investment_min": 560000.0,
+      "investment_max": 56400000.0
+    },
+    {
+      "id": "SCH0046",
+      "name": "National PMEGP Service Sector Scheme",
+      "category": "Services",
+      "state": "Central",
+      "description": "All-India central government program. Credit-linked subsidy program for setting up service industry setups.",
+      "benefits": "15% to 35% subsidy on project costs (up to \u20b920 Lakhs limit).",
+      "investment_min": 50000.0,
+      "investment_max": 2000000.0
+    },
+    {
+      "id": "SCH0047",
+      "name": "Assam State PMEGP Service Sector  Initiative",
+      "category": "Services",
+      "state": "Assam",
+      "description": "State-funded program specific to Assam. Credit-linked subsidy program for setting up service industry setups.",
+      "benefits": "Assam State supplement: 15% to 35% subsidy on project costs (up to \u20b920 Lakhs limit).",
+      "investment_min": 60000.0,
+      "investment_max": 2300000.0
+    },
+    {
+      "id": "SCH0048",
+      "name": "Daman and Diu State PMEGP Service Sector  Initiative",
+      "category": "Services",
+      "state": "Daman and Diu",
+      "description": "State-funded program specific to Daman and Diu. Credit-linked subsidy program for setting up service industry setups.",
+      "benefits": "Daman and Diu State supplement: 15% to 35% subsidy on project costs (up to \u20b920 Lakhs limit).",
+      "investment_min": 60000.0,
+      "investment_max": 2300000.0
+    },
+    {
+      "id": "SCH0049",
+      "name": "National Stand-Up India Service Scheme",
+      "category": "Services",
+      "state": "Central",
+      "description": "All-India central government program. Promotes entrepreneurship among women and SC/ST communities.",
+      "benefits": "Bank loans between \u20b910 lakh and \u20b91 crore covering 75% of setup.",
+      "investment_min": 1000000.0,
+      "investment_max": 10000000.0
+    },
+    {
+      "id": "SCH0050",
+      "name": "Telangana State Stand-Up India Service  Initiative",
+      "category": "Services",
+      "state": "Telangana",
+      "description": "State-funded program specific to Telangana. Promotes entrepreneurship among women and SC/ST communities.",
+      "benefits": "Telangana State supplement: Bank loans between \u20b910 lakh and \u20b91 crore covering 75% of setup.",
+      "investment_min": 1200000.0,
+      "investment_max": 12000000.0
+    },
+    {
+      "id": "SCH0051",
+      "name": "Uttar Pradesh State Stand-Up India Service  Initiative",
+      "category": "Services",
+      "state": "Uttar Pradesh",
+      "description": "State-funded program specific to Uttar Pradesh. Promotes entrepreneurship among women and SC/ST communities.",
+      "benefits": "Uttar Pradesh State supplement: Bank loans between \u20b910 lakh and \u20b91 crore covering 75% of setup.",
+      "investment_min": 820000.0,
+      "investment_max": 8200000.0
+    },
+    {
+      "id": "SCH0052",
+      "name": "National Mudra Loan Shishu Scheme",
+      "category": "Services",
+      "state": "Central",
+      "description": "All-India central government program. Collateral-free start-up loans for micro enterprises and services.",
+      "benefits": "Easy financing at subsidized rates with flexible repayment terms.",
+      "investment_min": 10000.0,
+      "investment_max": 50000.0
+    },
+    {
+      "id": "SCH0053",
+      "name": "Tamil Nadu State Mudra Loan Shishu  Initiative",
+      "category": "Services",
+      "state": "Tamil Nadu",
+      "description": "State-funded program specific to Tamil Nadu. Collateral-free start-up loans for micro enterprises and services.",
+      "benefits": "Tamil Nadu State supplement: Easy financing at subsidized rates with flexible repayment terms.",
+      "investment_min": 10000.0,
+      "investment_max": 0.0
+    },
+    {
+      "id": "SCH0054",
+      "name": "Meghalaya State Mudra Loan Shishu  Initiative",
+      "category": "Services",
+      "state": "Meghalaya",
+      "description": "State-funded program specific to Meghalaya. Collateral-free start-up loans for micro enterprises and services.",
+      "benefits": "Meghalaya State supplement: Easy financing at subsidized rates with flexible repayment terms.",
+      "investment_min": 10000.0,
+      "investment_max": 100000.0
+    },
+    {
+      "id": "SCH0055",
+      "name": "National Mudra Loan Kishor Scheme",
+      "category": "Services",
+      "state": "Central",
+      "description": "All-India central government program. Mid-range business expansion loans for established services.",
+      "benefits": "Loans from \u20b950,001 up to \u20b95,00,000 for equipment/capital.",
+      "investment_min": 50000.0,
+      "investment_max": 500000.0
+    },
+    {
+      "id": "SCH0056",
+      "name": "Haryana State Mudra Loan Kishor  Initiative",
+      "category": "Services",
+      "state": "Haryana",
+      "description": "State-funded program specific to Haryana. Mid-range business expansion loans for established services.",
+      "benefits": "Haryana State supplement: Loans from \u20b950,001 up to \u20b95,00,000 for equipment/capital.",
+      "investment_min": 60000.0,
+      "investment_max": 600000.0
+    },
+    {
+      "id": "SCH0057",
+      "name": "Nagaland State Mudra Loan Kishor  Initiative",
+      "category": "Services",
+      "state": "Nagaland",
+      "description": "State-funded program specific to Nagaland. Mid-range business expansion loans for established services.",
+      "benefits": "Nagaland State supplement: Loans from \u20b950,001 up to \u20b95,00,000 for equipment/capital.",
+      "investment_min": 50000.0,
+      "investment_max": 500000.0
+    },
+    {
+      "id": "SCH0058",
+      "name": "National Mudra Loan Tarun Scheme",
+      "category": "Services",
+      "state": "Central",
+      "description": "All-India central government program. Growth loans for service operations scaling up their business.",
+      "benefits": "Loans from \u20b95,00,001 up to \u20b910,00,000 mapped to low interest.",
+      "investment_min": 500000.0,
+      "investment_max": 1000000.0
+    },
+    {
+      "id": "SCH0059",
+      "name": "Nagaland State Mudra Loan Tarun  Initiative",
+      "category": "Services",
+      "state": "Nagaland",
+      "description": "State-funded program specific to Nagaland. Growth loans for service operations scaling up their business.",
+      "benefits": "Nagaland State supplement: Loans from \u20b95,00,001 up to \u20b910,00,000 mapped to low interest.",
+      "investment_min": 530000.0,
+      "investment_max": 1100000.0
+    },
+    {
+      "id": "SCH0060",
+      "name": "Sikkim State Mudra Loan Tarun  Initiative",
+      "category": "Services",
+      "state": "Sikkim",
+      "description": "State-funded program specific to Sikkim. Growth loans for service operations scaling up their business.",
+      "benefits": "Sikkim State supplement: Loans from \u20b95,00,001 up to \u20b910,00,000 mapped to low interest.",
+      "investment_min": 410000.0,
+      "investment_max": 800000.0
+    },
+    {
+      "id": "SCH0061",
+      "name": "National Service Exports from India Scheme (SEIS)",
+      "category": "Services",
+      "state": "Central",
+      "description": "All-India central government program. Incentives for service providers exporting services globally.",
+      "benefits": "Duty credit scrips of 3% to 7% on net foreign exchange earned.",
+      "investment_min": 2000000.0,
+      "investment_max": 50000000.0
+    },
+    {
+      "id": "SCH0062",
+      "name": "Puducherry State Service Exports from India  (SEIS) Initiative",
+      "category": "Services",
+      "state": "Puducherry",
+      "description": "State-funded program specific to Puducherry. Incentives for service providers exporting services globally.",
+      "benefits": "Puducherry State supplement: Duty credit scrips of 3% to 7% on net foreign exchange earned.",
+      "investment_min": 2270000.0,
+      "investment_max": 56600000.0
+    },
+    {
+      "id": "SCH0063",
+      "name": "Maharashtra State Service Exports from India  (SEIS) Initiative",
+      "category": "Services",
+      "state": "Maharashtra",
+      "description": "State-funded program specific to Maharashtra. Incentives for service providers exporting services globally.",
+      "benefits": "Maharashtra State supplement: Duty credit scrips of 3% to 7% on net foreign exchange earned.",
+      "investment_min": 2110000.0,
+      "investment_max": 52700000.0
+    },
+    {
+      "id": "SCH0064",
+      "name": "National Self-Employment Lending Scheme (NMFDC)",
+      "category": "Services",
+      "state": "Central",
+      "description": "All-India central government program. Loans for minority community entrepreneurs wishing to start service setups.",
+      "benefits": "Up to 90% financing at low interest rates of 6% p.a.",
+      "investment_min": 50000.0,
+      "investment_max": 1000000.0
+    },
+    {
+      "id": "SCH0065",
+      "name": "Assam State Self-Employment Lending  (NMFDC) Initiative",
+      "category": "Services",
+      "state": "Assam",
+      "description": "State-funded program specific to Assam. Loans for minority community entrepreneurs wishing to start service setups.",
+      "benefits": "Assam State supplement: Up to 90% financing at low interest rates of 6% p.a.",
+      "investment_min": 40000.0,
+      "investment_max": 900000.0
+    },
+    {
+      "id": "SCH0066",
+      "name": "Tripura State Self-Employment Lending  (NMFDC) Initiative",
+      "category": "Services",
+      "state": "Tripura",
+      "description": "State-funded program specific to Tripura. Loans for minority community entrepreneurs wishing to start service setups.",
+      "benefits": "Tripura State supplement: Up to 90% financing at low interest rates of 6% p.a.",
+      "investment_min": 50000.0,
+      "investment_max": 1100000.0
+    },
+    {
+      "id": "SCH0067",
+      "name": "National Dairy Entrepreneurship Development Scheme (DEDS)",
+      "category": "Dairy",
+      "state": "Central",
+      "description": "All-India central government program. Setting up modern dairy farms, milk processing and product storage.",
+      "benefits": "Back-ended capital subsidy of 25% for general, 33.33% for SC/ST.",
+      "investment_min": 200000.0,
+      "investment_max": 6000000.0
+    },
+    {
+      "id": "SCH0068",
+      "name": "Gujarat State Dairy Entrepreneurship Development  (DEDS) Initiative",
+      "category": "Dairy",
+      "state": "Gujarat",
+      "description": "State-funded program specific to Gujarat. Setting up modern dairy farms, milk processing and product storage.",
+      "benefits": "Gujarat State supplement: Back-ended capital subsidy of 25% for general, 33.33% for SC/ST.",
+      "investment_min": 180000.0,
+      "investment_max": 5400000.0
+    },
+    {
+      "id": "SCH0069",
+      "name": "Manipur State Dairy Entrepreneurship Development  (DEDS) Initiative",
+      "category": "Dairy",
+      "state": "Manipur",
+      "description": "State-funded program specific to Manipur. Setting up modern dairy farms, milk processing and product storage.",
+      "benefits": "Manipur State supplement: Back-ended capital subsidy of 25% for general, 33.33% for SC/ST.",
+      "investment_min": 210000.0,
+      "investment_max": 6200000.0
+    },
+    {
+      "id": "SCH0070",
+      "name": "National National Programme for Dairy Development (NPDD)",
+      "category": "Dairy",
+      "state": "Central",
+      "description": "All-India central government program. Creation and strengthening of infrastructure for milk production.",
+      "benefits": "Quality test kits, chilling centers, and procurement infrastructure support.",
+      "investment_min": 1000000.0,
+      "investment_max": 100000000.0
+    },
+    {
+      "id": "SCH0071",
+      "name": "Uttar Pradesh State National Programme for Dairy Development (NPDD) Initiative",
+      "category": "Dairy",
+      "state": "Uttar Pradesh",
+      "description": "State-funded program specific to Uttar Pradesh. Creation and strengthening of infrastructure for milk production.",
+      "benefits": "Uttar Pradesh State supplement: Quality test kits, chilling centers, and procurement infrastructure support.",
+      "investment_min": 870000.0,
+      "investment_max": 87500000.0
+    },
+    {
+      "id": "SCH0072",
+      "name": "Meghalaya State National Programme for Dairy Development (NPDD) Initiative",
+      "category": "Dairy",
+      "state": "Meghalaya",
+      "description": "State-funded program specific to Meghalaya. Creation and strengthening of infrastructure for milk production.",
+      "benefits": "Meghalaya State supplement: Quality test kits, chilling centers, and procurement infrastructure support.",
+      "investment_min": 900000.0,
+      "investment_max": 90000000.0
+    },
+    {
+      "id": "SCH0073",
+      "name": "National Animal Husbandry Infrastructure Development Fund (AHIDF)",
+      "category": "Dairy",
+      "state": "Central",
+      "description": "All-India central government program. Establishment of milk processing units and animal feed plants.",
+      "benefits": "3% interest subvention on bank loans and credit guarantee up to 75%.",
+      "investment_min": 5000000.0,
+      "investment_max": 500000000.0
+    },
+    {
+      "id": "SCH0074",
+      "name": "Chhattisgarh State Animal Husbandry Infrastructure Development Fund (AHIDF) Initiative",
+      "category": "Dairy",
+      "state": "Chhattisgarh",
+      "description": "State-funded program specific to Chhattisgarh. Establishment of milk processing units and animal feed plants.",
+      "benefits": "Chhattisgarh State supplement: 3% interest subvention on bank loans and credit guarantee up to 75%.",
+      "investment_min": 5690000.0,
+      "investment_max": 569200000.0
+    },
+    {
+      "id": "SCH0075",
+      "name": "West Bengal State Animal Husbandry Infrastructure Development Fund (AHIDF) Initiative",
+      "category": "Dairy",
+      "state": "West Bengal",
+      "description": "State-funded program specific to West Bengal. Establishment of milk processing units and animal feed plants.",
+      "benefits": "West Bengal State supplement: 3% interest subvention on bank loans and credit guarantee up to 75%.",
+      "investment_min": 4050000.0,
+      "investment_max": 404900000.0
+    },
+    {
+      "id": "SCH0076",
+      "name": "National Rashtriya Gokul Mission (RGM)",
+      "category": "Dairy",
+      "state": "Central",
+      "description": "All-India central government program. Genomic selection and development of indigenous bovine breeds.",
+      "benefits": "Subsidy on semen doses and embryo transfer technology setups.",
+      "investment_min": 500000.0,
+      "investment_max": 20000000.0
+    },
+    {
+      "id": "SCH0077",
+      "name": "Puducherry State Rashtriya Gokul Mission (RGM) Initiative",
+      "category": "Dairy",
+      "state": "Puducherry",
+      "description": "State-funded program specific to Puducherry. Genomic selection and development of indigenous bovine breeds.",
+      "benefits": "Puducherry State supplement: Subsidy on semen doses and embryo transfer technology setups.",
+      "investment_min": 580000.0,
+      "investment_max": 23200000.0
+    },
+    {
+      "id": "SCH0078",
+      "name": "Nagaland State Rashtriya Gokul Mission (RGM) Initiative",
+      "category": "Dairy",
+      "state": "Nagaland",
+      "description": "State-funded program specific to Nagaland. Genomic selection and development of indigenous bovine breeds.",
+      "benefits": "Nagaland State supplement: Subsidy on semen doses and embryo transfer technology setups.",
+      "investment_min": 430000.0,
+      "investment_max": 17300000.0
+    },
+    {
+      "id": "SCH0079",
+      "name": "National National Livestock Mission - Breed Development",
+      "category": "Dairy",
+      "state": "Central",
+      "description": "All-India central government program. Entrepreneurship in poultry, sheep, goat, and piggery.",
+      "benefits": "50% capital subsidy on establishing elite breeding farms.",
+      "investment_min": 1000000.0,
+      "investment_max": 50000000.0
+    },
+    {
+      "id": "SCH0080",
+      "name": "Tamil Nadu State National Livestock Mission - Breed Development Initiative",
+      "category": "Dairy",
+      "state": "Tamil Nadu",
+      "description": "State-funded program specific to Tamil Nadu. Entrepreneurship in poultry, sheep, goat, and piggery.",
+      "benefits": "Tamil Nadu State supplement: 50% capital subsidy on establishing elite breeding farms.",
+      "investment_min": 1050000.0,
+      "investment_max": 52500000.0
+    },
+    {
+      "id": "SCH0081",
+      "name": "Odisha State National Livestock Mission - Breed Development Initiative",
+      "category": "Dairy",
+      "state": "Odisha",
+      "description": "State-funded program specific to Odisha. Entrepreneurship in poultry, sheep, goat, and piggery.",
+      "benefits": "Odisha State supplement: 50% capital subsidy on establishing elite breeding farms.",
+      "investment_min": 810000.0,
+      "investment_max": 40500000.0
+    },
+    {
+      "id": "SCH0082",
+      "name": "National PM Formalisation of Micro Food Processing Enterprises (PMFME)",
+      "category": "Food Processing",
+      "state": "Central",
+      "description": "All-India central government program. Support for upscaling micro food processors, groups and FPOs.",
+      "benefits": "35% credit-linked capital subsidy up to maximum of \u20b910 Lakhs.",
+      "investment_min": 100000.0,
+      "investment_max": 5000000.0
+    },
+    {
+      "id": "SCH0083",
+      "name": "Bihar State PM Formalisation of Micro Food Processing Enterprises (PMFME) Initiative",
+      "category": "Food Processing",
+      "state": "Bihar",
+      "description": "State-funded program specific to Bihar. Support for upscaling micro food processors, groups and FPOs.",
+      "benefits": "Bihar State supplement: 35% credit-linked capital subsidy up to maximum of \u20b910 Lakhs.",
+      "investment_min": 110000.0,
+      "investment_max": 5300000.0
+    },
+    {
+      "id": "SCH0084",
+      "name": "Gujarat State PM Formalisation of Micro Food Processing Enterprises (PMFME) Initiative",
+      "category": "Food Processing",
+      "state": "Gujarat",
+      "description": "State-funded program specific to Gujarat. Support for upscaling micro food processors, groups and FPOs.",
+      "benefits": "Gujarat State supplement: 35% credit-linked capital subsidy up to maximum of \u20b910 Lakhs.",
+      "investment_min": 100000.0,
+      "investment_max": 4900000.0
+    },
+    {
+      "id": "SCH0085",
+      "name": "National PM Kisan Sampada Yojana - Cold Chain Unit",
+      "category": "Food Processing",
+      "state": "Central",
+      "description": "All-India central government program. Creating integrated cold chain and preservation infrastructure.",
+      "benefits": "35% to 50% storage equipment grants for setting up chilling nodes.",
+      "investment_min": 2000000.0,
+      "investment_max": 100000000.0
+    },
+    {
+      "id": "SCH0086",
+      "name": "Andhra Pradesh State PM Kisan Sampada Yojana - Cold Chain Unit Initiative",
+      "category": "Food Processing",
+      "state": "Andhra Pradesh",
+      "description": "State-funded program specific to Andhra Pradesh. Creating integrated cold chain and preservation infrastructure.",
+      "benefits": "Andhra Pradesh State supplement: 35% to 50% storage equipment grants for setting up chilling nodes.",
+      "investment_min": 1760000.0,
+      "investment_max": 87800000.0
+    },
+    {
+      "id": "SCH0087",
+      "name": "Mizoram State PM Kisan Sampada Yojana - Cold Chain Unit Initiative",
+      "category": "Food Processing",
+      "state": "Mizoram",
+      "description": "State-funded program specific to Mizoram. Creating integrated cold chain and preservation infrastructure.",
+      "benefits": "Mizoram State supplement: 35% to 50% storage equipment grants for setting up chilling nodes.",
+      "investment_min": 2030000.0,
+      "investment_max": 101300000.0
+    },
+    {
+      "id": "SCH0088",
+      "name": "National Creation/Expansion of Food Processing & Preservation (CEFPPC)",
+      "category": "Food Processing",
+      "state": "Central",
+      "description": "All-India central government program. Modernization of existing units and creation of processing lines.",
+      "benefits": "35% grant-in-aid of eligible project cost in general areas.",
+      "investment_min": 1000000.0,
+      "investment_max": 50000000.0
+    },
+    {
+      "id": "SCH0089",
+      "name": "Himachal Pradesh State Creation/Expansion of Food Processing & Preservation (CEFPPC) Initiative",
+      "category": "Food Processing",
+      "state": "Himachal Pradesh",
+      "description": "State-funded program specific to Himachal Pradesh. Modernization of existing units and creation of processing lines.",
+      "benefits": "Himachal Pradesh State supplement: 35% grant-in-aid of eligible project cost in general areas.",
+      "investment_min": 940000.0,
+      "investment_max": 47000000.0
+    },
+    {
+      "id": "SCH0090",
+      "name": "Mizoram State Creation/Expansion of Food Processing & Preservation (CEFPPC) Initiative",
+      "category": "Food Processing",
+      "state": "Mizoram",
+      "description": "State-funded program specific to Mizoram. Modernization of existing units and creation of processing lines.",
+      "benefits": "Mizoram State supplement: 35% grant-in-aid of eligible project cost in general areas.",
+      "investment_min": 1150000.0,
+      "investment_max": 57400000.0
+    },
+    {
+      "id": "SCH0091",
+      "name": "National Operation Greens - Short Term Intervention",
+      "category": "Food Processing",
+      "state": "Central",
+      "description": "All-India central government program. Value chain development for perishable fruits and vegetables.",
+      "benefits": "50% transportation and storage subsidy during peak harvests.",
+      "investment_min": 500000.0,
+      "investment_max": 10000000.0
+    },
+    {
+      "id": "SCH0092",
+      "name": "Uttarakhand State Operation Greens - Short Term Intervention Initiative",
+      "category": "Food Processing",
+      "state": "Uttarakhand",
+      "description": "State-funded program specific to Uttarakhand. Value chain development for perishable fruits and vegetables.",
+      "benefits": "Uttarakhand State supplement: 50% transportation and storage subsidy during peak harvests.",
+      "investment_min": 450000.0,
+      "investment_max": 9000000.0
+    },
+    {
+      "id": "SCH0093",
+      "name": "Goa State Operation Greens - Short Term Intervention Initiative",
+      "category": "Food Processing",
+      "state": "Goa",
+      "description": "State-funded program specific to Goa. Value chain development for perishable fruits and vegetables.",
+      "benefits": "Goa State supplement: 50% transportation and storage subsidy during peak harvests.",
+      "investment_min": 520000.0,
+      "investment_max": 10400000.0
+    },
+    {
+      "id": "SCH0094",
+      "name": "National Pradhan Mantri Bhartiya Janaushadhi Pariyojana (PMBJP)",
+      "category": "Retail",
+      "state": "Central",
+      "description": "All-India central government program. Setting up generic medicine retail outlets with government support.",
+      "benefits": "Assistance up to \u20b95.00 Lakh to covers setup and computer expenses.",
+      "investment_min": 100000.0,
+      "investment_max": 1000000.0
+    },
+    {
+      "id": "SCH0095",
+      "name": "Delhi State Pradhan Mantri Bhartiya Janaushadhi Pariyojana (PMBJP) Initiative",
+      "category": "Retail",
+      "state": "Delhi",
+      "description": "State-funded program specific to Delhi. Setting up generic medicine retail outlets with government support.",
+      "benefits": "Delhi State supplement: Assistance up to \u20b95.00 Lakh to covers setup and computer expenses.",
+      "investment_min": 90000.0,
+      "investment_max": 900000.0
+    },
+    {
+      "id": "SCH0096",
+      "name": "Tamil Nadu State Pradhan Mantri Bhartiya Janaushadhi Pariyojana (PMBJP) Initiative",
+      "category": "Retail",
+      "state": "Tamil Nadu",
+      "description": "State-funded program specific to Tamil Nadu. Setting up generic medicine retail outlets with government support.",
+      "benefits": "Tamil Nadu State supplement: Assistance up to \u20b95.00 Lakh to covers setup and computer expenses.",
+      "investment_min": 80000.0,
+      "investment_max": 800000.0
+    },
+    {
+      "id": "SCH0097",
+      "name": "National Mudra Loan for Retail Shops",
+      "category": "Retail",
+      "state": "Central",
+      "description": "All-India central government program. Working capital and store renovation credit.",
+      "benefits": "Collateral-free overdraft and term loans up to 10 Lakhs.",
+      "investment_min": 50000.0,
+      "investment_max": 1000000.0
+    },
+    {
+      "id": "SCH0098",
+      "name": "Uttar Pradesh State Mudra Loan for Retail Shops Initiative",
+      "category": "Retail",
+      "state": "Uttar Pradesh",
+      "description": "State-funded program specific to Uttar Pradesh. Working capital and store renovation credit.",
+      "benefits": "Uttar Pradesh State supplement: Collateral-free overdraft and term loans up to 10 Lakhs.",
+      "investment_min": 40000.0,
+      "investment_max": 800000.0
+    },
+    {
+      "id": "SCH0099",
+      "name": "Manipur State Mudra Loan for Retail Shops Initiative",
+      "category": "Retail",
+      "state": "Manipur",
+      "description": "State-funded program specific to Manipur. Working capital and store renovation credit.",
+      "benefits": "Manipur State supplement: Collateral-free overdraft and term loans up to 10 Lakhs.",
+      "investment_min": 50000.0,
+      "investment_max": 1000000.0
+    },
+    {
+      "id": "SCH0100",
+      "name": "National Cooperative Retail Network Scheme",
+      "category": "Retail",
+      "state": "Central",
+      "description": "All-India central government program. Affordable consumer goods distribution networks under state support.",
+      "benefits": "Subsidized inventory procurement credit and space setup grants.",
+      "investment_min": 200000.0,
+      "investment_max": 5000000.0
+    },
+    {
+      "id": "SCH0101",
+      "name": "Dadra and Nagar Haveli State Cooperative Retail Network  Initiative",
+      "category": "Retail",
+      "state": "Dadra and Nagar Haveli",
+      "description": "State-funded program specific to Dadra and Nagar Haveli. Affordable consumer goods distribution networks under state support.",
+      "benefits": "Dadra and Nagar Haveli State supplement: Subsidized inventory procurement credit and space setup grants.",
+      "investment_min": 170000.0,
+      "investment_max": 4100000.0
+    },
+    {
+      "id": "SCH0102",
+      "name": "Maharashtra State Cooperative Retail Network  Initiative",
+      "category": "Retail",
+      "state": "Maharashtra",
+      "description": "State-funded program specific to Maharashtra. Affordable consumer goods distribution networks under state support.",
+      "benefits": "Maharashtra State supplement: Subsidized inventory procurement credit and space setup grants.",
+      "investment_min": 210000.0,
+      "investment_max": 5300000.0
+    },
+    {
+      "id": "SCH0103",
+      "name": "National Multi-Modal Logistics Parks Support Scheme",
+      "category": "Logistics",
+      "state": "Central",
+      "description": "All-India central government program. Development of logistics parks and warehouse clusters.",
+      "benefits": "Subsidy on warehousing equipment, land lease and road links.",
+      "investment_min": 10000000.0,
+      "investment_max": 1000000000.0
+    },
+    {
+      "id": "SCH0104",
+      "name": "Bihar State Multi-Modal Logistics Parks Support  Initiative",
+      "category": "Logistics",
+      "state": "Bihar",
+      "description": "State-funded program specific to Bihar. Development of logistics parks and warehouse clusters.",
+      "benefits": "Bihar State supplement: Subsidy on warehousing equipment, land lease and road links.",
+      "investment_min": 8270000.0,
+      "investment_max": 826800000.0
+    },
+    {
+      "id": "SCH0105",
+      "name": "Karnataka State Multi-Modal Logistics Parks Support  Initiative",
+      "category": "Logistics",
+      "state": "Karnataka",
+      "description": "State-funded program specific to Karnataka. Development of logistics parks and warehouse clusters.",
+      "benefits": "Karnataka State supplement: Subsidy on warehousing equipment, land lease and road links.",
+      "investment_min": 11920000.0,
+      "investment_max": 1192200000.0
+    },
+    {
+      "id": "SCH0106",
+      "name": "National Scheme for Cold Chain Development",
+      "category": "Logistics",
+      "state": "Central",
+      "description": "All-India central government program. Logistics transport support with refrigerated vans and reefer trucks.",
+      "benefits": "Subsidy of 50% on cost of purchase of customized cooling vehicles.",
+      "investment_min": 1000000.0,
+      "investment_max": 20000000.0
+    },
+    {
+      "id": "SCH0107",
+      "name": "Assam State  for Cold Chain Development Initiative",
+      "category": "Logistics",
+      "state": "Assam",
+      "description": "State-funded program specific to Assam. Logistics transport support with refrigerated vans and reefer trucks.",
+      "benefits": "Assam State supplement: Subsidy of 50% on cost of purchase of customized cooling vehicles.",
+      "investment_min": 1040000.0,
+      "investment_max": 20700000.0
+    },
+    {
+      "id": "SCH0108",
+      "name": "Telangana State  for Cold Chain Development Initiative",
+      "category": "Logistics",
+      "state": "Telangana",
+      "description": "State-funded program specific to Telangana. Logistics transport support with refrigerated vans and reefer trucks.",
+      "benefits": "Telangana State supplement: Subsidy of 50% on cost of purchase of customized cooling vehicles.",
+      "investment_min": 950000.0,
+      "investment_max": 19000000.0
+    },
+    {
+      "id": "SCH0109",
+      "name": "National Gramin Bhandaran Yojana",
+      "category": "Logistics",
+      "state": "Central",
+      "description": "All-India central government program. Construction of scientific godowns in rural areas.",
+      "benefits": "25% to 33.33% institutional subsidy on capital cost of storage.",
+      "investment_min": 500000.0,
+      "investment_max": 10000000.0
+    },
+    {
+      "id": "SCH0110",
+      "name": "Himachal Pradesh State Gramin Bhandaran Yojana Initiative",
+      "category": "Logistics",
+      "state": "Himachal Pradesh",
+      "description": "State-funded program specific to Himachal Pradesh. Construction of scientific godowns in rural areas.",
+      "benefits": "Himachal Pradesh State supplement: 25% to 33.33% institutional subsidy on capital cost of storage.",
+      "investment_min": 480000.0,
+      "investment_max": 9600000.0
+    },
+    {
+      "id": "SCH0111",
+      "name": "Jharkhand State Gramin Bhandaran Yojana Initiative",
+      "category": "Logistics",
+      "state": "Jharkhand",
+      "description": "State-funded program specific to Jharkhand. Construction of scientific godowns in rural areas.",
+      "benefits": "Jharkhand State supplement: 25% to 33.33% institutional subsidy on capital cost of storage.",
+      "investment_min": 460000.0,
+      "investment_max": 9200000.0
+    },
+    {
+      "id": "SCH0112",
+      "name": "Tripura Agriculture Promotion Scheme #395",
+      "category": "Agriculture",
+      "state": "Tripura",
+      "description": "Specialized state program for Agriculture in Tripura region.",
+      "benefits": "Direct grants up to 20% of investment cost.",
+      "investment_min": 200000.0,
+      "investment_max": 5000000.0
+    },
+    {
+      "id": "SCH0113",
+      "name": "Karnataka Agriculture Promotion Scheme #214",
+      "category": "Agriculture",
+      "state": "Karnataka",
+      "description": "Specialized state program for Agriculture in Karnataka region.",
+      "benefits": "Direct grants up to 35% of investment cost.",
+      "investment_min": 300000.0,
+      "investment_max": 15000000.0
+    },
+    {
+      "id": "SCH0114",
+      "name": "Uttarakhand Services Promotion Scheme #125",
+      "category": "Services",
+      "state": "Uttarakhand",
+      "description": "Specialized state program for Services in Uttarakhand region.",
+      "benefits": "Direct grants up to 37% of investment cost.",
+      "investment_min": 10000.0,
+      "investment_max": 50000.0
+    },
+    {
+      "id": "SCH0115",
+      "name": "Puducherry Logistics Promotion Scheme #541",
+      "category": "Logistics",
+      "state": "Puducherry",
+      "description": "Specialized state program for Logistics in Puducherry region.",
+      "benefits": "Direct grants up to 24% of investment cost.",
+      "investment_min": 500000.0,
+      "investment_max": 10000000.0
+    },
+    {
+      "id": "SCH0116",
+      "name": "Uttarakhand Logistics Promotion Scheme #257",
+      "category": "Logistics",
+      "state": "Uttarakhand",
+      "description": "Specialized state program for Logistics in Uttarakhand region.",
+      "benefits": "Direct grants up to 31% of investment cost.",
+      "investment_min": 500000.0,
+      "investment_max": 10000000.0
+    },
+    {
+      "id": "SCH0117",
+      "name": "Bihar Food Processing Promotion Scheme #406",
+      "category": "Food Processing",
+      "state": "Bihar",
+      "description": "Specialized state program for Food Processing in Bihar region.",
+      "benefits": "Direct grants up to 39% of investment cost.",
+      "investment_min": 500000.0,
+      "investment_max": 10000000.0
+    },
+    {
+      "id": "SCH0118",
+      "name": "Dadra and Nagar Haveli Dairy Promotion Scheme #462",
+      "category": "Dairy",
+      "state": "Dadra and Nagar Haveli",
+      "description": "Specialized state program for Dairy in Dadra and Nagar Haveli region.",
+      "benefits": "Direct grants up to 36% of investment cost.",
+      "investment_min": 5000000.0,
+      "investment_max": 500000000.0
+    },
+    {
+      "id": "SCH0119",
+      "name": "Madhya Pradesh Dairy Promotion Scheme #946",
+      "category": "Dairy",
+      "state": "Madhya Pradesh",
+      "description": "Specialized state program for Dairy in Madhya Pradesh region.",
+      "benefits": "Direct grants up to 39% of investment cost.",
+      "investment_min": 200000.0,
+      "investment_max": 6000000.0
+    },
+    {
+      "id": "SCH0120",
+      "name": "Manipur Retail Promotion Scheme #994",
+      "category": "Retail",
+      "state": "Manipur",
+      "description": "Specialized state program for Retail in Manipur region.",
+      "benefits": "Direct grants up to 49% of investment cost.",
+      "investment_min": 100000.0,
+      "investment_max": 1000000.0
+    },
+    {
+      "id": "SCH0121",
+      "name": "Karnataka Food Processing Promotion Scheme #789",
+      "category": "Food Processing",
+      "state": "Karnataka",
+      "description": "Specialized state program for Food Processing in Karnataka region.",
+      "benefits": "Direct grants up to 47% of investment cost.",
+      "investment_min": 500000.0,
+      "investment_max": 10000000.0
+    },
+    {
+      "id": "SCH0122",
+      "name": "Rajasthan Manufacturing Promotion Scheme #125",
+      "category": "Manufacturing",
+      "state": "Rajasthan",
+      "description": "Specialized state program for Manufacturing in Rajasthan region.",
+      "benefits": "Direct grants up to 45% of investment cost.",
+      "investment_min": 100000.0,
+      "investment_max": 5000000.0
+    },
+    {
+      "id": "SCH0123",
+      "name": "Mizoram Food Processing Promotion Scheme #587",
+      "category": "Food Processing",
+      "state": "Mizoram",
+      "description": "Specialized state program for Food Processing in Mizoram region.",
+      "benefits": "Direct grants up to 40% of investment cost.",
+      "investment_min": 500000.0,
+      "investment_max": 10000000.0
+    },
+    {
+      "id": "SCH0124",
+      "name": "Kerala Retail Promotion Scheme #428",
+      "category": "Retail",
+      "state": "Kerala",
+      "description": "Specialized state program for Retail in Kerala region.",
+      "benefits": "Direct grants up to 23% of investment cost.",
+      "investment_min": 200000.0,
+      "investment_max": 5000000.0
+    },
+    {
+      "id": "SCH0125",
+      "name": "Chhattisgarh Services Promotion Scheme #952",
+      "category": "Services",
+      "state": "Chhattisgarh",
+      "description": "Specialized state program for Services in Chhattisgarh region.",
+      "benefits": "Direct grants up to 49% of investment cost.",
+      "investment_min": 50000.0,
+      "investment_max": 2000000.0
+    },
+    {
+      "id": "SCH0126",
+      "name": "Dadra and Nagar Haveli Food Processing Promotion Scheme #875",
+      "category": "Food Processing",
+      "state": "Dadra and Nagar Haveli",
+      "description": "Specialized state program for Food Processing in Dadra and Nagar Haveli region.",
+      "benefits": "Direct grants up to 22% of investment cost.",
+      "investment_min": 2000000.0,
+      "investment_max": 100000000.0
+    },
+    {
+      "id": "SCH0127",
+      "name": "Arunachal Pradesh Services Promotion Scheme #574",
+      "category": "Services",
+      "state": "Arunachal Pradesh",
+      "description": "Specialized state program for Services in Arunachal Pradesh region.",
+      "benefits": "Direct grants up to 26% of investment cost.",
+      "investment_min": 50000.0,
+      "investment_max": 2000000.0
+    },
+    {
+      "id": "SCH0128",
+      "name": "Rajasthan Agriculture Promotion Scheme #114",
+      "category": "Agriculture",
+      "state": "Rajasthan",
+      "description": "Specialized state program for Agriculture in Rajasthan region.",
+      "benefits": "Direct grants up to 23% of investment cost.",
+      "investment_min": 200000.0,
+      "investment_max": 5000000.0
+    },
+    {
+      "id": "SCH0129",
+      "name": "Chhattisgarh Services Promotion Scheme #907",
+      "category": "Services",
+      "state": "Chhattisgarh",
+      "description": "Specialized state program for Services in Chhattisgarh region.",
+      "benefits": "Direct grants up to 31% of investment cost.",
+      "investment_min": 500000.0,
+      "investment_max": 1000000.0
+    },
+    {
+      "id": "SCH0130",
+      "name": "Telangana Logistics Promotion Scheme #760",
+      "category": "Logistics",
+      "state": "Telangana",
+      "description": "Specialized state program for Logistics in Telangana region.",
+      "benefits": "Direct grants up to 26% of investment cost.",
+      "investment_min": 500000.0,
+      "investment_max": 10000000.0
+    },
+    {
+      "id": "SCH0131",
+      "name": "Haryana Services Promotion Scheme #240",
+      "category": "Services",
+      "state": "Haryana",
+      "description": "Specialized state program for Services in Haryana region.",
+      "benefits": "Direct grants up to 49% of investment cost.",
+      "investment_min": 50000.0,
+      "investment_max": 1000000.0
+    },
+    {
+      "id": "SCH0132",
+      "name": "Maharashtra Food Processing Promotion Scheme #299",
+      "category": "Food Processing",
+      "state": "Maharashtra",
+      "description": "Specialized state program for Food Processing in Maharashtra region.",
+      "benefits": "Direct grants up to 33% of investment cost.",
+      "investment_min": 500000.0,
+      "investment_max": 10000000.0
+    },
+    {
+      "id": "SCH0133",
+      "name": "Arunachal Pradesh Services Promotion Scheme #922",
+      "category": "Services",
+      "state": "Arunachal Pradesh",
+      "description": "Specialized state program for Services in Arunachal Pradesh region.",
+      "benefits": "Direct grants up to 38% of investment cost.",
+      "investment_min": 50000.0,
+      "investment_max": 2000000.0
+    },
+    {
+      "id": "SCH0134",
+      "name": "Telangana Logistics Promotion Scheme #401",
+      "category": "Logistics",
+      "state": "Telangana",
+      "description": "Specialized state program for Logistics in Telangana region.",
+      "benefits": "Direct grants up to 48% of investment cost.",
+      "investment_min": 1000000.0,
+      "investment_max": 20000000.0
+    },
+    {
+      "id": "SCH0135",
+      "name": "Tamil Nadu Dairy Promotion Scheme #394",
+      "category": "Dairy",
+      "state": "Tamil Nadu",
+      "description": "Specialized state program for Dairy in Tamil Nadu region.",
+      "benefits": "Direct grants up to 42% of investment cost.",
+      "investment_min": 1000000.0,
+      "investment_max": 50000000.0
+    },
+    {
+      "id": "SCH0136",
+      "name": "Meghalaya Food Processing Promotion Scheme #422",
+      "category": "Food Processing",
+      "state": "Meghalaya",
+      "description": "Specialized state program for Food Processing in Meghalaya region.",
+      "benefits": "Direct grants up to 20% of investment cost.",
+      "investment_min": 2000000.0,
+      "investment_max": 100000000.0
+    },
+    {
+      "id": "SCH0137",
+      "name": "Haryana Logistics Promotion Scheme #481",
+      "category": "Logistics",
+      "state": "Haryana",
+      "description": "Specialized state program for Logistics in Haryana region.",
+      "benefits": "Direct grants up to 48% of investment cost.",
+      "investment_min": 500000.0,
+      "investment_max": 10000000.0
+    },
+    {
+      "id": "SCH0138",
+      "name": "Jharkhand Food Processing Promotion Scheme #466",
+      "category": "Food Processing",
+      "state": "Jharkhand",
+      "description": "Specialized state program for Food Processing in Jharkhand region.",
+      "benefits": "Direct grants up to 25% of investment cost.",
+      "investment_min": 500000.0,
+      "investment_max": 10000000.0
+    },
+    {
+      "id": "SCH0139",
+      "name": "Odisha Manufacturing Promotion Scheme #490",
+      "category": "Manufacturing",
+      "state": "Odisha",
+      "description": "Specialized state program for Manufacturing in Odisha region.",
+      "benefits": "Direct grants up to 28% of investment cost.",
+      "investment_min": 2000000.0,
+      "investment_max": 200000000.0
+    },
+    {
+      "id": "SCH0140",
+      "name": "Maharashtra Dairy Promotion Scheme #939",
+      "category": "Dairy",
+      "state": "Maharashtra",
+      "description": "Specialized state program for Dairy in Maharashtra region.",
+      "benefits": "Direct grants up to 26% of investment cost.",
+      "investment_min": 1000000.0,
+      "investment_max": 100000000.0
+    },
+    {
+      "id": "SCH0141",
+      "name": "Chhattisgarh Services Promotion Scheme #107",
+      "category": "Services",
+      "state": "Chhattisgarh",
+      "description": "Specialized state program for Services in Chhattisgarh region.",
+      "benefits": "Direct grants up to 27% of investment cost.",
+      "investment_min": 2000000.0,
+      "investment_max": 50000000.0
+    },
+    {
+      "id": "SCH0142",
+      "name": "Puducherry Dairy Promotion Scheme #129",
+      "category": "Dairy",
+      "state": "Puducherry",
+      "description": "Specialized state program for Dairy in Puducherry region.",
+      "benefits": "Direct grants up to 34% of investment cost.",
+      "investment_min": 1000000.0,
+      "investment_max": 50000000.0
+    },
+    {
+      "id": "SCH0143",
+      "name": "Delhi Agriculture Promotion Scheme #452",
+      "category": "Agriculture",
+      "state": "Delhi",
+      "description": "Specialized state program for Agriculture in Delhi region.",
+      "benefits": "Direct grants up to 48% of investment cost.",
+      "investment_min": 25000.0,
+      "investment_max": 500000.0
+    },
+    {
+      "id": "SCH0144",
+      "name": "Manipur Food Processing Promotion Scheme #403",
+      "category": "Food Processing",
+      "state": "Manipur",
+      "description": "Specialized state program for Food Processing in Manipur region.",
+      "benefits": "Direct grants up to 45% of investment cost.",
+      "investment_min": 100000.0,
+      "investment_max": 5000000.0
+    },
+    {
+      "id": "SCH0145",
+      "name": "Karnataka Agriculture Promotion Scheme #706",
+      "category": "Agriculture",
+      "state": "Karnataka",
+      "description": "Specialized state program for Agriculture in Karnataka region.",
+      "benefits": "Direct grants up to 45% of investment cost.",
+      "investment_min": 50000.0,
+      "investment_max": 1000000.0
+    },
+    {
+      "id": "SCH0146",
+      "name": "Delhi Logistics Promotion Scheme #109",
+      "category": "Logistics",
+      "state": "Delhi",
+      "description": "Specialized state program for Logistics in Delhi region.",
+      "benefits": "Direct grants up to 22% of investment cost.",
+      "investment_min": 500000.0,
+      "investment_max": 10000000.0
+    },
+    {
+      "id": "SCH0147",
+      "name": "Manipur Food Processing Promotion Scheme #739",
+      "category": "Food Processing",
+      "state": "Manipur",
+      "description": "Specialized state program for Food Processing in Manipur region.",
+      "benefits": "Direct grants up to 38% of investment cost.",
+      "investment_min": 100000.0,
+      "investment_max": 5000000.0
+    },
+    {
+      "id": "SCH0148",
+      "name": "Manipur Retail Promotion Scheme #487",
+      "category": "Retail",
+      "state": "Manipur",
+      "description": "Specialized state program for Retail in Manipur region.",
+      "benefits": "Direct grants up to 46% of investment cost.",
+      "investment_min": 200000.0,
+      "investment_max": 5000000.0
+    },
+    {
+      "id": "SCH0149",
+      "name": "Kerala Services Promotion Scheme #716",
+      "category": "Services",
+      "state": "Kerala",
+      "description": "Specialized state program for Services in Kerala region.",
+      "benefits": "Direct grants up to 38% of investment cost.",
+      "investment_min": 2000000.0,
+      "investment_max": 50000000.0
+    },
+    {
+      "id": "SCH0150",
+      "name": "Ladakh Agriculture Promotion Scheme #787",
+      "category": "Agriculture",
+      "state": "Ladakh",
+      "description": "Specialized state program for Agriculture in Ladakh region.",
+      "benefits": "Direct grants up to 33% of investment cost.",
+      "investment_min": 25000.0,
+      "investment_max": 500000.0
+    },
+    {
+      "id": "SCH0151",
+      "name": "Ladakh Dairy Promotion Scheme #698",
+      "category": "Dairy",
+      "state": "Ladakh",
+      "description": "Specialized state program for Dairy in Ladakh region.",
+      "benefits": "Direct grants up to 23% of investment cost.",
+      "investment_min": 1000000.0,
+      "investment_max": 100000000.0
+    },
+    {
+      "id": "SCH0152",
+      "name": "Karnataka Manufacturing Promotion Scheme #221",
+      "category": "Manufacturing",
+      "state": "Karnataka",
+      "description": "Specialized state program for Manufacturing in Karnataka region.",
+      "benefits": "Direct grants up to 32% of investment cost.",
+      "investment_min": 2000000.0,
+      "investment_max": 200000000.0
+    },
+    {
+      "id": "SCH0153",
+      "name": "Arunachal Pradesh Dairy Promotion Scheme #141",
+      "category": "Dairy",
+      "state": "Arunachal Pradesh",
+      "description": "Specialized state program for Dairy in Arunachal Pradesh region.",
+      "benefits": "Direct grants up to 49% of investment cost.",
+      "investment_min": 200000.0,
+      "investment_max": 6000000.0
+    },
+    {
+      "id": "SCH0154",
+      "name": "Rajasthan Retail Promotion Scheme #992",
+      "category": "Retail",
+      "state": "Rajasthan",
+      "description": "Specialized state program for Retail in Rajasthan region.",
+      "benefits": "Direct grants up to 37% of investment cost.",
+      "investment_min": 200000.0,
+      "investment_max": 5000000.0
+    },
+    {
+      "id": "SCH0155",
+      "name": "Sikkim Services Promotion Scheme #524",
+      "category": "Services",
+      "state": "Sikkim",
+      "description": "Specialized state program for Services in Sikkim region.",
+      "benefits": "Direct grants up to 46% of investment cost.",
+      "investment_min": 10000.0,
+      "investment_max": 50000.0
+    }
+  ]
+}

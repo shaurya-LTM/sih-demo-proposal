@@ -1,0 +1,4324 @@
+{
+  "facilities": [
+    {
+      "id": "FAC0001",
+      "name": "Mumbai Retail Hub #55",
+      "type": "Market",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "latitude": 19.0394,
+      "longitude": 72.7828
+    },
+    {
+      "id": "FAC0002",
+      "name": "Mumbai Canara Bank #69",
+      "type": "Bank",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "latitude": 19.0607,
+      "longitude": 72.8698
+    },
+    {
+      "id": "FAC0003",
+      "name": "Mumbai Agri-Storehouse #86",
+      "type": "Warehouse",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "latitude": 19.0982,
+      "longitude": 72.8045
+    },
+    {
+      "id": "FAC0004",
+      "name": "Mumbai DIC Office #99",
+      "type": "Government Office",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "latitude": 19.1482,
+      "longitude": 72.7546
+    },
+    {
+      "id": "FAC0005",
+      "name": "Mumbai Skill India Hub #68",
+      "type": "Training Center",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "latitude": 18.9512,
+      "longitude": 72.8111
+    },
+    {
+      "id": "FAC0006",
+      "name": "Pune Trade Bazaar #76",
+      "type": "Market",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "latitude": 18.631,
+      "longitude": 73.7292
+    },
+    {
+      "id": "FAC0007",
+      "name": "Pune HDFC Bank #57",
+      "type": "Bank",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "latitude": 18.4246,
+      "longitude": 73.8395
+    },
+    {
+      "id": "FAC0008",
+      "name": "Pune FCI Godown #14",
+      "type": "Warehouse",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "latitude": 18.4923,
+      "longitude": 73.8827
+    },
+    {
+      "id": "FAC0009",
+      "name": "Pune DIC Office #77",
+      "type": "Government Office",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "latitude": 18.617,
+      "longitude": 73.7804
+    },
+    {
+      "id": "FAC0010",
+      "name": "Pune Skill India Hub #56",
+      "type": "Training Center",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "latitude": 18.5961,
+      "longitude": 73.9189
+    },
+    {
+      "id": "FAC0011",
+      "name": "Nagpur APMC Mandi #62",
+      "type": "Market",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "latitude": 21.1094,
+      "longitude": 79.0356
+    },
+    {
+      "id": "FAC0012",
+      "name": "Nagpur Canara Bank #16",
+      "type": "Bank",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "latitude": 21.0853,
+      "longitude": 78.9961
+    },
+    {
+      "id": "FAC0013",
+      "name": "Nagpur Agri-Storehouse #81",
+      "type": "Warehouse",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "latitude": 21.15,
+      "longitude": 79.039
+    },
+    {
+      "id": "FAC0014",
+      "name": "Nagpur Revenue Department #81",
+      "type": "Government Office",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "latitude": 21.0382,
+      "longitude": 79.1455
+    },
+    {
+      "id": "FAC0015",
+      "name": "Nagpur Skill India Hub #61",
+      "type": "Training Center",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "latitude": 21.0863,
+      "longitude": 79.0798
+    },
+    {
+      "id": "FAC0016",
+      "name": "Nashik Wholesale Plaza #28",
+      "type": "Market",
+      "city": "Nashik",
+      "state": "Maharashtra",
+      "latitude": 20.0432,
+      "longitude": 73.7913
+    },
+    {
+      "id": "FAC0017",
+      "name": "Nashik Cooperative Bank #40",
+      "type": "Bank",
+      "city": "Nashik",
+      "state": "Maharashtra",
+      "latitude": 19.9915,
+      "longitude": 73.8983
+    },
+    {
+      "id": "FAC0018",
+      "name": "Nashik Central Warehouse #80",
+      "type": "Warehouse",
+      "city": "Nashik",
+      "state": "Maharashtra",
+      "latitude": 20.1139,
+      "longitude": 73.8764
+    },
+    {
+      "id": "FAC0019",
+      "name": "Nashik Panchayat Samiti #67",
+      "type": "Government Office",
+      "city": "Nashik",
+      "state": "Maharashtra",
+      "latitude": 20.0108,
+      "longitude": 73.6832
+    },
+    {
+      "id": "FAC0020",
+      "name": "Nashik MSME Center #43",
+      "type": "Training Center",
+      "city": "Nashik",
+      "state": "Maharashtra",
+      "latitude": 20.116,
+      "longitude": 73.8232
+    },
+    {
+      "id": "FAC0021",
+      "name": "Aurangabad Trade Bazaar #31",
+      "type": "Market",
+      "city": "Aurangabad",
+      "state": "Maharashtra",
+      "latitude": 19.9781,
+      "longitude": 75.2373
+    },
+    {
+      "id": "FAC0022",
+      "name": "Aurangabad HDFC Bank #89",
+      "type": "Bank",
+      "city": "Aurangabad",
+      "state": "Maharashtra",
+      "latitude": 19.9686,
+      "longitude": 75.3669
+    },
+    {
+      "id": "FAC0023",
+      "name": "Aurangabad FCI Godown #54",
+      "type": "Warehouse",
+      "city": "Aurangabad",
+      "state": "Maharashtra",
+      "latitude": 19.7846,
+      "longitude": 75.3369
+    },
+    {
+      "id": "FAC0024",
+      "name": "Aurangabad Sub-Registrar Office #67",
+      "type": "Government Office",
+      "city": "Aurangabad",
+      "state": "Maharashtra",
+      "latitude": 19.9733,
+      "longitude": 75.3325
+    },
+    {
+      "id": "FAC0025",
+      "name": "Aurangabad Dairy Farm Institute #71",
+      "type": "Training Center",
+      "city": "Aurangabad",
+      "state": "Maharashtra",
+      "latitude": 19.8933,
+      "longitude": 75.4565
+    },
+    {
+      "id": "FAC0026",
+      "name": "Solapur Trade Bazaar #80",
+      "type": "Market",
+      "city": "Solapur",
+      "state": "Maharashtra",
+      "latitude": 17.5763,
+      "longitude": 75.9608
+    },
+    {
+      "id": "FAC0027",
+      "name": "Solapur State Bank of India #85",
+      "type": "Bank",
+      "city": "Solapur",
+      "state": "Maharashtra",
+      "latitude": 17.693,
+      "longitude": 75.8135
+    },
+    {
+      "id": "FAC0028",
+      "name": "Solapur Agri-Storehouse #31",
+      "type": "Warehouse",
+      "city": "Solapur",
+      "state": "Maharashtra",
+      "latitude": 17.6112,
+      "longitude": 75.8199
+    },
+    {
+      "id": "FAC0029",
+      "name": "Solapur Panchayat Samiti #16",
+      "type": "Government Office",
+      "city": "Solapur",
+      "state": "Maharashtra",
+      "latitude": 17.7862,
+      "longitude": 75.8014
+    },
+    {
+      "id": "FAC0030",
+      "name": "Solapur MSME Center #49",
+      "type": "Training Center",
+      "city": "Solapur",
+      "state": "Maharashtra",
+      "latitude": 17.5475,
+      "longitude": 75.9763
+    },
+    {
+      "id": "FAC0031",
+      "name": "Kolhapur APMC Mandi #45",
+      "type": "Market",
+      "city": "Kolhapur",
+      "state": "Maharashtra",
+      "latitude": 16.6351,
+      "longitude": 74.1578
+    },
+    {
+      "id": "FAC0032",
+      "name": "Kolhapur Canara Bank #68",
+      "type": "Bank",
+      "city": "Kolhapur",
+      "state": "Maharashtra",
+      "latitude": 16.7107,
+      "longitude": 74.3196
+    },
+    {
+      "id": "FAC0033",
+      "name": "Kolhapur Supply Depot #31",
+      "type": "Warehouse",
+      "city": "Kolhapur",
+      "state": "Maharashtra",
+      "latitude": 16.5967,
+      "longitude": 74.2222
+    },
+    {
+      "id": "FAC0034",
+      "name": "Kolhapur District Agri Office #86",
+      "type": "Government Office",
+      "city": "Kolhapur",
+      "state": "Maharashtra",
+      "latitude": 16.816,
+      "longitude": 74.1693
+    },
+    {
+      "id": "FAC0035",
+      "name": "Kolhapur KVK Center #48",
+      "type": "Training Center",
+      "city": "Kolhapur",
+      "state": "Maharashtra",
+      "latitude": 16.7168,
+      "longitude": 74.1978
+    },
+    {
+      "id": "FAC0036",
+      "name": "Delhi APMC Mandi #11",
+      "type": "Market",
+      "city": "Delhi",
+      "state": "Delhi",
+      "latitude": 28.644,
+      "longitude": 77.2024
+    },
+    {
+      "id": "FAC0037",
+      "name": "Delhi NABARD Branch #89",
+      "type": "Bank",
+      "city": "Delhi",
+      "state": "Delhi",
+      "latitude": 28.7358,
+      "longitude": 77.0732
+    },
+    {
+      "id": "FAC0038",
+      "name": "Delhi Cold Storage facility #87",
+      "type": "Warehouse",
+      "city": "Delhi",
+      "state": "Delhi",
+      "latitude": 28.7968,
+      "longitude": 76.9994
+    },
+    {
+      "id": "FAC0039",
+      "name": "Delhi Panchayat Samiti #12",
+      "type": "Government Office",
+      "city": "Delhi",
+      "state": "Delhi",
+      "latitude": 28.779,
+      "longitude": 77.1302
+    },
+    {
+      "id": "FAC0040",
+      "name": "Delhi MSME Center #73",
+      "type": "Training Center",
+      "city": "Delhi",
+      "state": "Delhi",
+      "latitude": 28.8179,
+      "longitude": 77.0481
+    },
+    {
+      "id": "FAC0041",
+      "name": "New Delhi Retail Hub #71",
+      "type": "Market",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "latitude": 28.6806,
+      "longitude": 77.3324
+    },
+    {
+      "id": "FAC0042",
+      "name": "New Delhi Cooperative Bank #79",
+      "type": "Bank",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "latitude": 28.7343,
+      "longitude": 77.3104
+    },
+    {
+      "id": "FAC0043",
+      "name": "New Delhi Supply Depot #80",
+      "type": "Warehouse",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "latitude": 28.6357,
+      "longitude": 77.3195
+    },
+    {
+      "id": "FAC0044",
+      "name": "New Delhi Revenue Department #10",
+      "type": "Government Office",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "latitude": 28.6022,
+      "longitude": 77.2853
+    },
+    {
+      "id": "FAC0045",
+      "name": "New Delhi RSETI Training #94",
+      "type": "Training Center",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "latitude": 28.5697,
+      "longitude": 77.2186
+    },
+    {
+      "id": "FAC0046",
+      "name": "Bangalore APMC Mandi #47",
+      "type": "Market",
+      "city": "Bangalore",
+      "state": "Karnataka",
+      "latitude": 12.8617,
+      "longitude": 77.482
+    },
+    {
+      "id": "FAC0047",
+      "name": "Bangalore State Bank of India #84",
+      "type": "Bank",
+      "city": "Bangalore",
+      "state": "Karnataka",
+      "latitude": 12.8665,
+      "longitude": 77.5337
+    },
+    {
+      "id": "FAC0048",
+      "name": "Bangalore Supply Depot #18",
+      "type": "Warehouse",
+      "city": "Bangalore",
+      "state": "Karnataka",
+      "latitude": 13.0261,
+      "longitude": 77.5994
+    },
+    {
+      "id": "FAC0049",
+      "name": "Bangalore DIC Office #89",
+      "type": "Government Office",
+      "city": "Bangalore",
+      "state": "Karnataka",
+      "latitude": 12.8942,
+      "longitude": 77.6808
+    },
+    {
+      "id": "FAC0050",
+      "name": "Bangalore KVK Center #27",
+      "type": "Training Center",
+      "city": "Bangalore",
+      "state": "Karnataka",
+      "latitude": 13.0018,
+      "longitude": 77.6782
+    },
+    {
+      "id": "FAC0051",
+      "name": "Mysore APMC Mandi #88",
+      "type": "Market",
+      "city": "Mysore",
+      "state": "Karnataka",
+      "latitude": 12.1805,
+      "longitude": 76.6485
+    },
+    {
+      "id": "FAC0052",
+      "name": "Mysore HDFC Bank #43",
+      "type": "Bank",
+      "city": "Mysore",
+      "state": "Karnataka",
+      "latitude": 12.2042,
+      "longitude": 76.7386
+    },
+    {
+      "id": "FAC0053",
+      "name": "Mysore Cold Storage facility #12",
+      "type": "Warehouse",
+      "city": "Mysore",
+      "state": "Karnataka",
+      "latitude": 12.1721,
+      "longitude": 76.6633
+    },
+    {
+      "id": "FAC0054",
+      "name": "Mysore Panchayat Samiti #72",
+      "type": "Government Office",
+      "city": "Mysore",
+      "state": "Karnataka",
+      "latitude": 12.3052,
+      "longitude": 76.5813
+    },
+    {
+      "id": "FAC0055",
+      "name": "Mysore Dairy Farm Institute #10",
+      "type": "Training Center",
+      "city": "Mysore",
+      "state": "Karnataka",
+      "latitude": 12.3553,
+      "longitude": 76.5822
+    },
+    {
+      "id": "FAC0056",
+      "name": "Hubli APMC Mandi #51",
+      "type": "Market",
+      "city": "Hubli",
+      "state": "Karnataka",
+      "latitude": 15.3745,
+      "longitude": 75.2425
+    },
+    {
+      "id": "FAC0057",
+      "name": "Hubli Cooperative Bank #94",
+      "type": "Bank",
+      "city": "Hubli",
+      "state": "Karnataka",
+      "latitude": 15.3593,
+      "longitude": 75.0664
+    },
+    {
+      "id": "FAC0058",
+      "name": "Hubli Agri-Storehouse #12",
+      "type": "Warehouse",
+      "city": "Hubli",
+      "state": "Karnataka",
+      "latitude": 15.2584,
+      "longitude": 75.0173
+    },
+    {
+      "id": "FAC0059",
+      "name": "Hubli District Agri Office #65",
+      "type": "Government Office",
+      "city": "Hubli",
+      "state": "Karnataka",
+      "latitude": 15.27,
+      "longitude": 75.0062
+    },
+    {
+      "id": "FAC0060",
+      "name": "Hubli RSETI Training #22",
+      "type": "Training Center",
+      "city": "Hubli",
+      "state": "Karnataka",
+      "latitude": 15.3325,
+      "longitude": 75.1665
+    },
+    {
+      "id": "FAC0061",
+      "name": "Mangalore Wholesale Plaza #54",
+      "type": "Market",
+      "city": "Mangalore",
+      "state": "Karnataka",
+      "latitude": 12.8377,
+      "longitude": 74.9468
+    },
+    {
+      "id": "FAC0062",
+      "name": "Mangalore State Bank of India #47",
+      "type": "Bank",
+      "city": "Mangalore",
+      "state": "Karnataka",
+      "latitude": 12.9257,
+      "longitude": 74.7515
+    },
+    {
+      "id": "FAC0063",
+      "name": "Mangalore Cold Storage facility #93",
+      "type": "Warehouse",
+      "city": "Mangalore",
+      "state": "Karnataka",
+      "latitude": 13.011,
+      "longitude": 74.8161
+    },
+    {
+      "id": "FAC0064",
+      "name": "Mangalore Sub-Registrar Office #39",
+      "type": "Government Office",
+      "city": "Mangalore",
+      "state": "Karnataka",
+      "latitude": 12.8645,
+      "longitude": 74.9104
+    },
+    {
+      "id": "FAC0065",
+      "name": "Mangalore Dairy Farm Institute #72",
+      "type": "Training Center",
+      "city": "Mangalore",
+      "state": "Karnataka",
+      "latitude": 12.8987,
+      "longitude": 74.8447
+    },
+    {
+      "id": "FAC0066",
+      "name": "Belgaum Wholesale Plaza #24",
+      "type": "Market",
+      "city": "Belgaum",
+      "state": "Karnataka",
+      "latitude": 15.7289,
+      "longitude": 74.5921
+    },
+    {
+      "id": "FAC0067",
+      "name": "Belgaum HDFC Bank #74",
+      "type": "Bank",
+      "city": "Belgaum",
+      "state": "Karnataka",
+      "latitude": 15.9238,
+      "longitude": 74.5664
+    },
+    {
+      "id": "FAC0068",
+      "name": "Belgaum Cold Storage facility #47",
+      "type": "Warehouse",
+      "city": "Belgaum",
+      "state": "Karnataka",
+      "latitude": 15.8139,
+      "longitude": 74.5074
+    },
+    {
+      "id": "FAC0069",
+      "name": "Belgaum Sub-Registrar Office #86",
+      "type": "Government Office",
+      "city": "Belgaum",
+      "state": "Karnataka",
+      "latitude": 15.8336,
+      "longitude": 74.4433
+    },
+    {
+      "id": "FAC0070",
+      "name": "Belgaum Skill India Hub #60",
+      "type": "Training Center",
+      "city": "Belgaum",
+      "state": "Karnataka",
+      "latitude": 15.9636,
+      "longitude": 74.5271
+    },
+    {
+      "id": "FAC0071",
+      "name": "Hyderabad APMC Mandi #62",
+      "type": "Market",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "latitude": 17.3386,
+      "longitude": 78.4687
+    },
+    {
+      "id": "FAC0072",
+      "name": "Hyderabad HDFC Bank #18",
+      "type": "Bank",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "latitude": 17.4698,
+      "longitude": 78.4075
+    },
+    {
+      "id": "FAC0073",
+      "name": "Hyderabad Cold Storage facility #57",
+      "type": "Warehouse",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "latitude": 17.4304,
+      "longitude": 78.5475
+    },
+    {
+      "id": "FAC0074",
+      "name": "Hyderabad Panchayat Samiti #58",
+      "type": "Government Office",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "latitude": 17.5093,
+      "longitude": 78.5518
+    },
+    {
+      "id": "FAC0075",
+      "name": "Hyderabad Skill India Hub #49",
+      "type": "Training Center",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "latitude": 17.4357,
+      "longitude": 78.3586
+    },
+    {
+      "id": "FAC0076",
+      "name": "Warangal Retail Hub #42",
+      "type": "Market",
+      "city": "Warangal",
+      "state": "Telangana",
+      "latitude": 17.9159,
+      "longitude": 79.6652
+    },
+    {
+      "id": "FAC0077",
+      "name": "Warangal Cooperative Bank #36",
+      "type": "Bank",
+      "city": "Warangal",
+      "state": "Telangana",
+      "latitude": 17.9455,
+      "longitude": 79.478
+    },
+    {
+      "id": "FAC0078",
+      "name": "Warangal FCI Godown #55",
+      "type": "Warehouse",
+      "city": "Warangal",
+      "state": "Telangana",
+      "latitude": 18.0746,
+      "longitude": 79.559
+    },
+    {
+      "id": "FAC0079",
+      "name": "Warangal Sub-Registrar Office #88",
+      "type": "Government Office",
+      "city": "Warangal",
+      "state": "Telangana",
+      "latitude": 17.9158,
+      "longitude": 79.6384
+    },
+    {
+      "id": "FAC0080",
+      "name": "Warangal Dairy Farm Institute #42",
+      "type": "Training Center",
+      "city": "Warangal",
+      "state": "Telangana",
+      "latitude": 17.9819,
+      "longitude": 79.5338
+    },
+    {
+      "id": "FAC0081",
+      "name": "Chennai Agri Market #82",
+      "type": "Market",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "latitude": 13.0338,
+      "longitude": 80.158
+    },
+    {
+      "id": "FAC0082",
+      "name": "Chennai HDFC Bank #10",
+      "type": "Bank",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "latitude": 13.0253,
+      "longitude": 80.2559
+    },
+    {
+      "id": "FAC0083",
+      "name": "Chennai FCI Godown #28",
+      "type": "Warehouse",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "latitude": 12.9936,
+      "longitude": 80.1417
+    },
+    {
+      "id": "FAC0084",
+      "name": "Chennai Revenue Department #42",
+      "type": "Government Office",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "latitude": 13.0112,
+      "longitude": 80.373
+    },
+    {
+      "id": "FAC0085",
+      "name": "Chennai Skill India Hub #27",
+      "type": "Training Center",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "latitude": 13.1443,
+      "longitude": 80.1805
+    },
+    {
+      "id": "FAC0086",
+      "name": "Coimbatore Trade Bazaar #49",
+      "type": "Market",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "latitude": 11.1014,
+      "longitude": 76.9609
+    },
+    {
+      "id": "FAC0087",
+      "name": "Coimbatore NABARD Branch #68",
+      "type": "Bank",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "latitude": 11.0526,
+      "longitude": 77.0441
+    },
+    {
+      "id": "FAC0088",
+      "name": "Coimbatore FCI Godown #56",
+      "type": "Warehouse",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "latitude": 11.0507,
+      "longitude": 77.0495
+    },
+    {
+      "id": "FAC0089",
+      "name": "Coimbatore DIC Office #70",
+      "type": "Government Office",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "latitude": 11.0524,
+      "longitude": 77.0732
+    },
+    {
+      "id": "FAC0090",
+      "name": "Coimbatore RSETI Training #15",
+      "type": "Training Center",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "latitude": 10.987,
+      "longitude": 76.8324
+    },
+    {
+      "id": "FAC0091",
+      "name": "Madurai Retail Hub #43",
+      "type": "Market",
+      "city": "Madurai",
+      "state": "Tamil Nadu",
+      "latitude": 9.9739,
+      "longitude": 78.0723
+    },
+    {
+      "id": "FAC0092",
+      "name": "Madurai HDFC Bank #26",
+      "type": "Bank",
+      "city": "Madurai",
+      "state": "Tamil Nadu",
+      "latitude": 9.8533,
+      "longitude": 78.0312
+    },
+    {
+      "id": "FAC0093",
+      "name": "Madurai FCI Godown #89",
+      "type": "Warehouse",
+      "city": "Madurai",
+      "state": "Tamil Nadu",
+      "latitude": 10.0497,
+      "longitude": 78.0059
+    },
+    {
+      "id": "FAC0094",
+      "name": "Madurai Panchayat Samiti #54",
+      "type": "Government Office",
+      "city": "Madurai",
+      "state": "Tamil Nadu",
+      "latitude": 9.9085,
+      "longitude": 77.9964
+    },
+    {
+      "id": "FAC0095",
+      "name": "Madurai Skill India Hub #62",
+      "type": "Training Center",
+      "city": "Madurai",
+      "state": "Tamil Nadu",
+      "latitude": 9.9381,
+      "longitude": 77.999
+    },
+    {
+      "id": "FAC0096",
+      "name": "Tiruchirappalli Retail Hub #73",
+      "type": "Market",
+      "city": "Tiruchirappalli",
+      "state": "Tamil Nadu",
+      "latitude": 10.7286,
+      "longitude": 78.8135
+    },
+    {
+      "id": "FAC0097",
+      "name": "Tiruchirappalli NABARD Branch #73",
+      "type": "Bank",
+      "city": "Tiruchirappalli",
+      "state": "Tamil Nadu",
+      "latitude": 10.8298,
+      "longitude": 78.7175
+    },
+    {
+      "id": "FAC0098",
+      "name": "Tiruchirappalli Agri-Storehouse #93",
+      "type": "Warehouse",
+      "city": "Tiruchirappalli",
+      "state": "Tamil Nadu",
+      "latitude": 10.8592,
+      "longitude": 78.7742
+    },
+    {
+      "id": "FAC0099",
+      "name": "Tiruchirappalli Panchayat Samiti #15",
+      "type": "Government Office",
+      "city": "Tiruchirappalli",
+      "state": "Tamil Nadu",
+      "latitude": 10.8556,
+      "longitude": 78.7497
+    },
+    {
+      "id": "FAC0100",
+      "name": "Tiruchirappalli RSETI Training #47",
+      "type": "Training Center",
+      "city": "Tiruchirappalli",
+      "state": "Tamil Nadu",
+      "latitude": 10.9017,
+      "longitude": 78.8302
+    },
+    {
+      "id": "FAC0101",
+      "name": "Salem Retail Hub #81",
+      "type": "Market",
+      "city": "Salem",
+      "state": "Tamil Nadu",
+      "latitude": 11.6514,
+      "longitude": 78.1926
+    },
+    {
+      "id": "FAC0102",
+      "name": "Salem Canara Bank #40",
+      "type": "Bank",
+      "city": "Salem",
+      "state": "Tamil Nadu",
+      "latitude": 11.78,
+      "longitude": 78.0477
+    },
+    {
+      "id": "FAC0103",
+      "name": "Salem Supply Depot #77",
+      "type": "Warehouse",
+      "city": "Salem",
+      "state": "Tamil Nadu",
+      "latitude": 11.6732,
+      "longitude": 78.2326
+    },
+    {
+      "id": "FAC0104",
+      "name": "Salem Sub-Registrar Office #55",
+      "type": "Government Office",
+      "city": "Salem",
+      "state": "Tamil Nadu",
+      "latitude": 11.5705,
+      "longitude": 78.0278
+    },
+    {
+      "id": "FAC0105",
+      "name": "Salem MSME Center #83",
+      "type": "Training Center",
+      "city": "Salem",
+      "state": "Tamil Nadu",
+      "latitude": 11.7568,
+      "longitude": 78.079
+    },
+    {
+      "id": "FAC0106",
+      "name": "Tiruppur Agri Market #86",
+      "type": "Market",
+      "city": "Tiruppur",
+      "state": "Tamil Nadu",
+      "latitude": 11.0356,
+      "longitude": 77.423
+    },
+    {
+      "id": "FAC0107",
+      "name": "Tiruppur Cooperative Bank #73",
+      "type": "Bank",
+      "city": "Tiruppur",
+      "state": "Tamil Nadu",
+      "latitude": 11.0551,
+      "longitude": 77.2518
+    },
+    {
+      "id": "FAC0108",
+      "name": "Tiruppur Central Warehouse #38",
+      "type": "Warehouse",
+      "city": "Tiruppur",
+      "state": "Tamil Nadu",
+      "latitude": 10.9956,
+      "longitude": 77.4361
+    },
+    {
+      "id": "FAC0109",
+      "name": "Tiruppur DIC Office #22",
+      "type": "Government Office",
+      "city": "Tiruppur",
+      "state": "Tamil Nadu",
+      "latitude": 11.0756,
+      "longitude": 77.3876
+    },
+    {
+      "id": "FAC0110",
+      "name": "Tiruppur KVK Center #75",
+      "type": "Training Center",
+      "city": "Tiruppur",
+      "state": "Tamil Nadu",
+      "latitude": 11.2262,
+      "longitude": 77.3394
+    },
+    {
+      "id": "FAC0111",
+      "name": "Kolkata Retail Hub #79",
+      "type": "Market",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "latitude": 22.6214,
+      "longitude": 88.3375
+    },
+    {
+      "id": "FAC0112",
+      "name": "Kolkata Canara Bank #36",
+      "type": "Bank",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "latitude": 22.6466,
+      "longitude": 88.2593
+    },
+    {
+      "id": "FAC0113",
+      "name": "Kolkata Supply Depot #55",
+      "type": "Warehouse",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "latitude": 22.4763,
+      "longitude": 88.2597
+    },
+    {
+      "id": "FAC0114",
+      "name": "Kolkata Revenue Department #56",
+      "type": "Government Office",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "latitude": 22.591,
+      "longitude": 88.4192
+    },
+    {
+      "id": "FAC0115",
+      "name": "Kolkata Skill India Hub #90",
+      "type": "Training Center",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "latitude": 22.5499,
+      "longitude": 88.4672
+    },
+    {
+      "id": "FAC0116",
+      "name": "Howrah Retail Hub #66",
+      "type": "Market",
+      "city": "Howrah",
+      "state": "West Bengal",
+      "latitude": 22.6137,
+      "longitude": 88.1994
+    },
+    {
+      "id": "FAC0117",
+      "name": "Howrah HDFC Bank #39",
+      "type": "Bank",
+      "city": "Howrah",
+      "state": "West Bengal",
+      "latitude": 22.6453,
+      "longitude": 88.2212
+    },
+    {
+      "id": "FAC0118",
+      "name": "Howrah Central Warehouse #76",
+      "type": "Warehouse",
+      "city": "Howrah",
+      "state": "West Bengal",
+      "latitude": 22.487,
+      "longitude": 88.2432
+    },
+    {
+      "id": "FAC0119",
+      "name": "Howrah District Agri Office #65",
+      "type": "Government Office",
+      "city": "Howrah",
+      "state": "West Bengal",
+      "latitude": 22.7193,
+      "longitude": 88.3742
+    },
+    {
+      "id": "FAC0120",
+      "name": "Howrah MSME Center #91",
+      "type": "Training Center",
+      "city": "Howrah",
+      "state": "West Bengal",
+      "latitude": 22.7185,
+      "longitude": 88.2886
+    },
+    {
+      "id": "FAC0121",
+      "name": "Durgapur Wholesale Plaza #90",
+      "type": "Market",
+      "city": "Durgapur",
+      "state": "West Bengal",
+      "latitude": 23.575,
+      "longitude": 87.3742
+    },
+    {
+      "id": "FAC0122",
+      "name": "Durgapur NABARD Branch #90",
+      "type": "Bank",
+      "city": "Durgapur",
+      "state": "West Bengal",
+      "latitude": 23.5063,
+      "longitude": 87.2073
+    },
+    {
+      "id": "FAC0123",
+      "name": "Durgapur Agri-Storehouse #46",
+      "type": "Warehouse",
+      "city": "Durgapur",
+      "state": "West Bengal",
+      "latitude": 23.5565,
+      "longitude": 87.398
+    },
+    {
+      "id": "FAC0124",
+      "name": "Durgapur Sub-Registrar Office #13",
+      "type": "Government Office",
+      "city": "Durgapur",
+      "state": "West Bengal",
+      "latitude": 23.6425,
+      "longitude": 87.2453
+    },
+    {
+      "id": "FAC0125",
+      "name": "Durgapur RSETI Training #40",
+      "type": "Training Center",
+      "city": "Durgapur",
+      "state": "West Bengal",
+      "latitude": 23.6203,
+      "longitude": 87.4005
+    },
+    {
+      "id": "FAC0126",
+      "name": "Siliguri Retail Hub #68",
+      "type": "Market",
+      "city": "Siliguri",
+      "state": "West Bengal",
+      "latitude": 26.6597,
+      "longitude": 88.2986
+    },
+    {
+      "id": "FAC0127",
+      "name": "Siliguri Canara Bank #78",
+      "type": "Bank",
+      "city": "Siliguri",
+      "state": "West Bengal",
+      "latitude": 26.8541,
+      "longitude": 88.4334
+    },
+    {
+      "id": "FAC0128",
+      "name": "Siliguri Cold Storage facility #91",
+      "type": "Warehouse",
+      "city": "Siliguri",
+      "state": "West Bengal",
+      "latitude": 26.8524,
+      "longitude": 88.491
+    },
+    {
+      "id": "FAC0129",
+      "name": "Siliguri Sub-Registrar Office #11",
+      "type": "Government Office",
+      "city": "Siliguri",
+      "state": "West Bengal",
+      "latitude": 26.8062,
+      "longitude": 88.4774
+    },
+    {
+      "id": "FAC0130",
+      "name": "Siliguri Skill India Hub #56",
+      "type": "Training Center",
+      "city": "Siliguri",
+      "state": "West Bengal",
+      "latitude": 26.6571,
+      "longitude": 88.3469
+    },
+    {
+      "id": "FAC0131",
+      "name": "Ahmedabad Agri Market #33",
+      "type": "Market",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "latitude": 22.9104,
+      "longitude": 72.5547
+    },
+    {
+      "id": "FAC0132",
+      "name": "Ahmedabad NABARD Branch #74",
+      "type": "Bank",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "latitude": 23.048,
+      "longitude": 72.5113
+    },
+    {
+      "id": "FAC0133",
+      "name": "Ahmedabad Central Warehouse #36",
+      "type": "Warehouse",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "latitude": 22.9385,
+      "longitude": 72.6566
+    },
+    {
+      "id": "FAC0134",
+      "name": "Ahmedabad Panchayat Samiti #57",
+      "type": "Government Office",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "latitude": 23.1164,
+      "longitude": 72.4976
+    },
+    {
+      "id": "FAC0135",
+      "name": "Ahmedabad Skill India Hub #62",
+      "type": "Training Center",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "latitude": 23.0356,
+      "longitude": 72.6276
+    },
+    {
+      "id": "FAC0136",
+      "name": "Surat Retail Hub #78",
+      "type": "Market",
+      "city": "Surat",
+      "state": "Gujarat",
+      "latitude": 21.2897,
+      "longitude": 72.8398
+    },
+    {
+      "id": "FAC0137",
+      "name": "Surat Canara Bank #75",
+      "type": "Bank",
+      "city": "Surat",
+      "state": "Gujarat",
+      "latitude": 21.2767,
+      "longitude": 72.9503
+    },
+    {
+      "id": "FAC0138",
+      "name": "Surat Cold Storage facility #32",
+      "type": "Warehouse",
+      "city": "Surat",
+      "state": "Gujarat",
+      "latitude": 21.1868,
+      "longitude": 72.8343
+    },
+    {
+      "id": "FAC0139",
+      "name": "Surat Revenue Department #61",
+      "type": "Government Office",
+      "city": "Surat",
+      "state": "Gujarat",
+      "latitude": 21.2977,
+      "longitude": 72.882
+    },
+    {
+      "id": "FAC0140",
+      "name": "Surat Dairy Farm Institute #78",
+      "type": "Training Center",
+      "city": "Surat",
+      "state": "Gujarat",
+      "latitude": 21.0624,
+      "longitude": 72.7518
+    },
+    {
+      "id": "FAC0141",
+      "name": "Vadodara APMC Mandi #59",
+      "type": "Market",
+      "city": "Vadodara",
+      "state": "Gujarat",
+      "latitude": 22.2466,
+      "longitude": 73.0685
+    },
+    {
+      "id": "FAC0142",
+      "name": "Vadodara NABARD Branch #27",
+      "type": "Bank",
+      "city": "Vadodara",
+      "state": "Gujarat",
+      "latitude": 22.1998,
+      "longitude": 73.097
+    },
+    {
+      "id": "FAC0143",
+      "name": "Vadodara Cold Storage facility #48",
+      "type": "Warehouse",
+      "city": "Vadodara",
+      "state": "Gujarat",
+      "latitude": 22.31,
+      "longitude": 73.2052
+    },
+    {
+      "id": "FAC0144",
+      "name": "Vadodara Sub-Registrar Office #92",
+      "type": "Government Office",
+      "city": "Vadodara",
+      "state": "Gujarat",
+      "latitude": 22.3872,
+      "longitude": 73.1175
+    },
+    {
+      "id": "FAC0145",
+      "name": "Vadodara Skill India Hub #90",
+      "type": "Training Center",
+      "city": "Vadodara",
+      "state": "Gujarat",
+      "latitude": 22.2249,
+      "longitude": 73.1786
+    },
+    {
+      "id": "FAC0146",
+      "name": "Rajkot Trade Bazaar #62",
+      "type": "Market",
+      "city": "Rajkot",
+      "state": "Gujarat",
+      "latitude": 22.2,
+      "longitude": 70.9113
+    },
+    {
+      "id": "FAC0147",
+      "name": "Rajkot NABARD Branch #78",
+      "type": "Bank",
+      "city": "Rajkot",
+      "state": "Gujarat",
+      "latitude": 22.3903,
+      "longitude": 70.8963
+    },
+    {
+      "id": "FAC0148",
+      "name": "Rajkot Central Warehouse #50",
+      "type": "Warehouse",
+      "city": "Rajkot",
+      "state": "Gujarat",
+      "latitude": 22.4239,
+      "longitude": 70.6936
+    },
+    {
+      "id": "FAC0149",
+      "name": "Rajkot Sub-Registrar Office #14",
+      "type": "Government Office",
+      "city": "Rajkot",
+      "state": "Gujarat",
+      "latitude": 22.2778,
+      "longitude": 70.8941
+    },
+    {
+      "id": "FAC0150",
+      "name": "Rajkot Dairy Farm Institute #57",
+      "type": "Training Center",
+      "city": "Rajkot",
+      "state": "Gujarat",
+      "latitude": 22.2655,
+      "longitude": 70.8881
+    },
+    {
+      "id": "FAC0151",
+      "name": "Bhavnagar Trade Bazaar #27",
+      "type": "Market",
+      "city": "Bhavnagar",
+      "state": "Gujarat",
+      "latitude": 21.6869,
+      "longitude": 72.1032
+    },
+    {
+      "id": "FAC0152",
+      "name": "Bhavnagar Canara Bank #70",
+      "type": "Bank",
+      "city": "Bhavnagar",
+      "state": "Gujarat",
+      "latitude": 21.7741,
+      "longitude": 72.2508
+    },
+    {
+      "id": "FAC0153",
+      "name": "Bhavnagar Central Warehouse #22",
+      "type": "Warehouse",
+      "city": "Bhavnagar",
+      "state": "Gujarat",
+      "latitude": 21.686,
+      "longitude": 72.1102
+    },
+    {
+      "id": "FAC0154",
+      "name": "Bhavnagar Panchayat Samiti #86",
+      "type": "Government Office",
+      "city": "Bhavnagar",
+      "state": "Gujarat",
+      "latitude": 21.7194,
+      "longitude": 72.1008
+    },
+    {
+      "id": "FAC0155",
+      "name": "Bhavnagar RSETI Training #79",
+      "type": "Training Center",
+      "city": "Bhavnagar",
+      "state": "Gujarat",
+      "latitude": 21.6384,
+      "longitude": 72.0821
+    },
+    {
+      "id": "FAC0156",
+      "name": "Gandhinagar Trade Bazaar #15",
+      "type": "Market",
+      "city": "Gandhinagar",
+      "state": "Gujarat",
+      "latitude": 23.1805,
+      "longitude": 72.7611
+    },
+    {
+      "id": "FAC0157",
+      "name": "Gandhinagar Canara Bank #53",
+      "type": "Bank",
+      "city": "Gandhinagar",
+      "state": "Gujarat",
+      "latitude": 23.1324,
+      "longitude": 72.6519
+    },
+    {
+      "id": "FAC0158",
+      "name": "Gandhinagar Central Warehouse #68",
+      "type": "Warehouse",
+      "city": "Gandhinagar",
+      "state": "Gujarat",
+      "latitude": 23.2819,
+      "longitude": 72.5284
+    },
+    {
+      "id": "FAC0159",
+      "name": "Gandhinagar DIC Office #35",
+      "type": "Government Office",
+      "city": "Gandhinagar",
+      "state": "Gujarat",
+      "latitude": 23.3301,
+      "longitude": 72.6294
+    },
+    {
+      "id": "FAC0160",
+      "name": "Gandhinagar Skill India Hub #26",
+      "type": "Training Center",
+      "city": "Gandhinagar",
+      "state": "Gujarat",
+      "latitude": 23.1034,
+      "longitude": 72.7091
+    },
+    {
+      "id": "FAC0161",
+      "name": "Jaipur Wholesale Plaza #40",
+      "type": "Market",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "latitude": 26.8126,
+      "longitude": 75.6955
+    },
+    {
+      "id": "FAC0162",
+      "name": "Jaipur NABARD Branch #52",
+      "type": "Bank",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "latitude": 26.8879,
+      "longitude": 75.7629
+    },
+    {
+      "id": "FAC0163",
+      "name": "Jaipur Cold Storage facility #25",
+      "type": "Warehouse",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "latitude": 26.946,
+      "longitude": 75.7377
+    },
+    {
+      "id": "FAC0164",
+      "name": "Jaipur Revenue Department #94",
+      "type": "Government Office",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "latitude": 27.0418,
+      "longitude": 75.7442
+    },
+    {
+      "id": "FAC0165",
+      "name": "Jaipur MSME Center #27",
+      "type": "Training Center",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "latitude": 26.8965,
+      "longitude": 75.8182
+    },
+    {
+      "id": "FAC0166",
+      "name": "Jodhpur Trade Bazaar #97",
+      "type": "Market",
+      "city": "Jodhpur",
+      "state": "Rajasthan",
+      "latitude": 26.3312,
+      "longitude": 72.9939
+    },
+    {
+      "id": "FAC0167",
+      "name": "Jodhpur State Bank of India #86",
+      "type": "Bank",
+      "city": "Jodhpur",
+      "state": "Rajasthan",
+      "latitude": 26.3211,
+      "longitude": 73.0884
+    },
+    {
+      "id": "FAC0168",
+      "name": "Jodhpur Supply Depot #65",
+      "type": "Warehouse",
+      "city": "Jodhpur",
+      "state": "Rajasthan",
+      "latitude": 26.1224,
+      "longitude": 73.0696
+    },
+    {
+      "id": "FAC0169",
+      "name": "Jodhpur Sub-Registrar Office #53",
+      "type": "Government Office",
+      "city": "Jodhpur",
+      "state": "Rajasthan",
+      "latitude": 26.1581,
+      "longitude": 72.9416
+    },
+    {
+      "id": "FAC0170",
+      "name": "Jodhpur Skill India Hub #32",
+      "type": "Training Center",
+      "city": "Jodhpur",
+      "state": "Rajasthan",
+      "latitude": 26.2623,
+      "longitude": 72.9586
+    },
+    {
+      "id": "FAC0171",
+      "name": "Udaipur Wholesale Plaza #59",
+      "type": "Market",
+      "city": "Udaipur",
+      "state": "Rajasthan",
+      "latitude": 24.5988,
+      "longitude": 73.8018
+    },
+    {
+      "id": "FAC0172",
+      "name": "Udaipur HDFC Bank #65",
+      "type": "Bank",
+      "city": "Udaipur",
+      "state": "Rajasthan",
+      "latitude": 24.671,
+      "longitude": 73.5883
+    },
+    {
+      "id": "FAC0173",
+      "name": "Udaipur Cold Storage facility #82",
+      "type": "Warehouse",
+      "city": "Udaipur",
+      "state": "Rajasthan",
+      "latitude": 24.4665,
+      "longitude": 73.7684
+    },
+    {
+      "id": "FAC0174",
+      "name": "Udaipur Panchayat Samiti #28",
+      "type": "Government Office",
+      "city": "Udaipur",
+      "state": "Rajasthan",
+      "latitude": 24.4606,
+      "longitude": 73.6648
+    },
+    {
+      "id": "FAC0175",
+      "name": "Udaipur KVK Center #67",
+      "type": "Training Center",
+      "city": "Udaipur",
+      "state": "Rajasthan",
+      "latitude": 24.6812,
+      "longitude": 73.7419
+    },
+    {
+      "id": "FAC0176",
+      "name": "Kota APMC Mandi #77",
+      "type": "Market",
+      "city": "Kota",
+      "state": "Rajasthan",
+      "latitude": 25.2155,
+      "longitude": 75.8059
+    },
+    {
+      "id": "FAC0177",
+      "name": "Kota HDFC Bank #12",
+      "type": "Bank",
+      "city": "Kota",
+      "state": "Rajasthan",
+      "latitude": 25.0902,
+      "longitude": 75.9816
+    },
+    {
+      "id": "FAC0178",
+      "name": "Kota Agri-Storehouse #92",
+      "type": "Warehouse",
+      "city": "Kota",
+      "state": "Rajasthan",
+      "latitude": 25.1112,
+      "longitude": 75.7747
+    },
+    {
+      "id": "FAC0179",
+      "name": "Kota Panchayat Samiti #60",
+      "type": "Government Office",
+      "city": "Kota",
+      "state": "Rajasthan",
+      "latitude": 25.2344,
+      "longitude": 75.8566
+    },
+    {
+      "id": "FAC0180",
+      "name": "Kota KVK Center #53",
+      "type": "Training Center",
+      "city": "Kota",
+      "state": "Rajasthan",
+      "latitude": 25.2012,
+      "longitude": 75.7589
+    },
+    {
+      "id": "FAC0181",
+      "name": "Ajmer Wholesale Plaza #12",
+      "type": "Market",
+      "city": "Ajmer",
+      "state": "Rajasthan",
+      "latitude": 26.4288,
+      "longitude": 74.582
+    },
+    {
+      "id": "FAC0182",
+      "name": "Ajmer Canara Bank #68",
+      "type": "Bank",
+      "city": "Ajmer",
+      "state": "Rajasthan",
+      "latitude": 26.3867,
+      "longitude": 74.6028
+    },
+    {
+      "id": "FAC0183",
+      "name": "Ajmer FCI Godown #88",
+      "type": "Warehouse",
+      "city": "Ajmer",
+      "state": "Rajasthan",
+      "latitude": 26.3545,
+      "longitude": 74.6621
+    },
+    {
+      "id": "FAC0184",
+      "name": "Ajmer District Agri Office #16",
+      "type": "Government Office",
+      "city": "Ajmer",
+      "state": "Rajasthan",
+      "latitude": 26.4023,
+      "longitude": 74.5546
+    },
+    {
+      "id": "FAC0185",
+      "name": "Ajmer KVK Center #18",
+      "type": "Training Center",
+      "city": "Ajmer",
+      "state": "Rajasthan",
+      "latitude": 26.5054,
+      "longitude": 74.7273
+    },
+    {
+      "id": "FAC0186",
+      "name": "Lucknow APMC Mandi #49",
+      "type": "Market",
+      "city": "Lucknow",
+      "state": "Uttar Pradesh",
+      "latitude": 26.9089,
+      "longitude": 80.8322
+    },
+    {
+      "id": "FAC0187",
+      "name": "Lucknow HDFC Bank #43",
+      "type": "Bank",
+      "city": "Lucknow",
+      "state": "Uttar Pradesh",
+      "latitude": 26.8373,
+      "longitude": 80.8836
+    },
+    {
+      "id": "FAC0188",
+      "name": "Lucknow Central Warehouse #74",
+      "type": "Warehouse",
+      "city": "Lucknow",
+      "state": "Uttar Pradesh",
+      "latitude": 26.8124,
+      "longitude": 80.8595
+    },
+    {
+      "id": "FAC0189",
+      "name": "Lucknow Panchayat Samiti #62",
+      "type": "Government Office",
+      "city": "Lucknow",
+      "state": "Uttar Pradesh",
+      "latitude": 26.9428,
+      "longitude": 80.8448
+    },
+    {
+      "id": "FAC0190",
+      "name": "Lucknow MSME Center #91",
+      "type": "Training Center",
+      "city": "Lucknow",
+      "state": "Uttar Pradesh",
+      "latitude": 26.7959,
+      "longitude": 80.9004
+    },
+    {
+      "id": "FAC0191",
+      "name": "Kanpur APMC Mandi #24",
+      "type": "Market",
+      "city": "Kanpur",
+      "state": "Uttar Pradesh",
+      "latitude": 26.4147,
+      "longitude": 80.2295
+    },
+    {
+      "id": "FAC0192",
+      "name": "Kanpur NABARD Branch #40",
+      "type": "Bank",
+      "city": "Kanpur",
+      "state": "Uttar Pradesh",
+      "latitude": 26.5486,
+      "longitude": 80.4478
+    },
+    {
+      "id": "FAC0193",
+      "name": "Kanpur Agri-Storehouse #65",
+      "type": "Warehouse",
+      "city": "Kanpur",
+      "state": "Uttar Pradesh",
+      "latitude": 26.4538,
+      "longitude": 80.2496
+    },
+    {
+      "id": "FAC0194",
+      "name": "Kanpur District Agri Office #84",
+      "type": "Government Office",
+      "city": "Kanpur",
+      "state": "Uttar Pradesh",
+      "latitude": 26.5643,
+      "longitude": 80.3512
+    },
+    {
+      "id": "FAC0195",
+      "name": "Kanpur KVK Center #81",
+      "type": "Training Center",
+      "city": "Kanpur",
+      "state": "Uttar Pradesh",
+      "latitude": 26.5731,
+      "longitude": 80.4421
+    },
+    {
+      "id": "FAC0196",
+      "name": "Varanasi Agri Market #87",
+      "type": "Market",
+      "city": "Varanasi",
+      "state": "Uttar Pradesh",
+      "latitude": 25.3909,
+      "longitude": 83.0537
+    },
+    {
+      "id": "FAC0197",
+      "name": "Varanasi HDFC Bank #12",
+      "type": "Bank",
+      "city": "Varanasi",
+      "state": "Uttar Pradesh",
+      "latitude": 25.3681,
+      "longitude": 82.9109
+    },
+    {
+      "id": "FAC0198",
+      "name": "Varanasi Agri-Storehouse #44",
+      "type": "Warehouse",
+      "city": "Varanasi",
+      "state": "Uttar Pradesh",
+      "latitude": 25.2557,
+      "longitude": 82.8776
+    },
+    {
+      "id": "FAC0199",
+      "name": "Varanasi Panchayat Samiti #57",
+      "type": "Government Office",
+      "city": "Varanasi",
+      "state": "Uttar Pradesh",
+      "latitude": 25.2093,
+      "longitude": 83.0713
+    },
+    {
+      "id": "FAC0200",
+      "name": "Varanasi MSME Center #73",
+      "type": "Training Center",
+      "city": "Varanasi",
+      "state": "Uttar Pradesh",
+      "latitude": 25.3708,
+      "longitude": 82.8864
+    },
+    {
+      "id": "FAC0201",
+      "name": "Agra Agri Market #50",
+      "type": "Market",
+      "city": "Agra",
+      "state": "Uttar Pradesh",
+      "latitude": 27.1871,
+      "longitude": 77.9403
+    },
+    {
+      "id": "FAC0202",
+      "name": "Agra HDFC Bank #67",
+      "type": "Bank",
+      "city": "Agra",
+      "state": "Uttar Pradesh",
+      "latitude": 27.1251,
+      "longitude": 77.8925
+    },
+    {
+      "id": "FAC0203",
+      "name": "Agra Supply Depot #78",
+      "type": "Warehouse",
+      "city": "Agra",
+      "state": "Uttar Pradesh",
+      "latitude": 27.1189,
+      "longitude": 78.0434
+    },
+    {
+      "id": "FAC0204",
+      "name": "Agra Revenue Department #91",
+      "type": "Government Office",
+      "city": "Agra",
+      "state": "Uttar Pradesh",
+      "latitude": 27.201,
+      "longitude": 77.9266
+    },
+    {
+      "id": "FAC0205",
+      "name": "Agra KVK Center #36",
+      "type": "Training Center",
+      "city": "Agra",
+      "state": "Uttar Pradesh",
+      "latitude": 27.1103,
+      "longitude": 78.069
+    },
+    {
+      "id": "FAC0206",
+      "name": "Allahabad Wholesale Plaza #34",
+      "type": "Market",
+      "city": "Allahabad",
+      "state": "Uttar Pradesh",
+      "latitude": 25.3614,
+      "longitude": 81.8446
+    },
+    {
+      "id": "FAC0207",
+      "name": "Allahabad NABARD Branch #36",
+      "type": "Bank",
+      "city": "Allahabad",
+      "state": "Uttar Pradesh",
+      "latitude": 25.4542,
+      "longitude": 81.7237
+    },
+    {
+      "id": "FAC0208",
+      "name": "Allahabad Agri-Storehouse #26",
+      "type": "Warehouse",
+      "city": "Allahabad",
+      "state": "Uttar Pradesh",
+      "latitude": 25.4572,
+      "longitude": 81.8412
+    },
+    {
+      "id": "FAC0209",
+      "name": "Allahabad Panchayat Samiti #32",
+      "type": "Government Office",
+      "city": "Allahabad",
+      "state": "Uttar Pradesh",
+      "latitude": 25.4351,
+      "longitude": 81.7965
+    },
+    {
+      "id": "FAC0210",
+      "name": "Allahabad Dairy Farm Institute #65",
+      "type": "Training Center",
+      "city": "Allahabad",
+      "state": "Uttar Pradesh",
+      "latitude": 25.554,
+      "longitude": 81.8268
+    },
+    {
+      "id": "FAC0211",
+      "name": "Meerut Agri Market #19",
+      "type": "Market",
+      "city": "Meerut",
+      "state": "Uttar Pradesh",
+      "latitude": 28.8901,
+      "longitude": 77.8213
+    },
+    {
+      "id": "FAC0212",
+      "name": "Meerut NABARD Branch #53",
+      "type": "Bank",
+      "city": "Meerut",
+      "state": "Uttar Pradesh",
+      "latitude": 28.9679,
+      "longitude": 77.6413
+    },
+    {
+      "id": "FAC0213",
+      "name": "Meerut Central Warehouse #17",
+      "type": "Warehouse",
+      "city": "Meerut",
+      "state": "Uttar Pradesh",
+      "latitude": 28.9864,
+      "longitude": 77.6396
+    },
+    {
+      "id": "FAC0214",
+      "name": "Meerut Panchayat Samiti #92",
+      "type": "Government Office",
+      "city": "Meerut",
+      "state": "Uttar Pradesh",
+      "latitude": 28.9891,
+      "longitude": 77.6992
+    },
+    {
+      "id": "FAC0215",
+      "name": "Meerut RSETI Training #31",
+      "type": "Training Center",
+      "city": "Meerut",
+      "state": "Uttar Pradesh",
+      "latitude": 28.9626,
+      "longitude": 77.6773
+    },
+    {
+      "id": "FAC0216",
+      "name": "Ghaziabad APMC Mandi #76",
+      "type": "Market",
+      "city": "Ghaziabad",
+      "state": "Uttar Pradesh",
+      "latitude": 28.7555,
+      "longitude": 77.3711
+    },
+    {
+      "id": "FAC0217",
+      "name": "Ghaziabad Cooperative Bank #87",
+      "type": "Bank",
+      "city": "Ghaziabad",
+      "state": "Uttar Pradesh",
+      "latitude": 28.6595,
+      "longitude": 77.4369
+    },
+    {
+      "id": "FAC0218",
+      "name": "Ghaziabad Agri-Storehouse #78",
+      "type": "Warehouse",
+      "city": "Ghaziabad",
+      "state": "Uttar Pradesh",
+      "latitude": 28.6489,
+      "longitude": 77.4311
+    },
+    {
+      "id": "FAC0219",
+      "name": "Ghaziabad Panchayat Samiti #50",
+      "type": "Government Office",
+      "city": "Ghaziabad",
+      "state": "Uttar Pradesh",
+      "latitude": 28.5716,
+      "longitude": 77.4594
+    },
+    {
+      "id": "FAC0220",
+      "name": "Ghaziabad Dairy Farm Institute #63",
+      "type": "Training Center",
+      "city": "Ghaziabad",
+      "state": "Uttar Pradesh",
+      "latitude": 28.676,
+      "longitude": 77.413
+    },
+    {
+      "id": "FAC0221",
+      "name": "Noida Trade Bazaar #47",
+      "type": "Market",
+      "city": "Noida",
+      "state": "Uttar Pradesh",
+      "latitude": 28.5994,
+      "longitude": 77.4262
+    },
+    {
+      "id": "FAC0222",
+      "name": "Noida Canara Bank #77",
+      "type": "Bank",
+      "city": "Noida",
+      "state": "Uttar Pradesh",
+      "latitude": 28.5117,
+      "longitude": 77.42
+    },
+    {
+      "id": "FAC0223",
+      "name": "Noida FCI Godown #42",
+      "type": "Warehouse",
+      "city": "Noida",
+      "state": "Uttar Pradesh",
+      "latitude": 28.5179,
+      "longitude": 77.2803
+    },
+    {
+      "id": "FAC0224",
+      "name": "Noida Panchayat Samiti #88",
+      "type": "Government Office",
+      "city": "Noida",
+      "state": "Uttar Pradesh",
+      "latitude": 28.5058,
+      "longitude": 77.324
+    },
+    {
+      "id": "FAC0225",
+      "name": "Noida MSME Center #98",
+      "type": "Training Center",
+      "city": "Noida",
+      "state": "Uttar Pradesh",
+      "latitude": 28.5565,
+      "longitude": 77.3666
+    },
+    {
+      "id": "FAC0226",
+      "name": "Chandigarh Agri Market #23",
+      "type": "Market",
+      "city": "Chandigarh",
+      "state": "Punjab",
+      "latitude": 30.6975,
+      "longitude": 76.7232
+    },
+    {
+      "id": "FAC0227",
+      "name": "Chandigarh State Bank of India #92",
+      "type": "Bank",
+      "city": "Chandigarh",
+      "state": "Punjab",
+      "latitude": 30.8477,
+      "longitude": 76.8498
+    },
+    {
+      "id": "FAC0228",
+      "name": "Chandigarh Supply Depot #28",
+      "type": "Warehouse",
+      "city": "Chandigarh",
+      "state": "Punjab",
+      "latitude": 30.7256,
+      "longitude": 76.8337
+    },
+    {
+      "id": "FAC0229",
+      "name": "Chandigarh District Agri Office #94",
+      "type": "Government Office",
+      "city": "Chandigarh",
+      "state": "Punjab",
+      "latitude": 30.7742,
+      "longitude": 76.7608
+    },
+    {
+      "id": "FAC0230",
+      "name": "Chandigarh MSME Center #63",
+      "type": "Training Center",
+      "city": "Chandigarh",
+      "state": "Punjab",
+      "latitude": 30.8526,
+      "longitude": 76.853
+    },
+    {
+      "id": "FAC0231",
+      "name": "Ludhiana APMC Mandi #10",
+      "type": "Market",
+      "city": "Ludhiana",
+      "state": "Punjab",
+      "latitude": 30.9242,
+      "longitude": 75.8525
+    },
+    {
+      "id": "FAC0232",
+      "name": "Ludhiana Canara Bank #53",
+      "type": "Bank",
+      "city": "Ludhiana",
+      "state": "Punjab",
+      "latitude": 31.0233,
+      "longitude": 75.9598
+    },
+    {
+      "id": "FAC0233",
+      "name": "Ludhiana FCI Godown #90",
+      "type": "Warehouse",
+      "city": "Ludhiana",
+      "state": "Punjab",
+      "latitude": 30.9691,
+      "longitude": 75.8121
+    },
+    {
+      "id": "FAC0234",
+      "name": "Ludhiana Revenue Department #68",
+      "type": "Government Office",
+      "city": "Ludhiana",
+      "state": "Punjab",
+      "latitude": 30.8584,
+      "longitude": 75.8508
+    },
+    {
+      "id": "FAC0235",
+      "name": "Ludhiana Skill India Hub #34",
+      "type": "Training Center",
+      "city": "Ludhiana",
+      "state": "Punjab",
+      "latitude": 30.9945,
+      "longitude": 75.9763
+    },
+    {
+      "id": "FAC0236",
+      "name": "Amritsar Retail Hub #49",
+      "type": "Market",
+      "city": "Amritsar",
+      "state": "Punjab",
+      "latitude": 31.5517,
+      "longitude": 74.9727
+    },
+    {
+      "id": "FAC0237",
+      "name": "Amritsar HDFC Bank #84",
+      "type": "Bank",
+      "city": "Amritsar",
+      "state": "Punjab",
+      "latitude": 31.5975,
+      "longitude": 74.8391
+    },
+    {
+      "id": "FAC0238",
+      "name": "Amritsar FCI Godown #15",
+      "type": "Warehouse",
+      "city": "Amritsar",
+      "state": "Punjab",
+      "latitude": 31.584,
+      "longitude": 74.948
+    },
+    {
+      "id": "FAC0239",
+      "name": "Amritsar Panchayat Samiti #74",
+      "type": "Government Office",
+      "city": "Amritsar",
+      "state": "Punjab",
+      "latitude": 31.7375,
+      "longitude": 74.9054
+    },
+    {
+      "id": "FAC0240",
+      "name": "Amritsar MSME Center #71",
+      "type": "Training Center",
+      "city": "Amritsar",
+      "state": "Punjab",
+      "latitude": 31.6793,
+      "longitude": 74.8339
+    },
+    {
+      "id": "FAC0241",
+      "name": "Jalandhar Wholesale Plaza #68",
+      "type": "Market",
+      "city": "Jalandhar",
+      "state": "Punjab",
+      "latitude": 31.3872,
+      "longitude": 75.6274
+    },
+    {
+      "id": "FAC0242",
+      "name": "Jalandhar HDFC Bank #56",
+      "type": "Bank",
+      "city": "Jalandhar",
+      "state": "Punjab",
+      "latitude": 31.246,
+      "longitude": 75.6017
+    },
+    {
+      "id": "FAC0243",
+      "name": "Jalandhar Cold Storage facility #65",
+      "type": "Warehouse",
+      "city": "Jalandhar",
+      "state": "Punjab",
+      "latitude": 31.4253,
+      "longitude": 75.666
+    },
+    {
+      "id": "FAC0244",
+      "name": "Jalandhar DIC Office #28",
+      "type": "Government Office",
+      "city": "Jalandhar",
+      "state": "Punjab",
+      "latitude": 31.2158,
+      "longitude": 75.5816
+    },
+    {
+      "id": "FAC0245",
+      "name": "Jalandhar Skill India Hub #35",
+      "type": "Training Center",
+      "city": "Jalandhar",
+      "state": "Punjab",
+      "latitude": 31.4207,
+      "longitude": 75.5924
+    },
+    {
+      "id": "FAC0246",
+      "name": "Bhopal Wholesale Plaza #89",
+      "type": "Market",
+      "city": "Bhopal",
+      "state": "Madhya Pradesh",
+      "latitude": 23.1991,
+      "longitude": 77.3312
+    },
+    {
+      "id": "FAC0247",
+      "name": "Bhopal Cooperative Bank #77",
+      "type": "Bank",
+      "city": "Bhopal",
+      "state": "Madhya Pradesh",
+      "latitude": 23.1341,
+      "longitude": 77.3558
+    },
+    {
+      "id": "FAC0248",
+      "name": "Bhopal Central Warehouse #85",
+      "type": "Warehouse",
+      "city": "Bhopal",
+      "state": "Madhya Pradesh",
+      "latitude": 23.2403,
+      "longitude": 77.4223
+    },
+    {
+      "id": "FAC0249",
+      "name": "Bhopal DIC Office #83",
+      "type": "Government Office",
+      "city": "Bhopal",
+      "state": "Madhya Pradesh",
+      "latitude": 23.2061,
+      "longitude": 77.523
+    },
+    {
+      "id": "FAC0250",
+      "name": "Bhopal MSME Center #41",
+      "type": "Training Center",
+      "city": "Bhopal",
+      "state": "Madhya Pradesh",
+      "latitude": 23.2233,
+      "longitude": 77.3294
+    },
+    {
+      "id": "FAC0251",
+      "name": "Indore Retail Hub #92",
+      "type": "Market",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "latitude": 22.8161,
+      "longitude": 75.8197
+    },
+    {
+      "id": "FAC0252",
+      "name": "Indore NABARD Branch #24",
+      "type": "Bank",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "latitude": 22.6457,
+      "longitude": 75.949
+    },
+    {
+      "id": "FAC0253",
+      "name": "Indore Supply Depot #75",
+      "type": "Warehouse",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "latitude": 22.7964,
+      "longitude": 75.9727
+    },
+    {
+      "id": "FAC0254",
+      "name": "Indore Revenue Department #87",
+      "type": "Government Office",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "latitude": 22.7656,
+      "longitude": 75.8601
+    },
+    {
+      "id": "FAC0255",
+      "name": "Indore MSME Center #80",
+      "type": "Training Center",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "latitude": 22.6401,
+      "longitude": 75.8486
+    },
+    {
+      "id": "FAC0256",
+      "name": "Gwalior Agri Market #13",
+      "type": "Market",
+      "city": "Gwalior",
+      "state": "Madhya Pradesh",
+      "latitude": 26.2729,
+      "longitude": 78.076
+    },
+    {
+      "id": "FAC0257",
+      "name": "Gwalior Canara Bank #14",
+      "type": "Bank",
+      "city": "Gwalior",
+      "state": "Madhya Pradesh",
+      "latitude": 26.2223,
+      "longitude": 78.2984
+    },
+    {
+      "id": "FAC0258",
+      "name": "Gwalior Cold Storage facility #98",
+      "type": "Warehouse",
+      "city": "Gwalior",
+      "state": "Madhya Pradesh",
+      "latitude": 26.1374,
+      "longitude": 78.156
+    },
+    {
+      "id": "FAC0259",
+      "name": "Gwalior DIC Office #20",
+      "type": "Government Office",
+      "city": "Gwalior",
+      "state": "Madhya Pradesh",
+      "latitude": 26.1629,
+      "longitude": 78.2066
+    },
+    {
+      "id": "FAC0260",
+      "name": "Gwalior KVK Center #13",
+      "type": "Training Center",
+      "city": "Gwalior",
+      "state": "Madhya Pradesh",
+      "latitude": 26.3095,
+      "longitude": 78.2578
+    },
+    {
+      "id": "FAC0261",
+      "name": "Jabalpur Wholesale Plaza #14",
+      "type": "Market",
+      "city": "Jabalpur",
+      "state": "Madhya Pradesh",
+      "latitude": 23.2565,
+      "longitude": 80.0072
+    },
+    {
+      "id": "FAC0262",
+      "name": "Jabalpur State Bank of India #23",
+      "type": "Bank",
+      "city": "Jabalpur",
+      "state": "Madhya Pradesh",
+      "latitude": 23.2076,
+      "longitude": 79.95
+    },
+    {
+      "id": "FAC0263",
+      "name": "Jabalpur Central Warehouse #70",
+      "type": "Warehouse",
+      "city": "Jabalpur",
+      "state": "Madhya Pradesh",
+      "latitude": 23.0606,
+      "longitude": 80.1033
+    },
+    {
+      "id": "FAC0264",
+      "name": "Jabalpur District Agri Office #21",
+      "type": "Government Office",
+      "city": "Jabalpur",
+      "state": "Madhya Pradesh",
+      "latitude": 23.0751,
+      "longitude": 79.9932
+    },
+    {
+      "id": "FAC0265",
+      "name": "Jabalpur Skill India Hub #20",
+      "type": "Training Center",
+      "city": "Jabalpur",
+      "state": "Madhya Pradesh",
+      "latitude": 23.1082,
+      "longitude": 79.9907
+    },
+    {
+      "id": "FAC0266",
+      "name": "Patna APMC Mandi #27",
+      "type": "Market",
+      "city": "Patna",
+      "state": "Bihar",
+      "latitude": 25.4966,
+      "longitude": 85.2129
+    },
+    {
+      "id": "FAC0267",
+      "name": "Patna Canara Bank #67",
+      "type": "Bank",
+      "city": "Patna",
+      "state": "Bihar",
+      "latitude": 25.5683,
+      "longitude": 85.0368
+    },
+    {
+      "id": "FAC0268",
+      "name": "Patna Supply Depot #66",
+      "type": "Warehouse",
+      "city": "Patna",
+      "state": "Bihar",
+      "latitude": 25.5303,
+      "longitude": 85.0837
+    },
+    {
+      "id": "FAC0269",
+      "name": "Patna Sub-Registrar Office #49",
+      "type": "Government Office",
+      "city": "Patna",
+      "state": "Bihar",
+      "latitude": 25.6943,
+      "longitude": 85.2409
+    },
+    {
+      "id": "FAC0270",
+      "name": "Patna Dairy Farm Institute #60",
+      "type": "Training Center",
+      "city": "Patna",
+      "state": "Bihar",
+      "latitude": 25.6476,
+      "longitude": 85.0641
+    },
+    {
+      "id": "FAC0271",
+      "name": "Gaya Trade Bazaar #12",
+      "type": "Market",
+      "city": "Gaya",
+      "state": "Bihar",
+      "latitude": 24.6895,
+      "longitude": 85.0191
+    },
+    {
+      "id": "FAC0272",
+      "name": "Gaya State Bank of India #47",
+      "type": "Bank",
+      "city": "Gaya",
+      "state": "Bihar",
+      "latitude": 24.7457,
+      "longitude": 85.1152
+    },
+    {
+      "id": "FAC0273",
+      "name": "Gaya Central Warehouse #37",
+      "type": "Warehouse",
+      "city": "Gaya",
+      "state": "Bihar",
+      "latitude": 24.7047,
+      "longitude": 84.879
+    },
+    {
+      "id": "FAC0274",
+      "name": "Gaya District Agri Office #59",
+      "type": "Government Office",
+      "city": "Gaya",
+      "state": "Bihar",
+      "latitude": 24.8281,
+      "longitude": 85.0845
+    },
+    {
+      "id": "FAC0275",
+      "name": "Gaya Skill India Hub #47",
+      "type": "Training Center",
+      "city": "Gaya",
+      "state": "Bihar",
+      "latitude": 24.8351,
+      "longitude": 84.8997
+    },
+    {
+      "id": "FAC0276",
+      "name": "Bhagalpur Agri Market #46",
+      "type": "Market",
+      "city": "Bhagalpur",
+      "state": "Bihar",
+      "latitude": 25.3479,
+      "longitude": 86.9366
+    },
+    {
+      "id": "FAC0277",
+      "name": "Bhagalpur HDFC Bank #31",
+      "type": "Bank",
+      "city": "Bhagalpur",
+      "state": "Bihar",
+      "latitude": 25.1893,
+      "longitude": 86.9517
+    },
+    {
+      "id": "FAC0278",
+      "name": "Bhagalpur Cold Storage facility #64",
+      "type": "Warehouse",
+      "city": "Bhagalpur",
+      "state": "Bihar",
+      "latitude": 25.1644,
+      "longitude": 87.0225
+    },
+    {
+      "id": "FAC0279",
+      "name": "Bhagalpur DIC Office #90",
+      "type": "Government Office",
+      "city": "Bhagalpur",
+      "state": "Bihar",
+      "latitude": 25.2205,
+      "longitude": 86.9181
+    },
+    {
+      "id": "FAC0280",
+      "name": "Bhagalpur Skill India Hub #29",
+      "type": "Training Center",
+      "city": "Bhagalpur",
+      "state": "Bihar",
+      "latitude": 25.304,
+      "longitude": 87.0776
+    },
+    {
+      "id": "FAC0281",
+      "name": "Bhubaneswar Retail Hub #12",
+      "type": "Market",
+      "city": "Bhubaneswar",
+      "state": "Odisha",
+      "latitude": 20.4022,
+      "longitude": 85.8797
+    },
+    {
+      "id": "FAC0282",
+      "name": "Bhubaneswar Cooperative Bank #96",
+      "type": "Bank",
+      "city": "Bhubaneswar",
+      "state": "Odisha",
+      "latitude": 20.2329,
+      "longitude": 85.7147
+    },
+    {
+      "id": "FAC0283",
+      "name": "Bhubaneswar Central Warehouse #70",
+      "type": "Warehouse",
+      "city": "Bhubaneswar",
+      "state": "Odisha",
+      "latitude": 20.3055,
+      "longitude": 85.9057
+    },
+    {
+      "id": "FAC0284",
+      "name": "Bhubaneswar DIC Office #47",
+      "type": "Government Office",
+      "city": "Bhubaneswar",
+      "state": "Odisha",
+      "latitude": 20.3468,
+      "longitude": 85.9263
+    },
+    {
+      "id": "FAC0285",
+      "name": "Bhubaneswar Skill India Hub #35",
+      "type": "Training Center",
+      "city": "Bhubaneswar",
+      "state": "Odisha",
+      "latitude": 20.1897,
+      "longitude": 85.8741
+    },
+    {
+      "id": "FAC0286",
+      "name": "Cuttack Retail Hub #41",
+      "type": "Market",
+      "city": "Cuttack",
+      "state": "Odisha",
+      "latitude": 20.3372,
+      "longitude": 85.7652
+    },
+    {
+      "id": "FAC0287",
+      "name": "Cuttack HDFC Bank #88",
+      "type": "Bank",
+      "city": "Cuttack",
+      "state": "Odisha",
+      "latitude": 20.4662,
+      "longitude": 85.9755
+    },
+    {
+      "id": "FAC0288",
+      "name": "Cuttack Supply Depot #39",
+      "type": "Warehouse",
+      "city": "Cuttack",
+      "state": "Odisha",
+      "latitude": 20.4557,
+      "longitude": 85.8222
+    },
+    {
+      "id": "FAC0289",
+      "name": "Cuttack DIC Office #86",
+      "type": "Government Office",
+      "city": "Cuttack",
+      "state": "Odisha",
+      "latitude": 20.4532,
+      "longitude": 85.9341
+    },
+    {
+      "id": "FAC0290",
+      "name": "Cuttack MSME Center #97",
+      "type": "Training Center",
+      "city": "Cuttack",
+      "state": "Odisha",
+      "latitude": 20.512,
+      "longitude": 85.9326
+    },
+    {
+      "id": "FAC0291",
+      "name": "Thiruvananthapuram Retail Hub #31",
+      "type": "Market",
+      "city": "Thiruvananthapuram",
+      "state": "Kerala",
+      "latitude": 8.6042,
+      "longitude": 76.9003
+    },
+    {
+      "id": "FAC0292",
+      "name": "Thiruvananthapuram State Bank of India #68",
+      "type": "Bank",
+      "city": "Thiruvananthapuram",
+      "state": "Kerala",
+      "latitude": 8.5457,
+      "longitude": 76.8461
+    },
+    {
+      "id": "FAC0293",
+      "name": "Thiruvananthapuram Supply Depot #69",
+      "type": "Warehouse",
+      "city": "Thiruvananthapuram",
+      "state": "Kerala",
+      "latitude": 8.5884,
+      "longitude": 77.0312
+    },
+    {
+      "id": "FAC0294",
+      "name": "Thiruvananthapuram Revenue Department #14",
+      "type": "Government Office",
+      "city": "Thiruvananthapuram",
+      "state": "Kerala",
+      "latitude": 8.4343,
+      "longitude": 76.8082
+    },
+    {
+      "id": "FAC0295",
+      "name": "Thiruvananthapuram MSME Center #10",
+      "type": "Training Center",
+      "city": "Thiruvananthapuram",
+      "state": "Kerala",
+      "latitude": 8.6447,
+      "longitude": 76.838
+    },
+    {
+      "id": "FAC0296",
+      "name": "Kochi Retail Hub #66",
+      "type": "Market",
+      "city": "Kochi",
+      "state": "Kerala",
+      "latitude": 9.9821,
+      "longitude": 76.3298
+    },
+    {
+      "id": "FAC0297",
+      "name": "Kochi NABARD Branch #59",
+      "type": "Bank",
+      "city": "Kochi",
+      "state": "Kerala",
+      "latitude": 9.9223,
+      "longitude": 76.2383
+    },
+    {
+      "id": "FAC0298",
+      "name": "Kochi Central Warehouse #58",
+      "type": "Warehouse",
+      "city": "Kochi",
+      "state": "Kerala",
+      "latitude": 9.8518,
+      "longitude": 76.1375
+    },
+    {
+      "id": "FAC0299",
+      "name": "Kochi District Agri Office #84",
+      "type": "Government Office",
+      "city": "Kochi",
+      "state": "Kerala",
+      "latitude": 9.8565,
+      "longitude": 76.2758
+    },
+    {
+      "id": "FAC0300",
+      "name": "Kochi Skill India Hub #85",
+      "type": "Training Center",
+      "city": "Kochi",
+      "state": "Kerala",
+      "latitude": 9.8149,
+      "longitude": 76.2795
+    },
+    {
+      "id": "FAC0301",
+      "name": "Kozhikode Retail Hub #12",
+      "type": "Market",
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "latitude": 11.3341,
+      "longitude": 75.8303
+    },
+    {
+      "id": "FAC0302",
+      "name": "Kozhikode State Bank of India #48",
+      "type": "Bank",
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "latitude": 11.1442,
+      "longitude": 75.8015
+    },
+    {
+      "id": "FAC0303",
+      "name": "Kozhikode Cold Storage facility #19",
+      "type": "Warehouse",
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "latitude": 11.2816,
+      "longitude": 75.6856
+    },
+    {
+      "id": "FAC0304",
+      "name": "Kozhikode Panchayat Samiti #77",
+      "type": "Government Office",
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "latitude": 11.1952,
+      "longitude": 75.6644
+    },
+    {
+      "id": "FAC0305",
+      "name": "Kozhikode MSME Center #24",
+      "type": "Training Center",
+      "city": "Kozhikode",
+      "state": "Kerala",
+      "latitude": 11.1495,
+      "longitude": 75.6653
+    },
+    {
+      "id": "FAC0306",
+      "name": "Thrissur Retail Hub #81",
+      "type": "Market",
+      "city": "Thrissur",
+      "state": "Kerala",
+      "latitude": 10.6356,
+      "longitude": 76.2595
+    },
+    {
+      "id": "FAC0307",
+      "name": "Thrissur NABARD Branch #24",
+      "type": "Bank",
+      "city": "Thrissur",
+      "state": "Kerala",
+      "latitude": 10.5571,
+      "longitude": 76.3019
+    },
+    {
+      "id": "FAC0308",
+      "name": "Thrissur FCI Godown #54",
+      "type": "Warehouse",
+      "city": "Thrissur",
+      "state": "Kerala",
+      "latitude": 10.5438,
+      "longitude": 76.1497
+    },
+    {
+      "id": "FAC0309",
+      "name": "Thrissur Revenue Department #51",
+      "type": "Government Office",
+      "city": "Thrissur",
+      "state": "Kerala",
+      "latitude": 10.6291,
+      "longitude": 76.2588
+    },
+    {
+      "id": "FAC0310",
+      "name": "Thrissur Dairy Farm Institute #54",
+      "type": "Training Center",
+      "city": "Thrissur",
+      "state": "Kerala",
+      "latitude": 10.4699,
+      "longitude": 76.3022
+    },
+    {
+      "id": "FAC0311",
+      "name": "Guwahati Trade Bazaar #57",
+      "type": "Market",
+      "city": "Guwahati",
+      "state": "Assam",
+      "latitude": 26.1777,
+      "longitude": 91.653
+    },
+    {
+      "id": "FAC0312",
+      "name": "Guwahati NABARD Branch #37",
+      "type": "Bank",
+      "city": "Guwahati",
+      "state": "Assam",
+      "latitude": 26.111,
+      "longitude": 91.8613
+    },
+    {
+      "id": "FAC0313",
+      "name": "Guwahati Supply Depot #66",
+      "type": "Warehouse",
+      "city": "Guwahati",
+      "state": "Assam",
+      "latitude": 26.2372,
+      "longitude": 91.6373
+    },
+    {
+      "id": "FAC0314",
+      "name": "Guwahati District Agri Office #36",
+      "type": "Government Office",
+      "city": "Guwahati",
+      "state": "Assam",
+      "latitude": 26.1214,
+      "longitude": 91.777
+    },
+    {
+      "id": "FAC0315",
+      "name": "Guwahati MSME Center #31",
+      "type": "Training Center",
+      "city": "Guwahati",
+      "state": "Assam",
+      "latitude": 26.201,
+      "longitude": 91.7299
+    },
+    {
+      "id": "FAC0316",
+      "name": "Dispur APMC Mandi #31",
+      "type": "Market",
+      "city": "Dispur",
+      "state": "Assam",
+      "latitude": 26.1618,
+      "longitude": 91.8648
+    },
+    {
+      "id": "FAC0317",
+      "name": "Dispur State Bank of India #53",
+      "type": "Bank",
+      "city": "Dispur",
+      "state": "Assam",
+      "latitude": 26.212,
+      "longitude": 91.7165
+    },
+    {
+      "id": "FAC0318",
+      "name": "Dispur Agri-Storehouse #22",
+      "type": "Warehouse",
+      "city": "Dispur",
+      "state": "Assam",
+      "latitude": 26.0405,
+      "longitude": 91.7913
+    },
+    {
+      "id": "FAC0319",
+      "name": "Dispur Sub-Registrar Office #64",
+      "type": "Government Office",
+      "city": "Dispur",
+      "state": "Assam",
+      "latitude": 26.0575,
+      "longitude": 91.7917
+    },
+    {
+      "id": "FAC0320",
+      "name": "Dispur Dairy Farm Institute #22",
+      "type": "Training Center",
+      "city": "Dispur",
+      "state": "Assam",
+      "latitude": 26.152,
+      "longitude": 91.7278
+    },
+    {
+      "id": "FAC0321",
+      "name": "Ranchi Agri Market #46",
+      "type": "Market",
+      "city": "Ranchi",
+      "state": "Jharkhand",
+      "latitude": 23.4671,
+      "longitude": 85.341
+    },
+    {
+      "id": "FAC0322",
+      "name": "Ranchi Cooperative Bank #58",
+      "type": "Bank",
+      "city": "Ranchi",
+      "state": "Jharkhand",
+      "latitude": 23.2789,
+      "longitude": 85.4283
+    },
+    {
+      "id": "FAC0323",
+      "name": "Ranchi Cold Storage facility #63",
+      "type": "Warehouse",
+      "city": "Ranchi",
+      "state": "Jharkhand",
+      "latitude": 23.422,
+      "longitude": 85.2544
+    },
+    {
+      "id": "FAC0324",
+      "name": "Ranchi Sub-Registrar Office #16",
+      "type": "Government Office",
+      "city": "Ranchi",
+      "state": "Jharkhand",
+      "latitude": 23.227,
+      "longitude": 85.2507
+    },
+    {
+      "id": "FAC0325",
+      "name": "Ranchi RSETI Training #48",
+      "type": "Training Center",
+      "city": "Ranchi",
+      "state": "Jharkhand",
+      "latitude": 23.357,
+      "longitude": 85.3554
+    },
+    {
+      "id": "FAC0326",
+      "name": "Jamshedpur APMC Mandi #10",
+      "type": "Market",
+      "city": "Jamshedpur",
+      "state": "Jharkhand",
+      "latitude": 22.8971,
+      "longitude": 86.1527
+    },
+    {
+      "id": "FAC0327",
+      "name": "Jamshedpur HDFC Bank #49",
+      "type": "Bank",
+      "city": "Jamshedpur",
+      "state": "Jharkhand",
+      "latitude": 22.7424,
+      "longitude": 86.283
+    },
+    {
+      "id": "FAC0328",
+      "name": "Jamshedpur Supply Depot #77",
+      "type": "Warehouse",
+      "city": "Jamshedpur",
+      "state": "Jharkhand",
+      "latitude": 22.8001,
+      "longitude": 86.33
+    },
+    {
+      "id": "FAC0329",
+      "name": "Jamshedpur Panchayat Samiti #55",
+      "type": "Government Office",
+      "city": "Jamshedpur",
+      "state": "Jharkhand",
+      "latitude": 22.8992,
+      "longitude": 86.1178
+    },
+    {
+      "id": "FAC0330",
+      "name": "Jamshedpur Skill India Hub #84",
+      "type": "Training Center",
+      "city": "Jamshedpur",
+      "state": "Jharkhand",
+      "latitude": 22.7957,
+      "longitude": 86.1975
+    },
+    {
+      "id": "FAC0331",
+      "name": "Raipur Trade Bazaar #80",
+      "type": "Market",
+      "city": "Raipur",
+      "state": "Chhattisgarh",
+      "latitude": 21.313,
+      "longitude": 81.5368
+    },
+    {
+      "id": "FAC0332",
+      "name": "Raipur Canara Bank #65",
+      "type": "Bank",
+      "city": "Raipur",
+      "state": "Chhattisgarh",
+      "latitude": 21.3645,
+      "longitude": 81.652
+    },
+    {
+      "id": "FAC0333",
+      "name": "Raipur Central Warehouse #90",
+      "type": "Warehouse",
+      "city": "Raipur",
+      "state": "Chhattisgarh",
+      "latitude": 21.2984,
+      "longitude": 81.7289
+    },
+    {
+      "id": "FAC0334",
+      "name": "Raipur Revenue Department #26",
+      "type": "Government Office",
+      "city": "Raipur",
+      "state": "Chhattisgarh",
+      "latitude": 21.1843,
+      "longitude": 81.5377
+    },
+    {
+      "id": "FAC0335",
+      "name": "Raipur RSETI Training #67",
+      "type": "Training Center",
+      "city": "Raipur",
+      "state": "Chhattisgarh",
+      "latitude": 21.3004,
+      "longitude": 81.6743
+    },
+    {
+      "id": "FAC0336",
+      "name": "Bilaspur Trade Bazaar #17",
+      "type": "Market",
+      "city": "Bilaspur",
+      "state": "Chhattisgarh",
+      "latitude": 22.1087,
+      "longitude": 82.1939
+    },
+    {
+      "id": "FAC0337",
+      "name": "Bilaspur State Bank of India #31",
+      "type": "Bank",
+      "city": "Bilaspur",
+      "state": "Chhattisgarh",
+      "latitude": 22.166,
+      "longitude": 82.1493
+    },
+    {
+      "id": "FAC0338",
+      "name": "Bilaspur Central Warehouse #83",
+      "type": "Warehouse",
+      "city": "Bilaspur",
+      "state": "Chhattisgarh",
+      "latitude": 21.9614,
+      "longitude": 82.0811
+    },
+    {
+      "id": "FAC0339",
+      "name": "Bilaspur District Agri Office #75",
+      "type": "Government Office",
+      "city": "Bilaspur",
+      "state": "Chhattisgarh",
+      "latitude": 22.0706,
+      "longitude": 82.048
+    },
+    {
+      "id": "FAC0340",
+      "name": "Bilaspur MSME Center #96",
+      "type": "Training Center",
+      "city": "Bilaspur",
+      "state": "Chhattisgarh",
+      "latitude": 22.1823,
+      "longitude": 82.0231
+    },
+    {
+      "id": "FAC0341",
+      "name": "Dehradun Wholesale Plaza #50",
+      "type": "Market",
+      "city": "Dehradun",
+      "state": "Uttarakhand",
+      "latitude": 30.4143,
+      "longitude": 78.0903
+    },
+    {
+      "id": "FAC0342",
+      "name": "Dehradun Cooperative Bank #86",
+      "type": "Bank",
+      "city": "Dehradun",
+      "state": "Uttarakhand",
+      "latitude": 30.1961,
+      "longitude": 78.0035
+    },
+    {
+      "id": "FAC0343",
+      "name": "Dehradun FCI Godown #18",
+      "type": "Warehouse",
+      "city": "Dehradun",
+      "state": "Uttarakhand",
+      "latitude": 30.3221,
+      "longitude": 78.1184
+    },
+    {
+      "id": "FAC0344",
+      "name": "Dehradun Revenue Department #63",
+      "type": "Government Office",
+      "city": "Dehradun",
+      "state": "Uttarakhand",
+      "latitude": 30.3758,
+      "longitude": 78.1322
+    },
+    {
+      "id": "FAC0345",
+      "name": "Dehradun Dairy Farm Institute #70",
+      "type": "Training Center",
+      "city": "Dehradun",
+      "state": "Uttarakhand",
+      "latitude": 30.4399,
+      "longitude": 77.9397
+    },
+    {
+      "id": "FAC0346",
+      "name": "Haridwar Trade Bazaar #23",
+      "type": "Market",
+      "city": "Haridwar",
+      "state": "Uttarakhand",
+      "latitude": 29.9569,
+      "longitude": 78.0876
+    },
+    {
+      "id": "FAC0347",
+      "name": "Haridwar Canara Bank #80",
+      "type": "Bank",
+      "city": "Haridwar",
+      "state": "Uttarakhand",
+      "latitude": 29.9476,
+      "longitude": 78.18
+    },
+    {
+      "id": "FAC0348",
+      "name": "Haridwar Cold Storage facility #27",
+      "type": "Warehouse",
+      "city": "Haridwar",
+      "state": "Uttarakhand",
+      "latitude": 29.9422,
+      "longitude": 78.2637
+    },
+    {
+      "id": "FAC0349",
+      "name": "Haridwar District Agri Office #19",
+      "type": "Government Office",
+      "city": "Haridwar",
+      "state": "Uttarakhand",
+      "latitude": 29.9828,
+      "longitude": 78.0936
+    },
+    {
+      "id": "FAC0350",
+      "name": "Haridwar KVK Center #88",
+      "type": "Training Center",
+      "city": "Haridwar",
+      "state": "Uttarakhand",
+      "latitude": 30.0742,
+      "longitude": 78.0824
+    },
+    {
+      "id": "FAC0351",
+      "name": "Shimla Retail Hub #25",
+      "type": "Market",
+      "city": "Shimla",
+      "state": "Himachal Pradesh",
+      "latitude": 31.092,
+      "longitude": 77.0953
+    },
+    {
+      "id": "FAC0352",
+      "name": "Shimla NABARD Branch #67",
+      "type": "Bank",
+      "city": "Shimla",
+      "state": "Himachal Pradesh",
+      "latitude": 31.0863,
+      "longitude": 77.1426
+    },
+    {
+      "id": "FAC0353",
+      "name": "Shimla Agri-Storehouse #72",
+      "type": "Warehouse",
+      "city": "Shimla",
+      "state": "Himachal Pradesh",
+      "latitude": 31.1107,
+      "longitude": 77.1805
+    },
+    {
+      "id": "FAC0354",
+      "name": "Shimla Sub-Registrar Office #18",
+      "type": "Government Office",
+      "city": "Shimla",
+      "state": "Himachal Pradesh",
+      "latitude": 31.0958,
+      "longitude": 77.3
+    },
+    {
+      "id": "FAC0355",
+      "name": "Shimla Dairy Farm Institute #62",
+      "type": "Training Center",
+      "city": "Shimla",
+      "state": "Himachal Pradesh",
+      "latitude": 31.0765,
+      "longitude": 77.1199
+    },
+    {
+      "id": "FAC0356",
+      "name": "Dharamshala Wholesale Plaza #53",
+      "type": "Market",
+      "city": "Dharamshala",
+      "state": "Himachal Pradesh",
+      "latitude": 32.1543,
+      "longitude": 76.2751
+    },
+    {
+      "id": "FAC0357",
+      "name": "Dharamshala Cooperative Bank #94",
+      "type": "Bank",
+      "city": "Dharamshala",
+      "state": "Himachal Pradesh",
+      "latitude": 32.1409,
+      "longitude": 76.4377
+    },
+    {
+      "id": "FAC0358",
+      "name": "Dharamshala Supply Depot #51",
+      "type": "Warehouse",
+      "city": "Dharamshala",
+      "state": "Himachal Pradesh",
+      "latitude": 32.3042,
+      "longitude": 76.4102
+    },
+    {
+      "id": "FAC0359",
+      "name": "Dharamshala Panchayat Samiti #50",
+      "type": "Government Office",
+      "city": "Dharamshala",
+      "state": "Himachal Pradesh",
+      "latitude": 32.2473,
+      "longitude": 76.3866
+    },
+    {
+      "id": "FAC0360",
+      "name": "Dharamshala KVK Center #74",
+      "type": "Training Center",
+      "city": "Dharamshala",
+      "state": "Himachal Pradesh",
+      "latitude": 32.2,
+      "longitude": 76.3488
+    },
+    {
+      "id": "FAC0361",
+      "name": "Srinagar Retail Hub #30",
+      "type": "Market",
+      "city": "Srinagar",
+      "state": "Jammu and Kashmir",
+      "latitude": 34.0831,
+      "longitude": 74.866
+    },
+    {
+      "id": "FAC0362",
+      "name": "Srinagar NABARD Branch #32",
+      "type": "Bank",
+      "city": "Srinagar",
+      "state": "Jammu and Kashmir",
+      "latitude": 34.1703,
+      "longitude": 74.8205
+    },
+    {
+      "id": "FAC0363",
+      "name": "Srinagar FCI Godown #60",
+      "type": "Warehouse",
+      "city": "Srinagar",
+      "state": "Jammu and Kashmir",
+      "latitude": 34.0076,
+      "longitude": 74.8901
+    },
+    {
+      "id": "FAC0364",
+      "name": "Srinagar Revenue Department #14",
+      "type": "Government Office",
+      "city": "Srinagar",
+      "state": "Jammu and Kashmir",
+      "latitude": 34.1673,
+      "longitude": 74.6818
+    },
+    {
+      "id": "FAC0365",
+      "name": "Srinagar Skill India Hub #40",
+      "type": "Training Center",
+      "city": "Srinagar",
+      "state": "Jammu and Kashmir",
+      "latitude": 34.169,
+      "longitude": 74.9064
+    },
+    {
+      "id": "FAC0366",
+      "name": "Jammu Trade Bazaar #21",
+      "type": "Market",
+      "city": "Jammu",
+      "state": "Jammu and Kashmir",
+      "latitude": 32.622,
+      "longitude": 74.7824
+    },
+    {
+      "id": "FAC0367",
+      "name": "Jammu HDFC Bank #16",
+      "type": "Bank",
+      "city": "Jammu",
+      "state": "Jammu and Kashmir",
+      "latitude": 32.8377,
+      "longitude": 74.7845
+    },
+    {
+      "id": "FAC0368",
+      "name": "Jammu Cold Storage facility #67",
+      "type": "Warehouse",
+      "city": "Jammu",
+      "state": "Jammu and Kashmir",
+      "latitude": 32.801,
+      "longitude": 74.8023
+    },
+    {
+      "id": "FAC0369",
+      "name": "Jammu Sub-Registrar Office #64",
+      "type": "Government Office",
+      "city": "Jammu",
+      "state": "Jammu and Kashmir",
+      "latitude": 32.8049,
+      "longitude": 74.9278
+    },
+    {
+      "id": "FAC0370",
+      "name": "Jammu KVK Center #50",
+      "type": "Training Center",
+      "city": "Jammu",
+      "state": "Jammu and Kashmir",
+      "latitude": 32.7117,
+      "longitude": 74.7905
+    },
+    {
+      "id": "FAC0371",
+      "name": "Vijayawada Wholesale Plaza #64",
+      "type": "Market",
+      "city": "Vijayawada",
+      "state": "Andhra Pradesh",
+      "latitude": 16.4384,
+      "longitude": 80.5442
+    },
+    {
+      "id": "FAC0372",
+      "name": "Vijayawada Cooperative Bank #20",
+      "type": "Bank",
+      "city": "Vijayawada",
+      "state": "Andhra Pradesh",
+      "latitude": 16.5967,
+      "longitude": 80.6206
+    },
+    {
+      "id": "FAC0373",
+      "name": "Vijayawada Cold Storage facility #55",
+      "type": "Warehouse",
+      "city": "Vijayawada",
+      "state": "Andhra Pradesh",
+      "latitude": 16.5075,
+      "longitude": 80.5816
+    },
+    {
+      "id": "FAC0374",
+      "name": "Vijayawada DIC Office #72",
+      "type": "Government Office",
+      "city": "Vijayawada",
+      "state": "Andhra Pradesh",
+      "latitude": 16.4545,
+      "longitude": 80.6128
+    },
+    {
+      "id": "FAC0375",
+      "name": "Vijayawada KVK Center #10",
+      "type": "Training Center",
+      "city": "Vijayawada",
+      "state": "Andhra Pradesh",
+      "latitude": 16.6071,
+      "longitude": 80.5722
+    },
+    {
+      "id": "FAC0376",
+      "name": "Visakhapatnam Agri Market #38",
+      "type": "Market",
+      "city": "Visakhapatnam",
+      "state": "Andhra Pradesh",
+      "latitude": 17.6237,
+      "longitude": 83.1978
+    },
+    {
+      "id": "FAC0377",
+      "name": "Visakhapatnam HDFC Bank #33",
+      "type": "Bank",
+      "city": "Visakhapatnam",
+      "state": "Andhra Pradesh",
+      "latitude": 17.8032,
+      "longitude": 83.1348
+    },
+    {
+      "id": "FAC0378",
+      "name": "Visakhapatnam Supply Depot #10",
+      "type": "Warehouse",
+      "city": "Visakhapatnam",
+      "state": "Andhra Pradesh",
+      "latitude": 17.8141,
+      "longitude": 83.22
+    },
+    {
+      "id": "FAC0379",
+      "name": "Visakhapatnam Panchayat Samiti #42",
+      "type": "Government Office",
+      "city": "Visakhapatnam",
+      "state": "Andhra Pradesh",
+      "latitude": 17.6822,
+      "longitude": 83.3027
+    },
+    {
+      "id": "FAC0380",
+      "name": "Visakhapatnam MSME Center #21",
+      "type": "Training Center",
+      "city": "Visakhapatnam",
+      "state": "Andhra Pradesh",
+      "latitude": 17.5912,
+      "longitude": 83.2438
+    },
+    {
+      "id": "FAC0381",
+      "name": "Guntur Retail Hub #70",
+      "type": "Market",
+      "city": "Guntur",
+      "state": "Andhra Pradesh",
+      "latitude": 16.1944,
+      "longitude": 80.3115
+    },
+    {
+      "id": "FAC0382",
+      "name": "Guntur Canara Bank #42",
+      "type": "Bank",
+      "city": "Guntur",
+      "state": "Andhra Pradesh",
+      "latitude": 16.3407,
+      "longitude": 80.5293
+    },
+    {
+      "id": "FAC0383",
+      "name": "Guntur Central Warehouse #25",
+      "type": "Warehouse",
+      "city": "Guntur",
+      "state": "Andhra Pradesh",
+      "latitude": 16.2633,
+      "longitude": 80.3997
+    },
+    {
+      "id": "FAC0384",
+      "name": "Guntur District Agri Office #34",
+      "type": "Government Office",
+      "city": "Guntur",
+      "state": "Andhra Pradesh",
+      "latitude": 16.2786,
+      "longitude": 80.4292
+    },
+    {
+      "id": "FAC0385",
+      "name": "Guntur Skill India Hub #27",
+      "type": "Training Center",
+      "city": "Guntur",
+      "state": "Andhra Pradesh",
+      "latitude": 16.3828,
+      "longitude": 80.5396
+    },
+    {
+      "id": "FAC0386",
+      "name": "Tirupati Wholesale Plaza #27",
+      "type": "Market",
+      "city": "Tirupati",
+      "state": "Andhra Pradesh",
+      "latitude": 13.6568,
+      "longitude": 79.3548
+    },
+    {
+      "id": "FAC0387",
+      "name": "Tirupati Canara Bank #75",
+      "type": "Bank",
+      "city": "Tirupati",
+      "state": "Andhra Pradesh",
+      "latitude": 13.5394,
+      "longitude": 79.3739
+    },
+    {
+      "id": "FAC0388",
+      "name": "Tirupati Supply Depot #59",
+      "type": "Warehouse",
+      "city": "Tirupati",
+      "state": "Andhra Pradesh",
+      "latitude": 13.594,
+      "longitude": 79.5425
+    },
+    {
+      "id": "FAC0389",
+      "name": "Tirupati DIC Office #90",
+      "type": "Government Office",
+      "city": "Tirupati",
+      "state": "Andhra Pradesh",
+      "latitude": 13.7427,
+      "longitude": 79.3529
+    },
+    {
+      "id": "FAC0390",
+      "name": "Tirupati Dairy Farm Institute #36",
+      "type": "Training Center",
+      "city": "Tirupati",
+      "state": "Andhra Pradesh",
+      "latitude": 13.5863,
+      "longitude": 79.3803
+    },
+    {
+      "id": "FAC0391",
+      "name": "Panaji Retail Hub #93",
+      "type": "Market",
+      "city": "Panaji",
+      "state": "Goa",
+      "latitude": 15.6166,
+      "longitude": 73.8517
+    },
+    {
+      "id": "FAC0392",
+      "name": "Panaji HDFC Bank #14",
+      "type": "Bank",
+      "city": "Panaji",
+      "state": "Goa",
+      "latitude": 15.5766,
+      "longitude": 73.8057
+    },
+    {
+      "id": "FAC0393",
+      "name": "Panaji FCI Godown #83",
+      "type": "Warehouse",
+      "city": "Panaji",
+      "state": "Goa",
+      "latitude": 15.5894,
+      "longitude": 73.8309
+    },
+    {
+      "id": "FAC0394",
+      "name": "Panaji Revenue Department #70",
+      "type": "Government Office",
+      "city": "Panaji",
+      "state": "Goa",
+      "latitude": 15.4938,
+      "longitude": 73.9317
+    },
+    {
+      "id": "FAC0395",
+      "name": "Panaji Dairy Farm Institute #76",
+      "type": "Training Center",
+      "city": "Panaji",
+      "state": "Goa",
+      "latitude": 15.6108,
+      "longitude": 73.88
+    },
+    {
+      "id": "FAC0396",
+      "name": "Margao APMC Mandi #11",
+      "type": "Market",
+      "city": "Margao",
+      "state": "Goa",
+      "latitude": 15.2346,
+      "longitude": 73.972
+    },
+    {
+      "id": "FAC0397",
+      "name": "Margao Cooperative Bank #72",
+      "type": "Bank",
+      "city": "Margao",
+      "state": "Goa",
+      "latitude": 15.3685,
+      "longitude": 74.0919
+    },
+    {
+      "id": "FAC0398",
+      "name": "Margao Central Warehouse #92",
+      "type": "Warehouse",
+      "city": "Margao",
+      "state": "Goa",
+      "latitude": 15.4074,
+      "longitude": 74.0274
+    },
+    {
+      "id": "FAC0399",
+      "name": "Margao Panchayat Samiti #38",
+      "type": "Government Office",
+      "city": "Margao",
+      "state": "Goa",
+      "latitude": 15.4097,
+      "longitude": 73.9507
+    },
+    {
+      "id": "FAC0400",
+      "name": "Margao MSME Center #10",
+      "type": "Training Center",
+      "city": "Margao",
+      "state": "Goa",
+      "latitude": 15.3808,
+      "longitude": 73.8873
+    },
+    {
+      "id": "FAC0401",
+      "name": "Imphal Agri Market #39",
+      "type": "Market",
+      "city": "Imphal",
+      "state": "Manipur",
+      "latitude": 24.7765,
+      "longitude": 93.9886
+    },
+    {
+      "id": "FAC0402",
+      "name": "Imphal Cooperative Bank #47",
+      "type": "Bank",
+      "city": "Imphal",
+      "state": "Manipur",
+      "latitude": 24.9105,
+      "longitude": 94.0319
+    },
+    {
+      "id": "FAC0403",
+      "name": "Imphal Cold Storage facility #37",
+      "type": "Warehouse",
+      "city": "Imphal",
+      "state": "Manipur",
+      "latitude": 24.876,
+      "longitude": 93.872
+    },
+    {
+      "id": "FAC0404",
+      "name": "Imphal District Agri Office #58",
+      "type": "Government Office",
+      "city": "Imphal",
+      "state": "Manipur",
+      "latitude": 24.8174,
+      "longitude": 93.879
+    },
+    {
+      "id": "FAC0405",
+      "name": "Imphal Dairy Farm Institute #91",
+      "type": "Training Center",
+      "city": "Imphal",
+      "state": "Manipur",
+      "latitude": 24.7185,
+      "longitude": 94.0378
+    },
+    {
+      "id": "FAC0406",
+      "name": "Aizawl Trade Bazaar #46",
+      "type": "Market",
+      "city": "Aizawl",
+      "state": "Mizoram",
+      "latitude": 23.6646,
+      "longitude": 92.8237
+    },
+    {
+      "id": "FAC0407",
+      "name": "Aizawl State Bank of India #81",
+      "type": "Bank",
+      "city": "Aizawl",
+      "state": "Mizoram",
+      "latitude": 23.7603,
+      "longitude": 92.7559
+    },
+    {
+      "id": "FAC0408",
+      "name": "Aizawl Supply Depot #57",
+      "type": "Warehouse",
+      "city": "Aizawl",
+      "state": "Mizoram",
+      "latitude": 23.8417,
+      "longitude": 92.6049
+    },
+    {
+      "id": "FAC0409",
+      "name": "Aizawl Revenue Department #30",
+      "type": "Government Office",
+      "city": "Aizawl",
+      "state": "Mizoram",
+      "latitude": 23.7444,
+      "longitude": 92.6923
+    },
+    {
+      "id": "FAC0410",
+      "name": "Aizawl RSETI Training #12",
+      "type": "Training Center",
+      "city": "Aizawl",
+      "state": "Mizoram",
+      "latitude": 23.6484,
+      "longitude": 92.7978
+    },
+    {
+      "id": "FAC0411",
+      "name": "Shillong Trade Bazaar #94",
+      "type": "Market",
+      "city": "Shillong",
+      "state": "Meghalaya",
+      "latitude": 25.4518,
+      "longitude": 91.7707
+    },
+    {
+      "id": "FAC0412",
+      "name": "Shillong NABARD Branch #11",
+      "type": "Bank",
+      "city": "Shillong",
+      "state": "Meghalaya",
+      "latitude": 25.5933,
+      "longitude": 91.9174
+    },
+    {
+      "id": "FAC0413",
+      "name": "Shillong Cold Storage facility #63",
+      "type": "Warehouse",
+      "city": "Shillong",
+      "state": "Meghalaya",
+      "latitude": 25.5495,
+      "longitude": 91.9289
+    },
+    {
+      "id": "FAC0414",
+      "name": "Shillong Sub-Registrar Office #22",
+      "type": "Government Office",
+      "city": "Shillong",
+      "state": "Meghalaya",
+      "latitude": 25.5633,
+      "longitude": 91.8204
+    },
+    {
+      "id": "FAC0415",
+      "name": "Shillong Dairy Farm Institute #92",
+      "type": "Training Center",
+      "city": "Shillong",
+      "state": "Meghalaya",
+      "latitude": 25.6134,
+      "longitude": 91.7769
+    },
+    {
+      "id": "FAC0416",
+      "name": "Agartala Wholesale Plaza #47",
+      "type": "Market",
+      "city": "Agartala",
+      "state": "Tripura",
+      "latitude": 23.7411,
+      "longitude": 91.3072
+    },
+    {
+      "id": "FAC0417",
+      "name": "Agartala State Bank of India #98",
+      "type": "Bank",
+      "city": "Agartala",
+      "state": "Tripura",
+      "latitude": 23.9142,
+      "longitude": 91.1648
+    },
+    {
+      "id": "FAC0418",
+      "name": "Agartala Central Warehouse #83",
+      "type": "Warehouse",
+      "city": "Agartala",
+      "state": "Tripura",
+      "latitude": 23.8659,
+      "longitude": 91.3644
+    },
+    {
+      "id": "FAC0419",
+      "name": "Agartala Sub-Registrar Office #19",
+      "type": "Government Office",
+      "city": "Agartala",
+      "state": "Tripura",
+      "latitude": 23.7128,
+      "longitude": 91.2953
+    },
+    {
+      "id": "FAC0420",
+      "name": "Agartala RSETI Training #17",
+      "type": "Training Center",
+      "city": "Agartala",
+      "state": "Tripura",
+      "latitude": 23.755,
+      "longitude": 91.3315
+    },
+    {
+      "id": "FAC0421",
+      "name": "Kohima Retail Hub #49",
+      "type": "Market",
+      "city": "Kohima",
+      "state": "Nagaland",
+      "latitude": 25.7752,
+      "longitude": 94.1271
+    },
+    {
+      "id": "FAC0422",
+      "name": "Kohima State Bank of India #84",
+      "type": "Bank",
+      "city": "Kohima",
+      "state": "Nagaland",
+      "latitude": 25.7206,
+      "longitude": 94.0588
+    },
+    {
+      "id": "FAC0423",
+      "name": "Kohima Central Warehouse #89",
+      "type": "Warehouse",
+      "city": "Kohima",
+      "state": "Nagaland",
+      "latitude": 25.7546,
+      "longitude": 94.0295
+    },
+    {
+      "id": "FAC0424",
+      "name": "Kohima District Agri Office #31",
+      "type": "Government Office",
+      "city": "Kohima",
+      "state": "Nagaland",
+      "latitude": 25.5805,
+      "longitude": 94.079
+    },
+    {
+      "id": "FAC0425",
+      "name": "Kohima MSME Center #32",
+      "type": "Training Center",
+      "city": "Kohima",
+      "state": "Nagaland",
+      "latitude": 25.6117,
+      "longitude": 94.2176
+    },
+    {
+      "id": "FAC0426",
+      "name": "Itanagar Retail Hub #76",
+      "type": "Market",
+      "city": "Itanagar",
+      "state": "Arunachal Pradesh",
+      "latitude": 27.0886,
+      "longitude": 93.4907
+    },
+    {
+      "id": "FAC0427",
+      "name": "Itanagar HDFC Bank #22",
+      "type": "Bank",
+      "city": "Itanagar",
+      "state": "Arunachal Pradesh",
+      "latitude": 26.9868,
+      "longitude": 93.6554
+    },
+    {
+      "id": "FAC0428",
+      "name": "Itanagar Cold Storage facility #25",
+      "type": "Warehouse",
+      "city": "Itanagar",
+      "state": "Arunachal Pradesh",
+      "latitude": 26.9756,
+      "longitude": 93.5512
+    },
+    {
+      "id": "FAC0429",
+      "name": "Itanagar DIC Office #53",
+      "type": "Government Office",
+      "city": "Itanagar",
+      "state": "Arunachal Pradesh",
+      "latitude": 27.1058,
+      "longitude": 93.7202
+    },
+    {
+      "id": "FAC0430",
+      "name": "Itanagar MSME Center #71",
+      "type": "Training Center",
+      "city": "Itanagar",
+      "state": "Arunachal Pradesh",
+      "latitude": 26.9617,
+      "longitude": 93.6345
+    },
+    {
+      "id": "FAC0431",
+      "name": "Gangtok Agri Market #59",
+      "type": "Market",
+      "city": "Gangtok",
+      "state": "Sikkim",
+      "latitude": 27.2546,
+      "longitude": 88.7204
+    },
+    {
+      "id": "FAC0432",
+      "name": "Gangtok HDFC Bank #32",
+      "type": "Bank",
+      "city": "Gangtok",
+      "state": "Sikkim",
+      "latitude": 27.4356,
+      "longitude": 88.6427
+    },
+    {
+      "id": "FAC0433",
+      "name": "Gangtok Central Warehouse #63",
+      "type": "Warehouse",
+      "city": "Gangtok",
+      "state": "Sikkim",
+      "latitude": 27.407,
+      "longitude": 88.5957
+    },
+    {
+      "id": "FAC0434",
+      "name": "Gangtok Panchayat Samiti #29",
+      "type": "Government Office",
+      "city": "Gangtok",
+      "state": "Sikkim",
+      "latitude": 27.2196,
+      "longitude": 88.6502
+    },
+    {
+      "id": "FAC0435",
+      "name": "Gangtok Skill India Hub #66",
+      "type": "Training Center",
+      "city": "Gangtok",
+      "state": "Sikkim",
+      "latitude": 27.4172,
+      "longitude": 88.6508
+    },
+    {
+      "id": "FAC0436",
+      "name": "Puducherry Trade Bazaar #91",
+      "type": "Market",
+      "city": "Puducherry",
+      "state": "Puducherry",
+      "latitude": 12.0518,
+      "longitude": 79.9067
+    },
+    {
+      "id": "FAC0437",
+      "name": "Puducherry Canara Bank #95",
+      "type": "Bank",
+      "city": "Puducherry",
+      "state": "Puducherry",
+      "latitude": 11.869,
+      "longitude": 79.8206
+    },
+    {
+      "id": "FAC0438",
+      "name": "Puducherry Cold Storage facility #88",
+      "type": "Warehouse",
+      "city": "Puducherry",
+      "state": "Puducherry",
+      "latitude": 11.9448,
+      "longitude": 79.6862
+    },
+    {
+      "id": "FAC0439",
+      "name": "Puducherry District Agri Office #49",
+      "type": "Government Office",
+      "city": "Puducherry",
+      "state": "Puducherry",
+      "latitude": 11.8516,
+      "longitude": 79.798
+    },
+    {
+      "id": "FAC0440",
+      "name": "Puducherry Dairy Farm Institute #82",
+      "type": "Training Center",
+      "city": "Puducherry",
+      "state": "Puducherry",
+      "latitude": 12.0594,
+      "longitude": 79.7643
+    },
+    {
+      "id": "FAC0441",
+      "name": "Port Blair APMC Mandi #24",
+      "type": "Market",
+      "city": "Port Blair",
+      "state": "Andaman and Nicobar Islands",
+      "latitude": 11.5522,
+      "longitude": 92.8431
+    },
+    {
+      "id": "FAC0442",
+      "name": "Port Blair Canara Bank #38",
+      "type": "Bank",
+      "city": "Port Blair",
+      "state": "Andaman and Nicobar Islands",
+      "latitude": 11.6593,
+      "longitude": 92.7055
+    },
+    {
+      "id": "FAC0443",
+      "name": "Port Blair Central Warehouse #84",
+      "type": "Warehouse",
+      "city": "Port Blair",
+      "state": "Andaman and Nicobar Islands",
+      "latitude": 11.7344,
+      "longitude": 92.6027
+    },
+    {
+      "id": "FAC0444",
+      "name": "Port Blair Sub-Registrar Office #96",
+      "type": "Government Office",
+      "city": "Port Blair",
+      "state": "Andaman and Nicobar Islands",
+      "latitude": 11.5874,
+      "longitude": 92.6924
+    },
+    {
+      "id": "FAC0445",
+      "name": "Port Blair RSETI Training #49",
+      "type": "Training Center",
+      "city": "Port Blair",
+      "state": "Andaman and Nicobar Islands",
+      "latitude": 11.6647,
+      "longitude": 92.7795
+    },
+    {
+      "id": "FAC0446",
+      "name": "Silvassa Retail Hub #74",
+      "type": "Market",
+      "city": "Silvassa",
+      "state": "Dadra and Nagar Haveli",
+      "latitude": 20.1501,
+      "longitude": 73.0077
+    },
+    {
+      "id": "FAC0447",
+      "name": "Silvassa State Bank of India #29",
+      "type": "Bank",
+      "city": "Silvassa",
+      "state": "Dadra and Nagar Haveli",
+      "latitude": 20.2752,
+      "longitude": 73.1291
+    },
+    {
+      "id": "FAC0448",
+      "name": "Silvassa Supply Depot #86",
+      "type": "Warehouse",
+      "city": "Silvassa",
+      "state": "Dadra and Nagar Haveli",
+      "latitude": 20.348,
+      "longitude": 73.1121
+    },
+    {
+      "id": "FAC0449",
+      "name": "Silvassa DIC Office #88",
+      "type": "Government Office",
+      "city": "Silvassa",
+      "state": "Dadra and Nagar Haveli",
+      "latitude": 20.3983,
+      "longitude": 72.9832
+    },
+    {
+      "id": "FAC0450",
+      "name": "Silvassa Dairy Farm Institute #89",
+      "type": "Training Center",
+      "city": "Silvassa",
+      "state": "Dadra and Nagar Haveli",
+      "latitude": 20.2991,
+      "longitude": 72.9879
+    },
+    {
+      "id": "FAC0451",
+      "name": "Daman Agri Market #39",
+      "type": "Market",
+      "city": "Daman",
+      "state": "Daman and Diu",
+      "latitude": 20.5256,
+      "longitude": 72.7743
+    },
+    {
+      "id": "FAC0452",
+      "name": "Daman State Bank of India #28",
+      "type": "Bank",
+      "city": "Daman",
+      "state": "Daman and Diu",
+      "latitude": 20.3993,
+      "longitude": 72.7341
+    },
+    {
+      "id": "FAC0453",
+      "name": "Daman FCI Godown #24",
+      "type": "Warehouse",
+      "city": "Daman",
+      "state": "Daman and Diu",
+      "latitude": 20.5182,
+      "longitude": 72.798
+    },
+    {
+      "id": "FAC0454",
+      "name": "Daman Revenue Department #39",
+      "type": "Government Office",
+      "city": "Daman",
+      "state": "Daman and Diu",
+      "latitude": 20.394,
+      "longitude": 72.8607
+    },
+    {
+      "id": "FAC0455",
+      "name": "Daman MSME Center #96",
+      "type": "Training Center",
+      "city": "Daman",
+      "state": "Daman and Diu",
+      "latitude": 20.3177,
+      "longitude": 72.7621
+    },
+    {
+      "id": "FAC0456",
+      "name": "Leh Wholesale Plaza #25",
+      "type": "Market",
+      "city": "Leh",
+      "state": "Ladakh",
+      "latitude": 34.1219,
+      "longitude": 77.5582
+    },
+    {
+      "id": "FAC0457",
+      "name": "Leh NABARD Branch #39",
+      "type": "Bank",
+      "city": "Leh",
+      "state": "Ladakh",
+      "latitude": 34.1212,
+      "longitude": 77.4885
+    },
+    {
+      "id": "FAC0458",
+      "name": "Leh Agri-Storehouse #99",
+      "type": "Warehouse",
+      "city": "Leh",
+      "state": "Ladakh",
+      "latitude": 34.0723,
+      "longitude": 77.6635
+    },
+    {
+      "id": "FAC0459",
+      "name": "Leh DIC Office #42",
+      "type": "Government Office",
+      "city": "Leh",
+      "state": "Ladakh",
+      "latitude": 34.023,
+      "longitude": 77.7062
+    },
+    {
+      "id": "FAC0460",
+      "name": "Leh MSME Center #99",
+      "type": "Training Center",
+      "city": "Leh",
+      "state": "Ladakh",
+      "latitude": 34.0886,
+      "longitude": 77.6111
+    },
+    {
+      "id": "FAC0461",
+      "name": "Faridabad Wholesale Plaza #18",
+      "type": "Market",
+      "city": "Faridabad",
+      "state": "Haryana",
+      "latitude": 28.4568,
+      "longitude": 77.3212
+    },
+    {
+      "id": "FAC0462",
+      "name": "Faridabad State Bank of India #15",
+      "type": "Bank",
+      "city": "Faridabad",
+      "state": "Haryana",
+      "latitude": 28.4659,
+      "longitude": 77.3385
+    },
+    {
+      "id": "FAC0463",
+      "name": "Faridabad Central Warehouse #14",
+      "type": "Warehouse",
+      "city": "Faridabad",
+      "state": "Haryana",
+      "latitude": 28.4691,
+      "longitude": 77.2643
+    },
+    {
+      "id": "FAC0464",
+      "name": "Faridabad DIC Office #21",
+      "type": "Government Office",
+      "city": "Faridabad",
+      "state": "Haryana",
+      "latitude": 28.4184,
+      "longitude": 77.4036
+    },
+    {
+      "id": "FAC0465",
+      "name": "Faridabad Dairy Farm Institute #31",
+      "type": "Training Center",
+      "city": "Faridabad",
+      "state": "Haryana",
+      "latitude": 28.2867,
+      "longitude": 77.2461
+    },
+    {
+      "id": "FAC0466",
+      "name": "Gurgaon Agri Market #93",
+      "type": "Market",
+      "city": "Gurgaon",
+      "state": "Haryana",
+      "latitude": 28.5257,
+      "longitude": 77.0837
+    },
+    {
+      "id": "FAC0467",
+      "name": "Gurgaon NABARD Branch #26",
+      "type": "Bank",
+      "city": "Gurgaon",
+      "state": "Haryana",
+      "latitude": 28.4364,
+      "longitude": 77.1496
+    },
+    {
+      "id": "FAC0468",
+      "name": "Gurgaon Agri-Storehouse #69",
+      "type": "Warehouse",
+      "city": "Gurgaon",
+      "state": "Haryana",
+      "latitude": 28.5335,
+      "longitude": 77.1024
+    },
+    {
+      "id": "FAC0469",
+      "name": "Gurgaon Revenue Department #39",
+      "type": "Government Office",
+      "city": "Gurgaon",
+      "state": "Haryana",
+      "latitude": 28.5332,
+      "longitude": 76.9733
+    },
+    {
+      "id": "FAC0470",
+      "name": "Gurgaon KVK Center #16",
+      "type": "Training Center",
+      "city": "Gurgaon",
+      "state": "Haryana",
+      "latitude": 28.4275,
+      "longitude": 77.0892
+    },
+    {
+      "id": "FAC0471",
+      "name": "Rohtak Wholesale Plaza #41",
+      "type": "Market",
+      "city": "Rohtak",
+      "state": "Haryana",
+      "latitude": 28.9553,
+      "longitude": 76.61
+    },
+    {
+      "id": "FAC0472",
+      "name": "Rohtak HDFC Bank #60",
+      "type": "Bank",
+      "city": "Rohtak",
+      "state": "Haryana",
+      "latitude": 28.8316,
+      "longitude": 76.717
+    },
+    {
+      "id": "FAC0473",
+      "name": "Rohtak FCI Godown #35",
+      "type": "Warehouse",
+      "city": "Rohtak",
+      "state": "Haryana",
+      "latitude": 28.8617,
+      "longitude": 76.6878
+    },
+    {
+      "id": "FAC0474",
+      "name": "Rohtak Revenue Department #24",
+      "type": "Government Office",
+      "city": "Rohtak",
+      "state": "Haryana",
+      "latitude": 28.8253,
+      "longitude": 76.525
+    },
+    {
+      "id": "FAC0475",
+      "name": "Rohtak MSME Center #88",
+      "type": "Training Center",
+      "city": "Rohtak",
+      "state": "Haryana",
+      "latitude": 28.8437,
+      "longitude": 76.7172
+    },
+    {
+      "id": "FAC0476",
+      "name": "Panipat Wholesale Plaza #44",
+      "type": "Market",
+      "city": "Panipat",
+      "state": "Haryana",
+      "latitude": 29.4705,
+      "longitude": 76.8992
+    },
+    {
+      "id": "FAC0477",
+      "name": "Panipat Canara Bank #36",
+      "type": "Bank",
+      "city": "Panipat",
+      "state": "Haryana",
+      "latitude": 29.3577,
+      "longitude": 76.8807
+    },
+    {
+      "id": "FAC0478",
+      "name": "Panipat Cold Storage facility #40",
+      "type": "Warehouse",
+      "city": "Panipat",
+      "state": "Haryana",
+      "latitude": 29.4576,
+      "longitude": 76.9914
+    },
+    {
+      "id": "FAC0479",
+      "name": "Panipat District Agri Office #45",
+      "type": "Government Office",
+      "city": "Panipat",
+      "state": "Haryana",
+      "latitude": 29.4958,
+      "longitude": 77.0236
+    },
+    {
+      "id": "FAC0480",
+      "name": "Panipat RSETI Training #66",
+      "type": "Training Center",
+      "city": "Panipat",
+      "state": "Haryana",
+      "latitude": 29.4171,
+      "longitude": 76.9583
+    }
+  ]
+}
