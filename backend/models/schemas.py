@@ -2,8 +2,8 @@
 Pydantic Models for Request/Response Validation
 """
 
-from pydantic import BaseModel, Field, field_validator
-from typing import Optional, List, Dict, Any
+from pydantic import BaseModel, Field
+from typing import List, Optional
 from enum import Enum
 
 
@@ -30,32 +30,54 @@ class BusinessSize(str, Enum):
 
 
 class PromptParseRequest(BaseModel):
-    prompt: str = Field(..., min_length=10, description="Natural language prompt from user")
+    prompt: str = Field(..., min_length=3)
+
+
+class Gender(str, Enum):
+    MALE = "Male"
+    FEMALE = "Female"
+    OTHER = "Other"
+
+
+class Caste(str, Enum):
+    GENERAL = "General"
+    OBC = "OBC"
+    SC = "SC"
+    ST = "ST"
+    EWS = "EWS"
 
 
 class NormalizedInput(BaseModel):
-    budget: float = Field(..., gt=0, description="Budget in INR")
-    category: CategoryEnum = Field(..., description="Business category")
-    location: str = Field(..., min_length=2, description="City or location name")
-    time_horizon_years: int = Field(..., ge=1, le=30, description="Time horizon in years")
-    revenue: Optional[float] = Field(None, ge=0, description="Expected annual revenue")
-    cost: Optional[float] = Field(None, ge=0, description="Expected annual cost")
-    risk_level: Optional[RiskLevel] = Field(None, description="Risk tolerance")
-    land_available: Optional[bool] = Field(None, description="Land availability")
-    business_size: Optional[BusinessSize] = Field(None, description="Business size")
-    state: Optional[str] = Field(None, description="State name")
+    # Personal Information
+    name: str
+    age: int
+    gender: Gender
+    caste: Caste
 
-
-class GuidedFormInput(BaseModel):
-    budget: float = Field(..., gt=0)
+    # Business Information
+    budget: float
     category: CategoryEnum
-    location: str = Field(..., min_length=2)
-    time_horizon_years: int = Field(..., ge=1, le=30)
-    revenue: Optional[float] = Field(None, ge=0)
-    cost: Optional[float] = Field(None, ge=0)
+    location: str
+    time_horizon_years: int
+
+    # Optional fields
+    revenue: Optional[float] = None
+    cost: Optional[float] = None
     risk_level: Optional[RiskLevel] = None
     land_available: Optional[bool] = None
     business_size: Optional[BusinessSize] = None
+    state: Optional[str] = None
+    phone: Optional[str] = None
+    email: Optional[str] = None
+    education: Optional[str] = None
+    experience_years: Optional[int] = None
+
+
+class GuidedFormInput(BaseModel):
+    budget: float
+    category: CategoryEnum
+    location: str
+    time_horizon_years: int
 
 
 class FinancialMetrics(BaseModel):
@@ -70,8 +92,8 @@ class FinancialMetrics(BaseModel):
 
 
 class Coordinates(BaseModel):
-    latitude: float = Field(..., ge=-90, le=90)
-    longitude: float = Field(..., ge=-180, le=180)
+    latitude: float
+    longitude: float
 
 
 class Facility(BaseModel):
@@ -142,6 +164,6 @@ class FullAnalysisResponse(BaseModel):
 
 
 class PromptParseResponse(BaseModel):
-    normalized_input: NormalizedInput
+    normalized_input: Optional[NormalizedInput] = None
     missing_parameters: List[str]
     confidence: float

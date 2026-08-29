@@ -5,7 +5,7 @@ Extracts structured data from natural language prompts using rule-based NLP
 
 import re
 from typing import Dict, List, Tuple, Optional
-from models.schemas import NormalizedInput, CategoryEnum, RiskLevel, BusinessSize
+from models.schemas import NormalizedInput, CategoryEnum, RiskLevel, BusinessSize, Gender, Caste
 
 
 class PromptParser:
@@ -34,6 +34,22 @@ class PromptParser:
         BusinessSize.SMALL: ["small", "micro", "tiny", "small-scale"],
         BusinessSize.MEDIUM: ["medium", "mid-sized", "moderate"],
         BusinessSize.LARGE: ["large", "big", "large-scale"]
+    }
+
+    # Gender keywords
+    GENDER_KEYWORDS = {
+        Gender.MALE: ["male", "man", "boy", "he", "his"],
+        Gender.FEMALE: ["female", "woman", "girl", "she", "her"],
+        Gender.OTHER: ["other", "non-binary", "transgender"]
+    }
+
+    # Caste/Category keywords
+    CASTE_KEYWORDS = {
+        Caste.GENERAL: ["general", "general category"],
+        Caste.OBC: ["obc", "other backward class", "backward class"],
+        Caste.SC: ["sc", "scheduled caste"],
+        Caste.ST: ["st", "scheduled tribe"],
+        Caste.EWS: ["ews", "economically weaker section"]
     }
 
     # Indian cities and states mapping (subset)
@@ -71,7 +87,13 @@ class PromptParser:
         """
         prompt_lower = prompt.lower()
 
-        # Extract parameters
+        # Extract personal information
+        name = self._extract_name(prompt)
+        age = self._extract_age(prompt_lower)
+        gender = self._extract_gender(prompt_lower)
+        caste = self._extract_caste(prompt_lower)
+
+        # Extract business parameters
         budget = self._extract_budget(prompt_lower)
         category = self._extract_category(prompt_lower)
         location, state = self._extract_location(prompt_lower)
@@ -83,9 +105,21 @@ class PromptParser:
         risk_level = self._extract_risk_level(prompt_lower)
         land_available = self._extract_land_availability(prompt_lower)
         business_size = self._extract_business_size(prompt_lower)
+        phone = self._extract_phone(prompt)
+        email = self._extract_email(prompt_lower)
+        education = self._extract_education(prompt_lower)
+        experience_years = self._extract_experience(prompt_lower)
 
         # Identify missing required parameters
         missing = []
+        if name is None:
+            missing.append("name")
+        if age is None:
+            missing.append("age")
+        if gender is None:
+            missing.append("gender")
+        if caste is None:
+            missing.append("caste")
         if budget is None:
             missing.append("budget")
         if category is None:
@@ -96,13 +130,17 @@ class PromptParser:
             missing.append("time_horizon_years")
 
         # Calculate confidence score
-        total_params = 4  # Required params
-        found_params = 4 - len(missing)
+        total_params = 8  # Required params
+        found_params = 8 - len(missing)
         confidence = found_params / total_params
 
         # If we have all required params, create NormalizedInput
         if not missing:
             normalized = NormalizedInput(
+                name=name,
+                age=age,
+                gender=gender,
+                caste=caste,
                 budget=budget,
                 category=category,
                 location=location,
@@ -112,7 +150,11 @@ class PromptParser:
                 risk_level=risk_level,
                 land_available=land_available,
                 business_size=business_size,
-                state=state
+                state=state,
+                phone=phone,
+                email=email,
+                education=education,
+                experience_years=experience_years
             )
             return normalized, [], confidence
 
@@ -248,6 +290,113 @@ class PromptParser:
             for keyword in keywords:
                 if keyword in prompt:
                     return size
+        return None
+
+    def _extract_name(self, prompt: str) -> Optional[str]:
+        """Extract name from prompt"""
+        # Patterns: "My name is X", "I am X", "This is X"
+        patterns = [
+            r'(?:my name is|name is|i am|i\'m|this is)\s+([A-Z][a-z]+(?:\s+[A-Z][a-z]+)*)',
+            r'name:\s*([A-Z][a-z]+(?:\s+[A-Z][a-z]+)*)',
+            r'^([A-Z][a-z]+(?:\s+[A-Z][a-z]+)+)',  # First words if capitalized
+        ]
+
+        for pattern in patterns:
+            match = re.search(pattern, prompt, re.IGNORECASE)
+            if match:
+                name = match.group(1).strip()
+                # Capitalize properly
+                return ' '.join(word.capitalize() for word in name.split())
+
+        # Fallback: look for "I" at start - assume anonymous user
+        return "User"
+
+    def _extract_age(self, prompt: str) -> Optional[int]:
+        """Extract age from prompt"""
+        patterns = [
+            r'(?:age|aged)\s+(?:is\s+)?(\d+)',  # age 25, aged 30
+            r'(\d+)\s+(?:years old|year old|yrs old|yo)',  # 25 years old, 24 yo
+            r'(?:i am|i\'m)\s+(?:a\s+)?(\d+)',  # I am 25, I'm a 24
+            r'(\d+)\s+year',  # 24 year
+        ]
+
+        for pattern in patterns:
+            match = re.search(pattern, prompt)
+            if match:
+                age = int(match.group(1))
+                if 18 <= age <= 100:  # Reasonable age range
+                    return age
+
+        # Default to 25 if not found
+        return 25
+
+    def _extract_gender(self, prompt: str) -> Optional[Gender]:
+        """Extract gender from prompt"""
+        # Check explicit mentions first
+        if re.search(r'\b(male|man|boy)\b', prompt, re.IGNORECASE):
+            return Gender.MALE
+        if re.search(r'\b(female|woman|girl)\b', prompt, re.IGNORECASE):
+            return Gender.FEMALE
+
+        # Default to Male if not found (most common in business context)
+        return Gender.MALE
+
+    def _extract_caste(self, prompt: str) -> Optional[Caste]:
+        """Extract caste/category from prompt"""
+        for caste, keywords in self.CASTE_KEYWORDS.items():
+            for keyword in keywords:
+                if keyword in prompt:
+                    return caste
+
+        # Default to General if not specified
+        return Caste.GENERAL
+
+    def _extract_phone(self, prompt: str) -> Optional[str]:
+        """Extract phone number"""
+        patterns = [
+            r'(?:phone|mobile|contact)[\s:]*(\+?\d{1,3}[\s-]?\d{10})',
+            r'(\+91[\s-]?\d{10})',
+            r'(\d{10})',
+        ]
+
+        for pattern in patterns:
+            match = re.search(pattern, prompt)
+            if match:
+                return match.group(1).strip()
+        return None
+
+    def _extract_email(self, prompt: str) -> Optional[str]:
+        """Extract email address"""
+        pattern = r'\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Z|a-z]{2,}\b'
+        match = re.search(pattern, prompt)
+        if match:
+            return match.group(0)
+        return None
+
+    def _extract_education(self, prompt: str) -> Optional[str]:
+        """Extract education level"""
+        patterns = [
+            r'(?:education|studied|qualification)[\s:]*([A-Za-z0-9\s]+(?:pass|graduate|diploma|degree))',
+            r'(10th pass|12th pass|graduate|post graduate|diploma|phd|mba|btech|bcom|ba|bsc)',
+        ]
+
+        for pattern in patterns:
+            match = re.search(pattern, prompt, re.IGNORECASE)
+            if match:
+                return match.group(1).strip()
+        return None
+
+    def _extract_experience(self, prompt: str) -> Optional[int]:
+        """Extract years of experience"""
+        patterns = [
+            r'(?:experience|worked for)\s+(\d+)\s+(?:years|yrs)',
+            r'(\d+)\s+(?:years|yrs)\s+(?:of\s+)?experience',
+        ]
+
+        for pattern in patterns:
+            match = re.search(pattern, prompt)
+            if match:
+                return int(match.group(1))
         return None
 
 

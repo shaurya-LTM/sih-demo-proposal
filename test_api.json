@@ -1,0 +1,10 @@
+{
+  "name": "Test User",
+  "age": 25,
+  "gender": "Male",
+  "caste": "General",
+  "budget": 500000,
+  "category": "Dairy",
+  "location": "Pune",
+  "time_horizon_years": 5
+}

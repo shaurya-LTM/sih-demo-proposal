@@ -9,18 +9,33 @@ export type CategoryEnum =
 
 export type RiskLevel = "Low" | "Medium" | "High";
 export type BusinessSize = "Small" | "Medium" | "Large";
+export type Gender = "Male" | "Female" | "Other";
+export type Caste = "General" | "OBC" | "SC" | "ST" | "EWS";
 
 export interface NormalizedInput {
+  // Personal Information
+  name: string;
+  age: number;
+  gender: Gender;
+  caste: Caste;
+
+  // Business Information
   budget: number;
   category: CategoryEnum;
   location: string;
   time_horizon_years: number;
+
+  // Optional fields
   revenue?: number;
   cost?: number;
   risk_level?: RiskLevel;
   land_available?: boolean;
   business_size?: BusinessSize;
   state?: string;
+  phone?: string;
+  email?: string;
+  education?: string;
+  experience_years?: number;
 }
 
 export interface FinancialMetrics {
